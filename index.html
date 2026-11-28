@@ -265,14 +265,16 @@ async function fetchFirst(urls) {
 // plugins not to declare the next one until it announces, on the zotero-dev
 // list, that it is feature-frozen. Zotero 11's freeze was announced on
 // 2026-11-27 ("Zotero 11 feature freeze -- update your plugins",
-// https://groups.google.com/g/zotero-dev/c/sKXoY_k2V3k): "you shouldn't set
-// strict_max_version to a version higher than 11.0.*". So the limit is a
-// VERSION, not a major: 11.*, 11.*.* and 11.1 are higher than 11.0.* (checked
-// with Zotero's own Services.vc.compare, 2026-11-28). ALLOWED_ZOTERO_MAJOR
-// drives the version selector; ALLOWED_MAX_VERSION the red mark. Raise both at
-// Zotero 12's announcement (to 12 and "12.0.*").
+// https://groups.google.com/g/zotero-dev/c/sKXoY_k2V3k). Asked there whether
+// 11.* was over the announced 11.0.*, Zotero answered on 2026-11-28 that 11.*
+// is fine (no minor releases planned, only 11.0.y patches) and changed its
+// developer page to "update strict_max_version ... to 11.*". So anything within
+// Zotero 11 -- 11.0.*, 11.*, 11.*.*, 11.1 -- is allowed; only a higher major or
+// no maximum ("*") is marked. ALLOWED_ZOTERO_MAJOR drives the version selector
+// and the red mark; ALLOWED_MAX_VERSION is the value Zotero recommends. Raise
+// both at Zotero 12's announcement.
 const ALLOWED_ZOTERO_MAJOR = 11;
-const ALLOWED_MAX_VERSION = "11.0.*";
+const ALLOWED_MAX_VERSION = "11.*";
 const COMPAT_RULE_URL = "https://www.zotero.org/support/dev/zotero_11_for_developers#updating_plugin_compatibility";
 
 const SORT_DEFAULT = "stars-desc";
@@ -578,7 +580,12 @@ function overdeclaredMax(plugin) {
     if (!newest || (r.releaseDate || "") > (newest.releaseDate || "")) newest = r;
   }
   const max = newest && newest.maxZoteroVersion;
-  return max && compareVersions(max, ALLOWED_MAX_VERSION) > 0 ? max : null;
+  if (!max) return null;
+  // Within the allowed major is fine, whatever its form (11.*.* ranks above 11.*
+  // in Mozilla's comparison but means the same range).
+  const major = parseInt(String(max), 10);
+  if (Number.isFinite(major) && major <= ALLOWED_ZOTERO_MAJOR) return null;
+  return compareVersions(max, ALLOWED_MAX_VERSION) > 0 ? max : null;
 }
 
 // Latest release date across ALL releases, independent of the selected Zotero
