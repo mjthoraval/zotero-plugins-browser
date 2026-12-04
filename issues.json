@@ -119,8 +119,8 @@
   "closed": 0
  },
  "54yyyu/zotero-mcp": {
-  "open": 43,
-  "closed": 331
+  "open": 45,
+  "closed": 332
  },
  "577glq/scholarlens": {
   "open": 0,
@@ -338,6 +338,10 @@
   "open": 4,
   "closed": 4
  },
+ "Awaksy/Minimize-Zotero-To-Tray-fix": {
+  "open": 0,
+  "closed": 0
+ },
  "Ayanya-0628/zotero-mcp": {
   "open": 0,
   "closed": 0
@@ -538,7 +542,7 @@
   "closed": 0
  },
  "CrispStrobe/CrispZotLib": {
-  "open": 1,
+  "open": 2,
   "closed": 2
  },
  "Crowmane420/zotero-scientific-name-italicizer": {
@@ -608,6 +612,10 @@
   "open": 0,
   "closed": 0
  },
+ "DogWY/zotero-star-plugin": {
+  "open": 0,
+  "closed": 0
+ },
  "Dominic-DallOsto/zotero-annotations-count": {
   "open": 2,
   "closed": 11
@@ -625,7 +633,7 @@
   "closed": 77
  },
  "DrUsagi/Colorful-Bionic": {
-  "open": 5,
+  "open": 6,
   "closed": 2
  },
  "DragonGong/zotero-math-patch": {
@@ -637,7 +645,7 @@
   "closed": 0
  },
  "Drezil/zotero-read-ai": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "DrinkTea905/zotero-paper-outline": {
@@ -742,7 +750,7 @@
  },
  "FluentRead/FluentRead": {
   "open": 41,
-  "closed": 330
+  "closed": 331
  },
  "ForsakenDelusion/zotero-canvas-chat": {
   "open": 0,
@@ -1221,7 +1229,7 @@
   "closed": 0
  },
  "KravornN/Zotero-easyGPT": {
-  "open": 1,
+  "open": 2,
   "closed": 0
  },
  "KuchinashiYume/Memorive": {
@@ -1296,7 +1304,7 @@
   "closed": 0
  },
  "LightWindW/zotero-better-vertical-tabs": {
-  "open": 0,
+  "open": 1,
   "closed": 5
  },
  "LilyKun064/Autotag_zotero_plugin": {
@@ -1593,8 +1601,8 @@
   "closed": 57
  },
  "MuiseDestiny/zotero-attanger": {
-  "open": 159,
-  "closed": 94
+  "open": 0,
+  "closed": 254
  },
  "MuiseDestiny/zotero-claudero": {
   "open": 0,
@@ -1657,7 +1665,7 @@
   "closed": 0
  },
  "Nicrael/zotero-pdf-region-export": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "NightLightTw/zotero-local-tts": {
@@ -1725,8 +1733,8 @@
   "closed": 0
  },
  "OneOneLiu/zotero-annotation-summary": {
-  "open": 3,
-  "closed": 14
+  "open": 2,
+  "closed": 15
  },
  "OneOneLiu/zotero-tag-graph": {
   "open": 1,
@@ -1845,8 +1853,8 @@
   "closed": 0
  },
  "RTLiang/zotero-codex": {
-  "open": 1,
-  "closed": 1
+  "open": 0,
+  "closed": 2
  },
  "Rafael-Silva-Oliveira/NZBridge": {
   "open": 0,
@@ -2264,7 +2272,7 @@
   "closed": 0
  },
  "Veiluna/babeldoc-for-zotero": {
-  "open": 12,
+  "open": 13,
   "closed": 44
  },
  "Verandathu/Zotero-AI": {
@@ -2408,7 +2416,7 @@
   "closed": 0
  },
  "WuGuangHeng/zotero-ragflow": {
-  "open": 2,
+  "open": 3,
   "closed": 0
  },
  "X-T-E-R/Zotero-MCP-Neo": {
@@ -3849,7 +3857,7 @@
   "closed": 51
  },
  "givemetarte/chat-with-paper": {
-  "open": 1,
+  "open": 2,
   "closed": 0
  },
  "gmf3/zotero-bookmark-editor": {
@@ -4062,6 +4070,10 @@
  },
  "huachuanchuan/ZoteroFastRead": {
   "open": 1,
+  "closed": 0
+ },
+ "huahsinsun/zotero-reading-mentor": {
+  "open": 0,
   "closed": 0
  },
  "huangyxi/zotero-alt-reader": {
@@ -4441,7 +4453,7 @@
  },
  "jorgepb96/nodus": {
   "open": 1,
-  "closed": 547
+  "closed": 567
  },
  "josesiqueira/zotero-bibliometero": {
   "open": 0,
@@ -4746,7 +4758,7 @@
   "closed": 365
  },
  "l0o0/scholar-sketch": {
-  "open": 3,
+  "open": 4,
   "closed": 10
  },
  "l0o0/tara": {
@@ -4770,6 +4782,10 @@
   "closed": 0
  },
  "lartpang/zotero-fulltext-plus": {
+  "open": 0,
+  "closed": 0
+ },
+ "lartpang/zotero-ref-peek": {
   "open": 0,
   "closed": 0
  },
@@ -4921,7 +4937,7 @@
   "closed": 0
  },
  "liunuozhi/zotero-scholar": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "liupcmail/lpcteam-translate": {
@@ -5233,7 +5249,7 @@
   "closed": 0
  },
  "mxlapan/zotero-prism": {
-  "open": 0,
+  "open": 1,
   "closed": 3
  },
  "myheart521/cli2openai": {
@@ -5551,8 +5567,8 @@
   "closed": 0
  },
  "pmartinolli/ZotFlag": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "poesein/ZotQuery": {
   "open": 0,
@@ -5705,7 +5721,7 @@
   "closed": 3
  },
  "retorquere/zotero-better-bibtex": {
-  "open": 45,
+  "open": 47,
   "closed": 2561
  },
  "retorquere/zotero-date-from-last-modified": {
@@ -5817,8 +5833,8 @@
   "closed": 0
  },
  "sbilmis/zotero-project-manager": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "scaddleloong/Zotero_Reading_Record-per-year": {
   "open": 0,
@@ -6147,7 +6163,7 @@
  },
  "steven-jianhao-li/zotero-AI-Butler": {
   "open": 4,
-  "closed": 187
+  "closed": 188
  },
  "steven-jianhao-li/zotero-AI-Butler-Fang": {
   "open": 0,
@@ -6198,7 +6214,7 @@
   "closed": 3
  },
  "syt2/paper-chat-for-zotero": {
-  "open": 9,
+  "open": 10,
   "closed": 18
  },
  "syt2/zotero-addons": {
@@ -6365,8 +6381,8 @@
   "closed": 0
  },
  "urtzienriquez/zotero.nvim": {
-  "open": 2,
-  "closed": 3
+  "open": 0,
+  "closed": 5
  },
  "ustc-iontrap/Zotero-Author-Search": {
   "open": 0,
@@ -6534,7 +6550,7 @@
   "closed": 0
  },
  "whiteofalien/zotero-ai-tab": {
-  "open": 2,
+  "open": 3,
   "closed": 0
  },
  "wileyyugioh/zotmoov": {
@@ -6578,7 +6594,7 @@
   "closed": 2
  },
  "windingwind/zotero-actions-tags": {
-  "open": 0,
+  "open": 1,
   "closed": 243
  },
  "windingwind/zotero-better-notes": {
@@ -6591,7 +6607,7 @@
  },
  "windingwind/zotero-pdf-translate": {
   "open": 8,
-  "closed": 1083
+  "closed": 1084
  },
  "windingwind/zotero-plugin-template": {
   "open": 4,
@@ -6776,8 +6792,8 @@
   "closed": 17
  },
  "xujialiu/Zotero-OpenReader": {
-  "open": 12,
-  "closed": 270
+  "open": 0,
+  "closed": 282
  },
  "xutaoya/paper-mind": {
   "open": 0,
@@ -6869,7 +6885,7 @@
  },
  "yilewang/llm-for-zotero": {
   "open": 186,
-  "closed": 224
+  "closed": 225
  },
  "yimmy23/zotero-refs": {
   "open": 2,
@@ -7101,7 +7117,7 @@
   "closed": 0
  },
  "zouyonghao/zotero-sync-to-tablet": {
-  "open": 0,
+  "open": 1,
   "closed": 2
  },
  "zpeters/zotero-page-count": {
