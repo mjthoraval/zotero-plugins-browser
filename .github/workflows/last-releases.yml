@@ -14,6 +14,11 @@ on:
 permissions:
   contents: write
 
+# One run of this workflow at a time; a run started meanwhile waits.
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -27,11 +32,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
-          git add -N latest_downloads.json
-          if ! git diff --quiet last_release.json latest_downloads.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add last_release.json latest_downloads.json
-            git commit -m "chore: update last-release dates and downloads"
-            git push
-          fi
+          bash scripts/commit-data.sh "chore: update last-release dates and downloads" last_release.json latest_downloads.json

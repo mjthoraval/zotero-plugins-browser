@@ -8,6 +8,11 @@ on:
 permissions:
   contents: write
 
+# One run of this workflow at a time; a run started meanwhile waits.
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -21,10 +26,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
-          if ! git diff --quiet authors.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add authors.json
-            git commit -m "chore: update authors"
-            git push
-          fi
+          bash scripts/commit-data.sh "chore: update authors" authors.json

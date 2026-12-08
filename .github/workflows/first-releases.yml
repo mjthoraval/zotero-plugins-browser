@@ -1,30 +1,42 @@
 name: Update first-release dates
 
+# Daily, and also right after each run of the Atlas job, so a plugin it newly
+# lists gets its first-release date at once (MJT 2026-12-08); that chained run
+# does the work only when some listed plugin has no date yet. When it ends,
+# issue-counts.yml runs in turn (one after the other, never in parallel).
 on:
   schedule:
     - cron: '43 5 * * *'
+  workflow_run:
+    workflows: ["Update Atlas ratings"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# One run of this workflow at a time; a run started meanwhile waits.
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   update:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node scripts/fetch-first-releases.mjs
+      - name: Any plugin without a date?
+        id: missing
+        if: github.event_name == 'workflow_run'
+        run: node scripts/count-missing.mjs first_release.json
+      - if: github.event_name != 'workflow_run' || steps.missing.outputs.missing != '0'
+        run: node scripts/fetch-first-releases.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
-          if ! git diff --quiet first_release.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add first_release.json
-            git commit -m "chore: update first-release dates"
-            git push
-          fi
+          bash scripts/commit-data.sh "chore: update first-release dates" first_release.json

@@ -1,5 +1,9 @@
 name: Update Atlas ratings
 
+# When this run ends, first-releases.yml and then issue-counts.yml run in turn
+# (their `workflow_run` triggers), so a plugin newly added to atlas_only.json gets
+# its first-release date and issue counts at once. Renaming this workflow breaks
+# that chain: their triggers name it.
 on:
   schedule:
     - cron: '17 12 * * *'
@@ -7,6 +11,11 @@ on:
 
 permissions:
   contents: write
+
+# One run of this workflow at a time; a run started meanwhile waits.
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -21,10 +30,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
-          git add atlas.json atlas_only.json
-          if ! git diff --cached --quiet atlas.json atlas_only.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "chore: update Atlas ratings and Atlas-only plugins"
-            git push
-          fi
+          bash scripts/commit-data.sh "chore: update Atlas ratings and Atlas-only plugins" atlas.json atlas_only.json
