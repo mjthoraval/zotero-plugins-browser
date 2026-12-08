@@ -488,9 +488,11 @@ async function fillMissingFirstAndIssues() {
     if (!repo || seen.has(repo)) continue;
     seen.add(repo);
     const first = !state.firstRelease[repo], issues = !state.issues[repo];
-    if (first || issues) todo.push([repo, first, issues]);
+    if (first || issues) todo.push([repo, first, issues, lastUpdated(p)]);
   }
   if (!todo.length) return;
+  // Most recently released first: a newly listed plugin before an old one's gap.
+  todo.sort((a, b) => (b[3] > a[3]) - (b[3] < a[3]));
 
   const cache = readLiveCache();
   const now = Date.now();
