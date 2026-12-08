@@ -446,6 +446,153 @@ async function fillMissingSizes() {
   }
 }
 
+// First-release dates and issue counts the daily jobs haven't recorded yet: a
+// plugin listed since their last run would show "—" until the next one (MJT
+// 2026-12-08: "filled immediately when the plugin appears"). Looked up here, with
+// the jobs' own definitions, so the value is the one the job will write:
+// - first release (fetch-first-releases.mjs): the oldest published_at, else
+//   created_at, over all the repo's releases; the repo's creation date when it
+//   has none; nothing when the repo is gone;
+// - issues (fetch-issue-counts.mjs): open / closed issues, pull requests
+//   excluded; "disabled" when the repo's Issues tab is off; nothing when the
+//   repo is gone. The job asks GraphQL, which needs a token; the search API's
+//   `repo:X is:issue is:open|closed` totals are the same counts (checked against
+//   issues.json on 2026-12-08: 9 repos of 9, from 0/0 to 47/2561), and the
+//   repo's has_issues is GraphQL's hasIssuesEnabled.
+// Unauthenticated calls: 60/hour per visitor (search: 10/minute), so a page load
+// makes at most LIVE_FILL_MAX_REQUESTS, stops at a rate-limit answer, and keeps
+// what it found for a day. A failure leaves the dash. A value found here is
+// marked in its tooltip.
+const LIVE_FILL_CACHE = "liveFillCache.v1";
+const LIVE_FILL_MAX_REQUESTS = 10;
+const LIVE_FILL_MAX_PAGES = 2;           // of 100 releases, for a first-release date
+const LIVE_FILL_TTL = 86400000;
+const LIVE_NOTE = "fetched live from GitHub; the daily job has not recorded it yet";
+
+function readLiveCache() {
+  try { return JSON.parse(localStorage.getItem(LIVE_FILL_CACHE)) || {}; } catch { return {}; }
+}
+function writeLiveCache(cache) {
+  const now = Date.now();
+  for (const [key, entry] of Object.entries(cache)) {
+    if (!entry || now - entry.t > LIVE_FILL_TTL) delete cache[key];
+  }
+  try { localStorage.setItem(LIVE_FILL_CACHE, JSON.stringify(cache)); } catch {}
+}
+
+async function fillMissingFirstAndIssues() {
+  const todo = [];                       // [repo, needs first?, needs issues?]
+  const seen = new Set();
+  for (const p of state.all) {
+    const repo = p.repo;
+    if (!repo || seen.has(repo)) continue;
+    seen.add(repo);
+    const first = !state.firstRelease[repo], issues = !state.issues[repo];
+    if (first || issues) todo.push([repo, first, issues]);
+  }
+  if (!todo.length) return;
+
+  const cache = readLiveCache();
+  const now = Date.now();
+  let changed = false;
+  // A cached null is an answer too (repo gone, no date): a dash, not asked again today.
+  const apply = (kind, repo, value) => {
+    if (value == null) return;
+    (kind === "first" ? state.firstRelease : state.issues)[repo] = value;
+    state.live.add(`${kind}:${repo}`);
+    changed = true;
+  };
+  const fresh = key => cache[key] && now - cache[key].t < LIVE_FILL_TTL;
+  const queue = [];
+  for (const [repo, first, issues] of todo) {
+    const needFirst = first && !fresh(`first:${repo}`);
+    const needIssues = issues && !fresh(`issues:${repo}`);
+    if (first && !needFirst) apply("first", repo, cache[`first:${repo}`].v);
+    if (issues && !needIssues) apply("issues", repo, cache[`issues:${repo}`].v);
+    if (needFirst || needIssues) queue.push([repo, needFirst, needIssues]);
+  }
+  if (changed) applyFilters();
+  if (!queue.length) return;
+
+  let used = 0, stopped = false;
+  const OUT = new Error("out of budget");
+  // null for a 404 (the repo is gone); throws on anything else that isn't OK.
+  async function api(path) {
+    if (stopped || used >= LIVE_FILL_MAX_REQUESTS) throw OUT;
+    used++;
+    let res;
+    try {
+      res = await fetch(`https://api.github.com${path}`, { headers: { Accept: "application/vnd.github+json" } });
+    } catch (e) { stopped = true; throw e; }
+    if (res.status === 403 || res.status === 429) { stopped = true; throw OUT; }  // rate-limited: next visit
+    if (res.status === 404) return null;
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  }
+  const repoInfo = new Map();            // one /repos call per repo, shared by both columns
+  const info = repo => {
+    if (!repoInfo.has(repo)) repoInfo.set(repo, api(`/repos/${repo}`));
+    return repoInfo.get(repo);
+  };
+
+  // A repo with more than LIVE_FILL_MAX_PAGES pages of releases is an old plugin
+  // whose date the job has had for long (a gap there is a hiccup): left to the
+  // job, and remembered as such for the day, so it can't use up every visit's
+  // budget (Better BibTeX: 10+ pages) before a new plugin's turn.
+  async function firstRelease(repo) {
+    let min = null;
+    for (let page = 1; ; page++) {
+      if (page > LIVE_FILL_MAX_PAGES) return null;
+      const list = await api(`/repos/${repo}/releases?per_page=100&page=${page}`);
+      if (!list) return null;            // repo gone
+      for (const r of list) {
+        const d = r.published_at || r.created_at;
+        if (d && (!min || d < min)) min = d;
+      }
+      if (list.length < 100) break;
+    }
+    if (min) return min;
+    return (await info(repo))?.created_at ?? null;
+  }
+
+  async function issueCounts(repo) {
+    const r = await info(repo);
+    if (!r) return null;                 // repo gone
+    if (!r.has_issues) return { disabled: true };
+    // The current name: search doesn't follow a renamed repo the way GraphQL does.
+    const count = async st => {
+      const res = await api(`/search/issues?per_page=1&q=${encodeURIComponent(`repo:${r.full_name} is:issue is:${st}`)}`);
+      if (!res || res.incomplete_results || typeof res.total_count !== "number") throw new Error("no count");
+      return res.total_count;
+    };
+    return { open: await count("open"), closed: await count("closed") };
+  }
+
+  for (const [repo, needFirst, needIssues] of queue) {
+    if (stopped) break;
+    // Don't start a cell the budget can't finish: 1 call for a date, 3 for counts.
+    const left = LIVE_FILL_MAX_REQUESTS - used;
+    if (needFirst && left >= 1) {
+      try {
+        const v = await firstRelease(repo);
+        cache[`first:${repo}`] = { v, t: now };
+        apply("first", repo, v);
+      } catch {}
+    }
+    if (needIssues && LIVE_FILL_MAX_REQUESTS - used >= (repoInfo.has(repo) ? 2 : 3)) {
+      try {
+        const v = await issueCounts(repo);
+        cache[`issues:${repo}`] = { v, t: now };
+        apply("issues", repo, v);
+      } catch {}
+    }
+    if (used >= LIVE_FILL_MAX_REQUESTS) break;
+  }
+  console.info(`Missing first-release / issues cells: ${used} GitHub API request(s) made`);
+  writeLiveCache(cache);
+  if (changed) applyFilters();
+}
+
 // Read the sort order from the URL (?sort=field-dir), so a refresh or a
 // shared link keeps it; fall back to the default on anything invalid.
 function sortFromURL() {
@@ -475,6 +622,7 @@ const state = {
   activeTags: new Set(),
   firstRelease: {},
   issues: {},
+  live: new Set(),       // "first:<repo>" / "issues:<repo>": values fetched by the page itself
   lastRelease: {},
   latestDownloads: {},
   xpiSize: {},
@@ -664,10 +812,11 @@ function fmtStars(n) {
 function issuesCell(repo) {
   const c = state.issues[repo];
   if (!c) return "—";
-  if (c.disabled) return `<span class="closed" title="Issues disabled on this repo">—</span>`;
-  return `<span class="open" title="${c.open} open">${c.open}</span>`
+  const live = state.live.has(`issues:${repo}`) ? ` (${LIVE_NOTE})` : "";
+  if (c.disabled) return `<span class="closed" title="Issues disabled on this repo${live}">—</span>`;
+  return `<span class="open" title="${c.open} open${live}">${c.open}</span>`
     + `<span class="sep">/</span>`
-    + `<span class="closed" title="${c.closed} closed">${c.closed}</span>`;
+    + `<span class="closed" title="${c.closed} closed${live}">${c.closed}</span>`;
 }
 
 // The Atlas's grades, best first. An entry it hasn't graded yet reads "–" and is
@@ -841,7 +990,7 @@ function render() {
         <td class="stars">★ ${escapeHtml(fmtStars(stars))}</td>
         <td class="rating">${ratingCell(p.repo)}</td>
         <td class="issues">${issuesCell(p.repo)}</td>
-        <td class="date">${escapeHtml(fmtDate(state.firstRelease[p.repo]))}</td>
+        <td class="date"${state.live.has(`first:${p.repo}`) ? ` title="First release ${escapeHtml(fmtDate(state.firstRelease[p.repo]))}, ${LIVE_NOTE}"` : ""}>${escapeHtml(fmtDate(state.firstRelease[p.repo]))}</td>
         <td class="updated" title="Last updated ${escapeHtml(fmtDate(updated))}${updated ? " (" + escapeHtml(relAge(updated)) + ")" : ""}">
           <span class="dot ${staleness(updated)}"></span>${escapeHtml(fmtDate(updated))}
           <span class="age">${escapeHtml(relAge(updated))}</span>
@@ -1036,6 +1185,7 @@ async function load() {
     syncSortUI();
     applyFilters();
     fillMissingSizes();   // not awaited: the table is usable meanwhile
+    fillMissingFirstAndIssues();
   } catch (e) {
     document.getElementById("count").textContent = `failed to load: ${e.message}`;
   }
