@@ -495,7 +495,7 @@
   "closed": 0
  },
  "ChaoPlayer/zotero-glossary": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "CharmanY1n/ListenPDF": {
@@ -1066,7 +1066,7 @@
   "closed": 0
  },
  "IrisM6/AlphaPulse": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "Israfil-Hossen/zotero-supplementary-downloader": {
@@ -1102,7 +1102,7 @@
   "closed": 0
  },
  "Jajaho/zotero-citation-graph": {
-  "open": 10,
+  "open": 11,
   "closed": 23
  },
  "Jakende/textfold-zotero-sync": {
@@ -1364,7 +1364,7 @@
   "closed": 0
  },
  "Liozhang/z-search": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "Liozhang/z-transplit": {
@@ -2204,7 +2204,7 @@
   "closed": 0
  },
  "Suzuka24/paper-chat-for-zotero": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "Sycml/zotero-ccf": {
@@ -3458,7 +3458,7 @@
   "closed": 5
  },
  "danepps/zotero": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "daniel-eder/zotero-note-template-variables": {
@@ -3470,7 +3470,7 @@
   "closed": 0
  },
  "danieleongari/zotero-openalex": {
-  "open": 4,
+  "open": 5,
   "closed": 3
  },
  "danieleongari/zotero-podcast": {
@@ -3546,7 +3546,7 @@
   "closed": 140
  },
  "digitalartificialint-cmd/Zotero-Med-Impact": {
-  "open": 0,
+  "open": 1,
   "closed": 1
  },
  "digitalartificialint-cmd/zotero-guideline-tracker": {
@@ -4601,7 +4601,7 @@
  },
  "jorgepb96/nodus": {
   "open": 1,
-  "closed": 588
+  "closed": 589
  },
  "jorgepb96/nodus-for-zotero": {
   "open": 0,
@@ -4706,6 +4706,10 @@
   "disabled": true
  },
  "jwingnut/zotero-batch-open": {
+  "open": 0,
+  "closed": 0
+ },
+ "jwolfe504/zotero-fields-search-replace": {
   "open": 0,
   "closed": 0
  },
@@ -5552,7 +5556,7 @@
   "closed": 4
  },
  "nyaru177/ccf-for-zotero": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "occasional16/researchopia": {
@@ -7292,7 +7296,7 @@
   "closed": 0
  },
  "zhongrubo/zotero-tag-sort": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "zhongyangchuwu/Zotero-Bases": {
@@ -7356,7 +7360,7 @@
   "closed": 0
  },
  "zrqworkmail-cloud/sentence-translate": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "zrqworkmail-cloud/zotero-vocab-review": {
