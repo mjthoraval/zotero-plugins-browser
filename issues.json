@@ -645,7 +645,7 @@
   "closed": 0
  },
  "Dominic-DallOsto/zotero-annotations-count": {
-  "open": 2,
+  "open": 3,
   "closed": 11
  },
  "Dominic-DallOsto/zotero-custom-item-fields": {
@@ -856,7 +856,7 @@
   "open": 0,
   "closed": 0
  },
- "GrainRainAndy/zotero-storage-cleaner": {
+ "GrainRainRingo/zotero-storage-cleaner": {
   "open": 0,
   "closed": 0
  },
@@ -1388,7 +1388,7 @@
   "closed": 0
  },
  "LiusirAi/tree-koala": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "Liyulia-droid/EasyCite": {
@@ -2180,7 +2180,7 @@
   "closed": 0
  },
  "Sum-su/yaobian-zotero": {
-  "open": 0,
+  "open": 1,
   "closed": 1
  },
  "Sum-su/zotero-js-bridge": {
@@ -2317,8 +2317,8 @@
   "closed": 0
  },
  "UB-Mannheim/zotero-ocr": {
-  "open": 7,
-  "closed": 88
+  "open": 6,
+  "closed": 89
  },
  "USEPA/epa-zotero-plugin": {
   "disabled": true
@@ -3138,7 +3138,7 @@
   "closed": 0
  },
  "bionux-th/Zotero-Translate-for-ReadingMode": {
-  "open": 1,
+  "open": 2,
   "closed": 0
  },
  "birugit/zotero-grounded-qa": {
@@ -3439,7 +3439,7 @@
  },
  "daeh/zotero-citation-tally": {
   "open": 3,
-  "closed": 18
+  "closed": 19
  },
  "daeh/zotero-markdb-connect": {
   "open": 11,
@@ -3518,7 +3518,7 @@
   "closed": 0
  },
  "dcartertod/zotero-plugins": {
-  "open": 7,
+  "open": 8,
   "closed": 38
  },
  "dcondrey/zotero-validate": {
@@ -4344,6 +4344,10 @@
   "open": 2,
   "closed": 2
  },
+ "iliasbeshimov/zotero-source-finder": {
+  "open": 0,
+  "closed": 0
+ },
  "ilker-golcuk/zotero-plugins": {
   "open": 0,
   "closed": 0
@@ -4597,11 +4601,11 @@
  },
  "jorgepb96/nodus": {
   "open": 1,
-  "closed": 585
+  "closed": 587
  },
  "jorgepb96/nodus-for-zotero": {
   "open": 0,
-  "closed": 20
+  "closed": 22
  },
  "josesiqueira/zotero-bibliometero": {
   "open": 1,
@@ -4695,7 +4699,7 @@
   "closed": 4
  },
  "justinribeiro/zotero-google-scholar-citation-count": {
-  "open": 16,
+  "open": 17,
   "closed": 36
  },
  "jwd12138/paper-connect-updates": {
@@ -4905,7 +4909,7 @@
   "closed": 0
  },
  "l0o0/Garden-for-Zotero": {
-  "open": 1,
+  "open": 3,
   "closed": 18
  },
  "l0o0/MagicZotero": {
@@ -5084,7 +5088,7 @@
   "closed": 0
  },
  "lisontowind/zotero-copilot": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "lisontowind/zotero-mineru": {
@@ -5175,7 +5179,7 @@
   "closed": 0
  },
  "lostwildland/zotero-extra-columns": {
-  "open": 0,
+  "open": 4,
   "closed": 0
  },
  "louis1642/zotero-trackpad-navigation": {
@@ -5825,7 +5829,7 @@
   "closed": 5
  },
  "quertt/zotero-keyword-highlighter": {
-  "open": 1,
+  "open": 2,
   "closed": 1
  },
  "quillamio/bilingual-reader": {
@@ -6349,7 +6353,7 @@
   "closed": 2
  },
  "steven-jianhao-li/zotero-AI-Butler": {
-  "open": 4,
+  "open": 5,
   "closed": 190
  },
  "steven-jianhao-li/zotero-AI-Butler-Fang": {
@@ -6568,7 +6572,7 @@
   "closed": 0
  },
  "urschrei/pdferret": {
-  "open": 1,
+  "open": 2,
   "closed": 0
  },
  "urtzienriquez/zotero.nvim": {
@@ -6872,7 +6876,7 @@
  },
  "wxs0625/zotero-si-auto-attach": {
   "open": 0,
-  "closed": 0
+  "closed": 1
  },
  "wyhao2333/zotero-paperpilot": {
   "open": 0,
@@ -7079,7 +7083,7 @@
   "closed": 0
  },
  "yilewang/llm-for-zotero": {
-  "open": 186,
+  "open": 187,
   "closed": 227
  },
  "yimmy23/zotero-refs": {
