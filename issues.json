@@ -590,7 +590,7 @@
   "closed": 0
  },
  "Cydoimos/zotero-abbreviation-helper": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "Daaaaxianer/llm-paper-chat": {
@@ -701,7 +701,7 @@
   "closed": 0
  },
  "EEEEgoose/ocrflow": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "ET06731/zotero-paper2slides": {
@@ -785,7 +785,7 @@
   "closed": 0
  },
  "FluentRead/FluentRead": {
-  "open": 47,
+  "open": 48,
   "closed": 332
  },
  "ForsakenDelusion/zotero-canvas-chat": {
@@ -873,8 +873,8 @@
   "closed": 0
  },
  "GroundbreakerLhy/CCF-Rank": {
-  "open": 1,
-  "closed": 16
+  "open": 0,
+  "closed": 17
  },
  "Gty0709/ZoteroAGY": {
   "open": 0,
@@ -1645,7 +1645,7 @@
   "closed": 0
  },
  "MuiseDestiny/zotero-attanger": {
-  "open": 0,
+  "open": 2,
   "closed": 255
  },
  "MuiseDestiny/zotero-citation": {
@@ -1865,7 +1865,7 @@
   "closed": 0
  },
  "PubPeerFoundation/pubpeer_zotero_plugin": {
-  "open": 3,
+  "open": 4,
   "closed": 29
  },
  "Purushka/zotero-concept-explorer": {
@@ -2128,8 +2128,8 @@
   "closed": 13
  },
  "SolveSaint/RSSrch-for-Zotero": {
-  "open": 3,
-  "closed": 8
+  "open": 2,
+  "closed": 9
  },
  "Soohwan-Lee/zotero-to-notebooklm": {
   "open": 0,
@@ -2164,7 +2164,7 @@
   "closed": 0
  },
  "StarKujo/zotero-wordbook": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "StarlitSky27/zotero-renameAttachments": {
@@ -2184,7 +2184,7 @@
   "closed": 0
  },
  "Sum-su/yaobian-zotero": {
-  "open": 1,
+  "open": 2,
   "closed": 1
  },
  "Sum-su/zotero-js-bridge": {
@@ -2567,7 +2567,7 @@
   "closed": 0
  },
  "XuebaStudy/zotero10-hide-citation-highlights": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "XvHaoR/paper-translation-master": {
@@ -3302,7 +3302,7 @@
   "closed": 0
  },
  "chen7447/item-pane-organizer-zotero": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "chen7447/journal-tags": {
@@ -3641,7 +3641,7 @@
   "closed": 0
  },
  "dzackgarza/zotero-local-write-api": {
-  "open": 12,
+  "open": 13,
   "closed": 33
  },
  "e1025/zotero_mistral_ocr": {
@@ -3738,7 +3738,7 @@
  },
  "etShaw-zh/zotracer": {
   "open": 1,
-  "closed": 13
+  "closed": 19
  },
  "ethanwillis/zotero-scihub": {
   "open": 21,
@@ -3817,7 +3817,7 @@
   "closed": 0
  },
  "fenghsu2019/zotero-mineru-obsidian": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "fenzirong/zotero-zh-info": {
@@ -3921,8 +3921,8 @@
   "closed": 0
  },
  "gaviiiinnnn/zotero-settings-sync": {
-  "open": 5,
-  "closed": 2
+  "open": 4,
+  "closed": 3
  },
  "gchapron/ZoteroMultipleLibraries": {
   "open": 0,
@@ -4041,7 +4041,7 @@
   "closed": 0
  },
  "guaguastandup/zotero-pdf2zh": {
-  "open": 40,
+  "open": 41,
   "closed": 245
  },
  "guanjunz432-ctrl/zotero-bilingual-reader": {
@@ -4589,7 +4589,7 @@
  },
  "jorgepb96/nodus-for-zotero": {
   "open": 0,
-  "closed": 22
+  "closed": 29
  },
  "jorgepb96/nodus-research": {
   "open": 1,
@@ -4608,7 +4608,7 @@
   "closed": 0
  },
  "josesiqueira/zotero-stylero": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "josesiqueira/zotero-watch-folder": {
@@ -5341,11 +5341,11 @@
   "closed": 0
  },
  "mjthoraval/Weavero": {
-  "open": 1,
+  "open": 4,
   "closed": 52
  },
  "mkant18/zotero_law": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "mlava/scholar-sidekick-zotero": {
@@ -5432,7 +5432,7 @@
   "closed": 0
  },
  "najibprog/zotero-reference-checker": {
-  "open": 1,
+  "open": 2,
   "closed": 1
  },
  "naulonapp/naulon-zotero": {
@@ -5624,7 +5624,7 @@
   "closed": 8
  },
  "panhh0804/folio-zotero": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "paolovolterra/Zotpush": {
@@ -5754,7 +5754,7 @@
   "closed": 0
  },
  "poesein/ZotRadar": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "poimaino/ScanFixer": {
@@ -6793,7 +6793,7 @@
   "closed": 88
  },
  "windingwind/zotero-pdf-translate": {
-  "open": 7,
+  "open": 8,
   "closed": 1085
  },
  "windingwind/zotero-plugin-template": {
@@ -7075,12 +7075,12 @@
   "closed": 0
  },
  "yilewang/llm-for-zotero": {
-  "open": 187,
+  "open": 188,
   "closed": 228
  },
  "yimmy23/zotero-refs": {
-  "open": 3,
-  "closed": 1
+  "open": 0,
+  "closed": 4
  },
  "yimmy23/zotero-zest": {
   "open": 1,
