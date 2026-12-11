@@ -785,7 +785,7 @@
   "closed": 0
  },
  "FluentRead/FluentRead": {
-  "open": 46,
+  "open": 47,
   "closed": 332
  },
  "ForsakenDelusion/zotero-canvas-chat": {
@@ -800,7 +800,7 @@
   "open": 0,
   "closed": 0
  },
- "Frankkk1912/ai4s-literature-workbench": {
+ "Frankkk1912/xpolar": {
   "open": 0,
   "closed": 0
  },
@@ -2128,7 +2128,7 @@
   "closed": 13
  },
  "SolveSaint/RSSrch-for-Zotero": {
-  "open": 2,
+  "open": 3,
   "closed": 8
  },
  "Soohwan-Lee/zotero-to-notebooklm": {
@@ -3952,10 +3952,6 @@
   "open": 0,
   "closed": 0
  },
- "gesongping/Changed-Reference-Linker": {
-  "open": 0,
-  "closed": 0
- },
  "giaogiaogiaoluan/zhiyi-pdf": {
   "open": 0,
   "closed": 0
@@ -4591,13 +4587,13 @@
   "open": 0,
   "closed": 0
  },
- "jorgepb96/nodus": {
-  "open": 1,
-  "closed": 590
- },
  "jorgepb96/nodus-for-zotero": {
   "open": 0,
   "closed": 22
+ },
+ "jorgepb96/nodus-research": {
+  "open": 1,
+  "closed": 590
  },
  "josesiqueira/zotero-bibliometero": {
   "open": 1,
@@ -4976,8 +4972,8 @@
   "closed": 0
  },
  "leike0813/zotero-agents": {
-  "open": 5,
-  "closed": 92
+  "open": 3,
+  "closed": 94
  },
  "leisongju/zotero-hjfy-split-reader-cn": {
   "open": 1,
@@ -5345,8 +5341,8 @@
   "closed": 0
  },
  "mjthoraval/Weavero": {
-  "open": 2,
-  "closed": 50
+  "open": 1,
+  "closed": 52
  },
  "mkant18/zotero_law": {
   "open": 0,
