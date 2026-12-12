@@ -123,7 +123,7 @@
   "closed": 0
  },
  "54yyyu/zotero-mcp": {
-  "open": 43,
+  "open": 44,
   "closed": 343
  },
  "577glq/scholarlens": {
@@ -315,6 +315,10 @@
   "closed": 5
  },
  "Aspray166/zotero-archiver": {
+  "open": 0,
+  "closed": 0
+ },
+ "Asstrole/zotero-taxonomy-notetaker": {
   "open": 0,
   "closed": 0
  },
@@ -785,8 +789,8 @@
   "closed": 0
  },
  "FluentRead/FluentRead": {
-  "open": 48,
-  "closed": 332
+  "open": 29,
+  "closed": 352
  },
  "ForsakenDelusion/zotero-canvas-chat": {
   "open": 0,
@@ -1640,6 +1644,10 @@
   "open": 1,
   "closed": 1
  },
+ "Mrxixixixi/XiTags": {
+  "open": 0,
+  "closed": 0
+ },
  "Muanyan-mjq/zotero-interlinear": {
   "open": 1,
   "closed": 0
@@ -2077,6 +2085,10 @@
  },
  "Seraphina523/zotero-ai-assistant": {
   "open": 1,
+  "closed": 0
+ },
+ "ShAn3003/ellipse-study-releases": {
+  "open": 0,
   "closed": 0
  },
  "ShZhao27208/ZotAgent": {
@@ -4503,6 +4515,10 @@
   "open": 1,
   "closed": 0
  },
+ "jianglinghan/Zotero-copy-attachment-url": {
+  "open": 0,
+  "closed": 0
+ },
  "jiaojiaodubai/banyan": {
   "open": 0,
   "closed": 0
@@ -5210,6 +5226,10 @@
   "open": 0,
   "closed": 0
  },
+ "luckilygou86/research-copilot-zotero": {
+  "open": 0,
+  "closed": 0
+ },
  "luluyang928/zotero-paper-guide": {
   "open": 0,
   "closed": 0
@@ -5572,6 +5592,10 @@
   "closed": 0
  },
  "onyxaegis/zotero-tag-cited": {
+  "open": 0,
+  "closed": 0
+ },
+ "oomol-lab/zotero-pdf-craft": {
   "open": 0,
   "closed": 0
  },
@@ -6622,6 +6646,10 @@
   "open": 0,
   "closed": 0
  },
+ "vikrantsantor1/zotero-fill-missing-metadata": {
+  "open": 0,
+  "closed": 0
+ },
  "vincent929-cyber/survey-papers-to-zotero": {
   "open": 0,
   "closed": 0
@@ -7169,6 +7197,10 @@
  "yuweidong/zotero-texlink": {
   "open": 0,
   "closed": 1
+ },
+ "yuwenfu9/zotero-huawei-drive": {
+  "open": 0,
+  "closed": 0
  },
  "yuyichao/zotero-tray": {
   "open": 0,
