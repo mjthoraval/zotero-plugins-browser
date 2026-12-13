@@ -123,7 +123,7 @@
   "closed": 0
  },
  "54yyyu/zotero-mcp": {
-  "open": 44,
+  "open": 45,
   "closed": 343
  },
  "577glq/scholarlens": {
@@ -558,6 +558,10 @@
   "disabled": true
  },
  "CorsiQa/zotero-better-annotations": {
+  "open": 0,
+  "closed": 0
+ },
+ "CorsiQa/zotero-better-tabs": {
   "open": 0,
   "closed": 0
  },
@@ -1256,6 +1260,10 @@
   "open": 0,
   "closed": 0
  },
+ "Kohbach/zotero-author-merge": {
+  "open": 0,
+  "closed": 0
+ },
  "Kohirus/super-scholar": {
   "open": 0,
   "closed": 0
@@ -1653,8 +1661,8 @@
   "closed": 0
  },
  "MuiseDestiny/zotero-attanger": {
-  "open": 2,
-  "closed": 255
+  "open": 0,
+  "closed": 257
  },
  "MuiseDestiny/zotero-citation": {
   "open": 63,
@@ -2567,6 +2575,10 @@
   "open": 0,
   "closed": 0
  },
+ "XinJZhou/zotero-tray": {
+  "open": 0,
+  "closed": 0
+ },
  "XoYaPeng/zotero-hide-fields": {
   "open": 3,
   "closed": 0
@@ -3210,7 +3222,7 @@
   "closed": 0
  },
  "brian-j-griffith/StorScan": {
-  "open": 1,
+  "open": 2,
   "closed": 0
  },
  "brigealong/zotero-mcp-enhanced": {
@@ -4812,6 +4824,10 @@
  "kiastien/zotodo": {
   "disabled": true
  },
+ "kilianrouge/zotero-greylit": {
+  "open": 0,
+  "closed": 0
+ },
  "kimstitute/zotero-obsidian-connector": {
   "open": 0,
   "closed": 0
@@ -5106,10 +5122,6 @@
  "lisontowind/zotero-mineru": {
   "open": 1,
   "closed": 7
- },
- "lisontowind/zotero-tray": {
-  "open": 0,
-  "closed": 0
  },
  "liuaustin/zotero-pdf-mem-cleanup": {
   "open": 1,
