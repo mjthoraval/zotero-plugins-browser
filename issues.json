@@ -825,7 +825,7 @@
   "closed": 0
  },
  "FluentRead/FluentRead": {
-  "open": 13,
+  "open": 14,
   "closed": 369
  },
  "ForsakenDelusion/zotero-canvas-chat": {
@@ -1178,7 +1178,7 @@
   "closed": 0
  },
  "JeRrySun-Yong/zotero-translate": {
-  "open": 0,
+  "open": 3,
   "closed": 0
  },
  "Jellyjujube/jujube-zotero-joplin": {
@@ -1725,7 +1725,7 @@
   "closed": 154
  },
  "MuiseDestiny/zotero-style": {
-  "open": 0,
+  "open": 1,
   "closed": 1309
  },
  "Myang-print/zotero-codex-bridge": {
@@ -1925,8 +1925,8 @@
   "closed": 0
  },
  "PubPeerFoundation/pubpeer_zotero_plugin": {
-  "open": 4,
-  "closed": 29
+  "open": 3,
+  "closed": 30
  },
  "Purushka/zotero-concept-explorer": {
   "open": 0,
@@ -3294,8 +3294,8 @@
   "closed": 0
  },
  "bpiwowar/zotero-remarkable-sync": {
-  "open": 1,
-  "closed": 2
+  "open": 0,
+  "closed": 3
  },
  "brant-ruan/zotero-kentridge": {
   "open": 1,
@@ -4113,7 +4113,7 @@
   "closed": 0
  },
  "groele/Zotero-BridgeFlow": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "groele/Zotero-CiteFlow": {
@@ -4157,7 +4157,7 @@
   "closed": 0
  },
  "guaguastandup/zotero-pdf2zh": {
-  "open": 42,
+  "open": 44,
   "closed": 245
  },
  "guanjunz432-ctrl/zotero-bilingual-reader": {
@@ -4600,6 +4600,10 @@
   "closed": 0
  },
  "jensen-zheng-cmd/Recto-plugin": {
+  "open": 0,
+  "closed": 0
+ },
+ "jeremyliew7/Excalidraw-for-Zotero": {
   "open": 0,
   "closed": 0
  },
@@ -5116,7 +5120,7 @@
   "closed": 0
  },
  "lelelelelelelelelelelelele/arxiv-marker": {
-  "open": 1,
+  "open": 2,
   "closed": 1
  },
  "lemingshen/Prism": {
@@ -5489,8 +5493,8 @@
   "closed": 0
  },
  "mjthoraval/Weavero": {
-  "open": 5,
-  "closed": 52
+  "open": 6,
+  "closed": 54
  },
  "mkant18/zotero_law": {
   "open": 1,
@@ -7259,7 +7263,7 @@
   "closed": 0
  },
  "yilewang/llm-for-zotero": {
-  "open": 188,
+  "open": 189,
   "closed": 228
  },
  "yimmy23/zotero-refs": {
