@@ -1739,11 +1739,6 @@
   "slug": "estravon-plugin",
   "why": "it contacts the developer's server: api.estravon.com"
  },
- "understandlxy/mineru-html-parser-zotero": {
-  "grade": "A",
-  "slug": "mineru-html-parser-zotero",
-  "why": "every code check came out low"
- },
  "volatile-static/Chartero": {
   "grade": "B",
   "slug": "chartero",
@@ -2830,9 +2825,9 @@
   "why": "it contacts a server we couldn't identify: api.turath.io"
  },
  "iliasbeshimov/zotero-source-finder": {
-  "grade": "A",
+  "grade": "A+",
   "slug": "zotero-source-finder",
-  "why": "every code check came out low"
+  "why": "every code check came out low, and our live test in Zotero found nothing unexpected"
  },
  "vdcmathieu/zotero-ai-toolkit": {
   "grade": "A",
@@ -9452,6 +9447,11 @@
  "thunder4688/researchdesk": {
   "grade": "A",
   "slug": "researchdesk",
+  "why": "every code check came out low"
+ },
+ "ste-tuf/zotero_tag_declutter": {
+  "grade": "A",
+  "slug": "zotero-tag-declutter",
   "why": "every code check came out low"
  }
 }
