@@ -127,7 +127,7 @@
   "closed": 0
  },
  "54yyyu/zotero-mcp": {
-  "open": 46,
+  "open": 50,
   "closed": 342
  },
  "577glq/scholarlens": {
@@ -252,7 +252,7 @@
  },
  "AllanChain/zotero-sort-by-color-tag": {
   "open": 0,
-  "closed": 0
+  "closed": 1
  },
  "Alleyf/zotero-duplicate-cleaner": {
   "open": 1,
@@ -626,6 +626,10 @@
   "closed": 0
  },
  "Dartagnannn/zotero-yuewei": {
+  "open": 0,
+  "closed": 0
+ },
+ "DavidZilbert/zotero-quote-card": {
   "open": 0,
   "closed": 0
  },
@@ -1277,7 +1281,7 @@
   "closed": 0
  },
  "KeiYuHin/zotero-obsidian-bridge": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "KeqiYe/Zotero-AI-Classifier": {
@@ -1689,7 +1693,7 @@
   "closed": 0
  },
  "Muanyan-mjq/zotero-interlinear": {
-  "open": 1,
+  "open": 2,
   "closed": 0
  },
  "MuiseDestiny/zotero-attanger": {
@@ -2839,7 +2843,7 @@
   "closed": 0
  },
  "ZorroStardust/zotero-vim-plus": {
-  "open": 2,
+  "open": 3,
   "closed": 8
  },
  "Zotero-Cat/Zotero-Cat": {
@@ -3474,7 +3478,7 @@
   "closed": 0
  },
  "cnzotero/zotero-community": {
-  "open": 1,
+  "open": 2,
   "closed": 2
  },
  "cnzotero/zotero-plugin-market": {
@@ -4592,7 +4596,7 @@
   "closed": 1
  },
  "jderrfuss/zotero-narrative-citations": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "jeff-jw-wang/zotero-llm-assistant": {
@@ -4815,7 +4819,7 @@
   "closed": 0
  },
  "justanotherjurastudent/zotero_Book-Group": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "justanotherjurastudent/zotero_FlexAnnotate": {
@@ -5497,7 +5501,7 @@
   "closed": 0
  },
  "mjthoraval/Weavero": {
-  "open": 6,
+  "open": 8,
   "closed": 54
  },
  "mkant18/zotero_law": {
@@ -6048,7 +6052,7 @@
   "disabled": true
  },
  "reginalluna/zotero-reading-tracker": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "relativity143/paperbridge-zotero": {
@@ -6382,7 +6386,7 @@
   "closed": 0
  },
  "situkangsayur/zotero-github-plugin": {
-  "open": 1,
+  "open": 2,
   "closed": 0
  },
  "situkangsayur/zotero-graphanalysis-plugin": {
@@ -6493,7 +6497,7 @@
   "disabled": true
  },
  "sstraume97/zotero-highlight-popup-ui-plugin": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "sswaccount/PaperBridge-Zotero": {
@@ -6705,7 +6709,7 @@
   "closed": 0
  },
  "tsmdt/zotero-tagwiz": {
-  "open": 0,
+  "open": 1,
   "closed": 6
  },
  "ub-unibe-ch/zotero-swissbib-bb-locations": {
@@ -6822,7 +6826,7 @@
   "disabled": true
  },
  "volatile-static/Chartero": {
-  "open": 33,
+  "open": 34,
   "closed": 115
  },
  "volatile-static/zotero-reading-bridge": {
@@ -6925,7 +6929,7 @@
   "closed": 0
  },
  "williamslay/Zotero-FigureGuard": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "windfollowingheart/deepseek-for-zotero": {
@@ -7540,7 +7544,7 @@
   "closed": 0
  },
  "zpeters/zotero-random-read": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "zqh666666666/paper-lens-zotero": {
