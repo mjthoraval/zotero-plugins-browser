@@ -127,7 +127,7 @@
   "closed": 0
  },
  "54yyyu/zotero-mcp": {
-  "open": 50,
+  "open": 51,
   "closed": 342
  },
  "577glq/scholarlens": {
@@ -1416,7 +1416,7 @@
   "closed": 0
  },
  "Liozhang/z-search": {
-  "open": 1,
+  "open": 2,
   "closed": 0
  },
  "Liozhang/z-transplit": {
@@ -2005,6 +2005,10 @@
   "closed": 0
  },
  "Reborker/reta-ai-chat": {
+  "open": 0,
+  "closed": 0
+ },
+ "Recatcher27/zotero-dsh-translate": {
   "open": 0,
   "closed": 0
  },
@@ -3478,8 +3482,8 @@
   "closed": 0
  },
  "cnzotero/zotero-community": {
-  "open": 1,
-  "closed": 3
+  "open": 0,
+  "closed": 4
  },
  "cnzotero/zotero-plugin-market": {
   "open": 0,
@@ -3506,8 +3510,8 @@
   "closed": 0
  },
  "cookjohn/zotero-mcp": {
-  "open": 14,
-  "closed": 72
+  "open": 10,
+  "closed": 80
  },
  "core-hn/hypothesis2zotero": {
   "open": 0,
@@ -3757,8 +3761,8 @@
   "closed": 0
  },
  "dzackgarza/zotero-local-write-api": {
-  "open": 12,
-  "closed": 34
+  "open": 10,
+  "closed": 36
  },
  "e1025/zotero_mistral_ocr": {
   "open": 0,
@@ -4162,7 +4166,7 @@
  },
  "guaguastandup/zotero-pdf2zh": {
   "open": 41,
-  "closed": 253
+  "closed": 254
  },
  "guanjunz432-ctrl/zotero-bilingual-reader": {
   "open": 0,
@@ -5501,8 +5505,8 @@
   "closed": 0
  },
  "mjthoraval/Weavero": {
-  "open": 8,
-  "closed": 55
+  "open": 9,
+  "closed": 58
  },
  "mkant18/zotero_law": {
   "open": 1,
@@ -6064,7 +6068,7 @@
   "closed": 3
  },
  "retorquere/zotero-better-bibtex": {
-  "open": 47,
+  "open": 48,
   "closed": 2561
  },
  "retorquere/zotero-date-from-last-modified": {
@@ -6553,7 +6557,7 @@
   "closed": 2
  },
  "swcxito/zotero-ai-bar": {
-  "open": 0,
+  "open": 1,
   "closed": 10
  },
  "swsquaredstudio/zotero-paper-learning": {
@@ -6685,8 +6689,8 @@
   "closed": 0
  },
  "tianlrz/zotero-reading-bilingual": {
-  "open": 3,
-  "closed": 1
+  "open": 0,
+  "closed": 4
  },
  "tiberavonltd/estravon-plugin": {
   "open": 0,
@@ -7079,7 +7083,7 @@
   "closed": 0
  },
  "wzs2004/zotero-duxiu-meta": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "xamspanda/zotero-kokoro-tts": {
@@ -7184,7 +7188,7 @@
  },
  "xujialiu/Zotero-OpenReader": {
   "open": 0,
-  "closed": 283
+  "closed": 285
  },
  "xutaoya/paper-mind": {
   "open": 0,
@@ -7280,7 +7284,7 @@
  },
  "yilewang/llm-for-zotero": {
   "open": 190,
-  "closed": 233
+  "closed": 234
  },
  "yimmy23/zotero-refs": {
   "open": 0,
