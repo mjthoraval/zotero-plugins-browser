@@ -880,6 +880,10 @@
   "open": 0,
   "closed": 0
  },
+ "Geezer565/zotero-paperdesk": {
+  "open": 0,
+  "closed": 0
+ },
  "GenePad/wps-citation": {
   "open": 0,
   "closed": 0
@@ -3526,7 +3530,7 @@
   "closed": 0
  },
  "cookjohn/zotero-mcp": {
-  "open": 10,
+  "open": 11,
   "closed": 80
  },
  "core-hn/KOBO2Zotero": {
@@ -3781,8 +3785,8 @@
   "closed": 0
  },
  "dzackgarza/zotero-local-write-api": {
-  "open": 9,
-  "closed": 38
+  "open": 8,
+  "closed": 39
  },
  "e1025/zotero_mistral_ocr": {
   "open": 0,
@@ -4033,8 +4037,8 @@
   "closed": 45
  },
  "fuchsi3010/zotero-selection-popup-on-alt": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "fulinrenjian/zotero-reliable-translate": {
   "open": 0,
@@ -4400,6 +4404,10 @@
   "open": 0,
   "closed": 0
  },
+ "hyper4saken/zotero-to-joplin": {
+  "open": 0,
+  "closed": 0
+ },
  "hyunhwan-bcm/zotero-kindle-sync": {
   "open": 0,
   "closed": 0
@@ -4573,7 +4581,7 @@
   "closed": 0
  },
  "jacob-rosenthal/zotero-pin": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "jadense-ai/jadense-in-zotero": {
@@ -4786,9 +4794,6 @@
  "josesiqueira/zotero-watch-folder": {
   "open": 13,
   "closed": 6
- },
- "joshgao22/ZoteroCitationCountsManager": {
-  "disabled": true
  },
  "jr-xing/2026-10-24-zotero-rich-comment-panel": {
   "open": 0,
@@ -5180,6 +5185,10 @@
   "closed": 0
  },
  "leobba/litflow": {
+  "open": 0,
+  "closed": 0
+ },
+ "lescribeaudio/zotero-lescribeaudio-srt-fr": {
   "open": 0,
   "closed": 0
  },
@@ -6933,7 +6942,7 @@
   "closed": 0
  },
  "wdcpclover/ai4paper": {
-  "open": 1,
+  "open": 2,
   "closed": 26
  },
  "weilr/zotero-scholium": {
