@@ -322,6 +322,10 @@
   "open": 0,
   "closed": 0
  },
+ "Asstrole/zotero-taxonomy-triage": {
+  "open": 0,
+  "closed": 1
+ },
  "AstralScarsMoonshadow/zotero-paper-mind": {
   "open": 1,
   "closed": 0
@@ -853,6 +857,10 @@
   "closed": 0
  },
  "Futuresxy/Zotero-MinerU-Translator": {
+  "open": 0,
+  "closed": 0
+ },
+ "GISERlp/zotero-local-llm-qa": {
   "open": 0,
   "closed": 0
  },
@@ -1732,11 +1740,19 @@
   "open": 1,
   "closed": 1309
  },
+ "MuxiZhaoyang/zotero-colorful-tags": {
+  "open": 0,
+  "closed": 0
+ },
  "Myang-print/zotero-codex-bridge": {
   "open": 0,
   "closed": 0
  },
  "N1116839/scu-apa7": {
+  "open": 0,
+  "closed": 0
+ },
+ "NANASSKY/deepseek-in-zotero": {
   "open": 0,
   "closed": 0
  },
@@ -2265,6 +2281,10 @@
  },
  "StevenShen3641/Zotero-Core-Ranking": {
   "open": 1,
+  "closed": 0
+ },
+ "Sufjan0/Zoteroread1.3": {
+  "open": 0,
   "closed": 0
  },
  "Sum-su/yaobian-zotero": {
@@ -3789,8 +3809,8 @@
   "closed": 0
  },
  "dzackgarza/zotero-local-write-api": {
-  "open": 9,
-  "closed": 38
+  "open": 8,
+  "closed": 39
  },
  "e1025/zotero_mistral_ocr": {
   "open": 0,
@@ -4204,6 +4224,10 @@
   "open": 0,
   "closed": 0
  },
+ "gulubao/zotero-audiocpp-reader": {
+  "open": 0,
+  "closed": 0
+ },
  "gulubao/zotero-eleven": {
   "open": 0,
   "closed": 0
@@ -4472,10 +4496,6 @@
   "open": 0,
   "closed": 1
  },
- "ifeitao/zotero-finance": {
-  "open": 0,
-  "closed": 0
- },
  "iftechio/zotero-cocotranslate": {
   "open": 0,
   "closed": 0
@@ -4568,7 +4588,7 @@
   "open": 0,
   "closed": 2
  },
- "izjxnxn/ZoteroMinerU": {
+ "izjxnxn/PaperSail": {
   "open": 0,
   "closed": 0
  },
@@ -4828,6 +4848,10 @@
   "closed": 0
  },
  "juandodyk/my-zotero-ocr": {
+  "open": 0,
+  "closed": 0
+ },
+ "juandodyk/zotero-codex-bridge": {
   "open": 0,
   "closed": 0
  },
@@ -6994,7 +7018,7 @@
   "closed": 0
  },
  "williamslay/Zotero-FigureGuard": {
-  "open": 0,
+  "open": 1,
   "closed": 1
  },
  "windfollowingheart/deepseek-for-zotero": {
@@ -7340,7 +7364,7 @@
   "closed": 236
  },
  "yimmy23/zotero-refs": {
-  "open": 0,
+  "open": 1,
   "closed": 4
  },
  "yimmy23/zotero-zest": {
