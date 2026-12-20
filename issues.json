@@ -263,7 +263,7 @@
   "closed": 0
  },
  "Alphainfix/AlphainZ": {
-  "open": 1,
+  "open": 3,
   "closed": 0
  },
  "Amogh-Joshi/zotero-rsvp": {
@@ -829,7 +829,7 @@
   "closed": 0
  },
  "FluentRead/FluentRead": {
-  "open": 17,
+  "open": 18,
   "closed": 369
  },
  "ForsakenDelusion/zotero-canvas-chat": {
@@ -3809,8 +3809,8 @@
   "closed": 0
  },
  "dzackgarza/zotero-local-write-api": {
-  "open": 8,
-  "closed": 39
+  "open": 7,
+  "closed": 41
  },
  "e1025/zotero_mistral_ocr": {
   "open": 0,
@@ -4173,7 +4173,7 @@
   "closed": 0
  },
  "groele/Zotero-BridgeFlow": {
-  "open": 1,
+  "open": 3,
   "closed": 0
  },
  "groele/Zotero-CiteFlow": {
@@ -4521,7 +4521,7 @@
   "closed": 4
  },
  "iliasbeshimov/zotero-source-finder": {
-  "open": 0,
+  "open": 2,
   "closed": 0
  },
  "ilker-golcuk/zotero-plugins": {
@@ -4557,8 +4557,8 @@
   "closed": 0
  },
  "introfini/ZotSeek": {
-  "open": 5,
-  "closed": 49
+  "open": 3,
+  "closed": 51
  },
  "introfini/mcp-server-zotero-dev": {
   "open": 9,
@@ -6185,7 +6185,7 @@
   "closed": 0
  },
  "rischconsulting/citation-phoenix": {
-  "open": 5,
+  "open": 6,
   "closed": 4
  },
  "rnicrosoft-studio/zot-plus-plus": {
@@ -7361,7 +7361,7 @@
  },
  "yilewang/llm-for-zotero": {
   "open": 188,
-  "closed": 236
+  "closed": 238
  },
  "yimmy23/zotero-refs": {
   "open": 1,
@@ -7508,7 +7508,7 @@
   "closed": 0
  },
  "zerolfl/zotero-split-view-reader": {
-  "open": 5,
+  "open": 6,
   "closed": 11
  },
  "zerollpaper/zotero-hover-translate": {
