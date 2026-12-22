@@ -25,6 +25,10 @@
     --bad: #cf222e;
     --grade-good: #1a7f37;
     --grade-mid: #9a6700;
+    --funnel-stem: #b07400;
+    --on-line: rgb(94 106 210 / 95%);
+    --on-fill: rgb(94 106 210 / 24%);
+    --dot: #4072e5;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   }
   @media (prefers-color-scheme: dark) {
@@ -40,6 +44,10 @@
       --bad: #ff7b72;
       --grade-good: #3fb950;
       --grade-mid: #d29922;
+      --funnel-stem: #fbbf24;
+      --on-line: rgb(150 162 255);
+      --on-fill: rgb(120 134 255 / 40%);
+      --dot: #6b95f0;
     }
   }
   * { box-sizing: border-box; }
@@ -51,7 +59,7 @@
   header .meta a:hover { text-decoration: underline; }
   .controls { display: flex; flex-wrap: wrap; gap: 0.5rem 0.75rem; padding: 0.75rem 1.5rem; border-bottom: 1px solid var(--border); background: var(--bg-alt); }
   .controls input[type="search"] {
-    flex: 1 1 18rem; min-width: 12rem;
+    flex: 1; min-width: 0;
     padding: 0.45rem 0.7rem; border: 1px solid var(--border); border-radius: 6px;
     background: var(--bg); color: var(--fg); font: inherit;
   }
@@ -61,7 +69,7 @@
   /* Tag pills in the colours of syt2's Add-on Market (tagColor() below): the
      tag colour as text, 12% of it as background, 20% as border; solid when on. */
   .chip {
-    cursor: pointer; user-select: none;
+    cursor: pointer; user-select: none; font: inherit; line-height: 1.45;
     color: var(--tag-color, var(--fg));
     background: color-mix(in srgb, var(--tag-color, var(--fg-muted)) 12%, transparent);
     border: 1px solid color-mix(in srgb, var(--tag-color, var(--fg-muted)) 20%, transparent);
@@ -70,6 +78,57 @@
   }
   .chip:hover { background: color-mix(in srgb, var(--tag-color, var(--fg-muted)) 18%, transparent); }
   .chip.on { color: #fff; background: var(--tag-color, var(--chip-bg-on)); border-color: var(--tag-color, var(--chip-bg-on)); }
+  .chip .n { opacity: 0.6; }
+  /* Hidden (Alt+click): the red slash of Weavero's filter tiles, on a tag and on a tile of the funnel alike. */
+  .chip.off, .tile.off {
+    border-color: rgb(220 72 72 / 70%);
+    background: linear-gradient(to top right, transparent calc(50% - 1px), rgb(220 72 72 / 85%) calc(50% - 1px), rgb(220 72 72 / 85%) calc(50% + 1px), transparent calc(50% + 1px)), rgb(220 72 72 / 10%);
+  }
+  .chip:focus-visible, .tile:focus-visible, .funnel:focus-visible, .filters button:focus-visible { outline: 2px solid var(--dot); outline-offset: 1px; }
+  /* The funnel, as Weavero draws it: Zotero's own funnel with an amber stem, a small arrow, a dot when it filters. */
+  .search { flex: 1 1 18rem; min-width: 12rem; display: flex; align-items: center; gap: 0.25rem; position: relative; }
+  .funnel {
+    position: relative; flex: none; width: 34px; height: 34px; padding: 0; border: none; border-radius: 6px;
+    display: inline-flex; align-items: center; justify-content: center; gap: 1px;
+    background: none; color: var(--fg-muted); cursor: pointer;
+  }
+  .funnel:hover, .funnel[aria-expanded="true"] { background: color-mix(in srgb, var(--fg) 10%, transparent); }
+  .funnel svg { display: block; flex: none; }
+  .funnel .stem { fill: var(--funnel-stem); }
+  .funnel.lit::after { content: ""; position: absolute; top: 7px; left: 19px; width: 6px; height: 6px; border-radius: 50%; background: var(--dot); }
+  .filters {
+    position: absolute; top: calc(100% + 6px); right: 0; z-index: 5; width: min(36rem, calc(100vw - 1.5rem));
+    padding: 0.6rem 0.8rem 0.55rem; border: 1px solid var(--border); border-radius: 8px;
+    background: var(--bg); box-shadow: 0 6px 24px rgb(0 0 0 / 30%); font-size: 0.85rem;
+  }
+  .filters[hidden] { display: none; }
+  .filters .top { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem; }
+  .filters .top b { flex: 1; font-weight: 600; }
+  .filters .top button { font: inherit; color: var(--fg); background: none; border: 1px solid var(--border); border-radius: 999px; padding: 0.1rem 0.7rem; cursor: pointer; }
+  .filters .top button:hover { background: var(--bg-alt); }
+  .filters .top button:disabled { opacity: 0.45; cursor: default; }
+  .filters .top .x { padding: 0.1rem 0.5rem; }
+  .facet { display: flex; align-items: baseline; gap: 0.6rem; padding: 0.35rem 0; border-top: 1px solid var(--border); }
+  .facet h3 { flex: none; width: 6.4rem; margin: 0; font-size: 0.8rem; font-weight: 500; color: var(--fg-muted); }
+  .facet .tiles { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; gap: 0.3rem; }
+  .tile {
+    font: inherit; font-size: 0.8rem; line-height: 1.4; color: var(--fg); background: var(--bg-alt); cursor: pointer;
+    border: 1px solid var(--border); border-radius: 5px; padding: 0.12rem 0.5rem; white-space: nowrap; user-select: none;
+  }
+  .tile:hover { background: color-mix(in srgb, var(--fg) 12%, var(--bg)); }
+  .tile .n { color: var(--fg-muted); font-size: 0.92em; margin-left: 0.15em; font-variant-numeric: tabular-nums; }
+  .tile.none { opacity: 0.45; }
+  .tile.on { background: var(--on-fill); border-color: var(--on-line); }
+  .tile .good { color: var(--grade-good); font-weight: 700; }
+  .tile .mid { color: var(--grade-mid); font-weight: 700; }
+  .tile .low { color: var(--bad); font-weight: 700; }
+  .filters .hint { margin-top: 0.35rem; padding-top: 0.4rem; border-top: 1px solid var(--border); color: var(--fg-muted); font-size: 0.78rem; text-align: center; }
+  .empty button { font: inherit; color: var(--link); background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline; }
+  @media (max-width: 34rem) {
+    .filters { right: auto; left: 0; }
+    .facet { display: block; }
+    .facet h3 { width: auto; margin-bottom: 0.25rem; }
+  }
   table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
   /* Column titles pin to the top of the window. That needs NO overflow on any
      ancestor (.table-wrap had overflow-x: auto): an overflow box becomes the
@@ -182,7 +241,16 @@
 </header>
 
 <div class="controls">
-  <input id="q" type="search" placeholder="Search by name, description, author, repo…" autofocus>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search by name, description, author, repo…" autofocus>
+    <button id="funnel" class="funnel" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="filters" aria-label="Filter plugins">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><clipPath id="stem"><rect x="0" y="7" width="16" height="9"/></clipPath>
+        <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M1.99998 1.70711C1.37001 1.07714 1.81618 0 2.70708 0H14.2929C15.1838 0 15.6299 1.07714 15 1.70711L9.99998 6.70711V12.7071L6.99998 15.7071V6.70711L1.99998 1.70711ZM14.2929 1L2.70708 1L7.99998 6.29289V13.2929L8.99998 12.2929V6.29289L14.2929 1Z"/>
+        <path class="stem" clip-path="url(#stem)" fill-rule="evenodd" clip-rule="evenodd" d="M1.99998 1.70711C1.37001 1.07714 1.81618 0 2.70708 0H14.2929C15.1838 0 15.6299 1.07714 15 1.70711L9.99998 6.70711V12.7071L6.99998 15.7071V6.70711L1.99998 1.70711ZM14.2929 1L2.70708 1L7.99998 6.29289V13.2929L8.99998 12.2929V6.29289L14.2929 1Z"/></svg>
+      <svg width="8" height="8" viewBox="0 0 8 8" aria-hidden="true"><path fill="none" stroke="currentColor" d="M1.5 3L4 5.5L6.5 3"/></svg>
+    </button>
+    <div id="filters" class="filters" role="dialog" aria-label="Filter plugins" hidden></div>
+  </div>
   <label>Zotero
     <select id="z-target"><option value="">any</option></select>
   </label>
@@ -240,7 +308,7 @@
   </table>
 </div>
 
-<div id="empty" class="empty" hidden>No plugins match.</div>
+<div id="empty" class="empty" hidden>No plugins match. <button id="clearAll" type="button">Clear the filters</button></div>
 <div id="ratingTip" class="rating-tip" aria-hidden="true" hidden></div>
 
 <script>
@@ -279,6 +347,7 @@ const ALLOWED_ZOTERO_MAJOR = 11;
 const ALLOWED_MAX_VERSION = "11.*";
 const COMPAT_RULE_URL = "https://www.zotero.org/support/dev/zotero_11_for_developers#updating_plugin_compatibility";
 
+const DAY = 86400000;
 const SORT_DEFAULT = "stars-desc";
 const SORT_RE = /^(name|stars|rating|updated|downloads|first|issues|size)-(asc|desc)$/;
 
@@ -625,6 +694,50 @@ function zFromURL() {
   return z && /^\d+$/.test(z) ? z : "";
 }
 
+// What the funnel filters, a line of tiles each. `of` gives the plugin's value, one of `values`' first members
+// (a value not there -- no date known -- is in no tile). The periods and sizes do not overlap, so that
+// Alt+click hides exactly what its tile counts.
+const days = iso => iso ? (Date.now() - Date.parse(iso)) / DAY : null;
+const PERIODS = [["1m", "< 1 mo"], ["6m", "1–6 mo"], ["1y", "6–12 mo"], ["2y", "1–2 yr"], ["old", "> 2 yr"]];
+const period = iso => { const d = days(iso); return d == null ? "" : d < 30 ? "1m" : d < 183 ? "6m" : d < 365 ? "1y" : d < 730 ? "2y" : "old"; };
+const AMOUNTS = [["0", "0"], ["1", "1–9"], ["10", "10–99"], ["100", "100–999"], ["1000", "1k+"]];
+const amount = n => n == null ? "" : n < 1 ? "0" : n < 10 ? "1" : n < 100 ? "10" : n < 1000 ? "100" : "1000";
+const FACETS = [
+  { key: "rating", label: "Rating", tip: "Grade from the Zotero Plugins Atlas",
+    values: [["A+", "A+"], ["A", "A"], ["B", "B"], ["C", "C"], ["none", "Not Rated"]],
+    of: p => { const g = state.atlas[p.repo]?.grade; return GRADES[g] ? g : "none"; } },
+  { key: "updated", label: "Last Updated", tip: "Age of the latest release", values: PERIODS, of: p => period(lastUpdated(p)) },
+  { key: "first", label: "First Release", tip: "Age of the plugin's first GitHub release", values: PERIODS, of: p => period(state.firstRelease[p.repo]) },
+  { key: "stars", label: "Stars", tip: "Stars on GitHub", values: AMOUNTS, of: p => amount(p.stars ?? p.star ?? null) },
+  { key: "dl", label: "Downloads", tip: "Downloads of the latest version", values: [...AMOUNTS, ["none", "Not Counted"]], of: p => amount(latestDownloads(p)?.n) || "none" },
+  { key: "issues", label: "Open Issues", tip: "Open issues on GitHub", values: [["0", "None"], ["1", "1–9"], ["10", "10+"], ["off", "Issues Disabled"]],
+    of: p => { const c = state.issues[p.repo]; return !c ? "" : c.disabled ? "off" : c.open < 1 ? "0" : c.open < 10 ? "1" : "10"; } },
+  { key: "max", label: "Zotero Limit", tip: `The highest Zotero version the plugin declares; Zotero asks for ${ALLOWED_MAX_VERSION} at most`,
+    values: [["ok", "As Zotero Asks"], ["red", "Too High (in Red)"]], of: p => overdeclaredMax(p) ? "red" : "ok" },
+];
+
+// ?rating=A,A%2B shows only these, ?rating-not=C hides these; the same for each facet and for ?tag=.
+function picksFromURL() {
+  const q = new URLSearchParams(location.search), out = {};
+  const list = (k, ok) => new Set((q.get(k) || "").split(",").filter(v => v && ok(v)));
+  for (const f of FACETS) {
+    const ok = v => f.values.some(x => x[0] === v);
+    out[f.key] = { inc: list(f.key, ok), exc: list(`${f.key}-not`, ok) };
+  }
+  out.tag = { inc: list("tag", () => true), exc: list("tag-not", () => true) };
+  return out;
+}
+const picked = pick => pick.inc.size + pick.exc.size > 0;
+
+// A click shows only the plugins with this value (with the others chosen on the same line), Alt+click hides
+// them; the same gesture again takes it back. As in Weavero's filters.
+function togglePick(pick, value, alt) {
+  const [on, other] = alt ? [pick.exc, pick.inc] : [pick.inc, pick.exc];
+  other.delete(value);
+  if (!on.delete(value)) on.add(value);
+}
+const passes = (pick, value) => (!pick.inc.size || pick.inc.has(value)) && !pick.exc.has(value);
+
 const state = {
   all: [],
   filtered: [],
@@ -632,7 +745,7 @@ const state = {
   zTarget: zFromURL(),
   listed: listedFromURL(),
   sort: sortFromURL(),
-  activeTags: new Set(),
+  picks: picksFromURL(),  // "tag" and the funnel's facets: key -> { inc: Set, exc: Set }
   firstRelease: {},
   issues: {},
   live: new Set(),       // "first:<repo>" / "issues:<repo>": values fetched by the page itself
@@ -652,6 +765,11 @@ function updateURLState() {
   else url.searchParams.set("z", state.zTarget);
   if (!state.listed) url.searchParams.delete("in");
   else url.searchParams.set("in", state.listed);
+  for (const [key, pick] of Object.entries(state.picks)) {
+    for (const [name, set] of [[key, pick.inc], [`${key}-not`, pick.exc]]) {
+      if (set.size) url.searchParams.set(name, [...set].join(",")); else url.searchParams.delete(name);
+    }
+  }
   history.replaceState(null, "", url);
 }
 
@@ -783,8 +901,6 @@ function fmtDownloads(n) {
   if (n >= 1000) return (n / 1000).toFixed(1) + "k";
   return String(n);
 }
-
-const DAY = 86400000;
 
 // "today" / "3d ago" / "5w ago" / "7mo ago" / "2y ago"; "" if no date.
 function relAge(iso) {
@@ -1025,8 +1141,9 @@ function applyFilters() {
   const q = state.query.trim().toLowerCase();
   let list = state.all;
 
-  if (state.activeTags.size > 0) {
-    list = list.filter(p => (p.tags || []).some(t => state.activeTags.has(t)));
+  const tag = state.picks.tag;
+  if (picked(tag)) {
+    list = list.filter(p => (!tag.inc.size || (p.tags || []).some(t => tag.inc.has(t))) && !(p.tags || []).some(t => tag.exc.has(t)));
   }
 
   if (state.zTarget) {
@@ -1047,6 +1164,18 @@ function applyFilters() {
       return blob.includes(q);
     });
   }
+
+  // The funnel. A tile counts the plugins that pass everything else, its own line left out: what a click on it gives.
+  const counts = Object.fromEntries(FACETS.map(f => [f.key, {}]));
+  list = list.filter(p => {
+    const values = FACETS.map(f => f.of(p));
+    const fails = FACETS.filter((f, i) => !passes(state.picks[f.key], values[i]));
+    FACETS.forEach((f, i) => {
+      if (!fails.length || (fails.length === 1 && fails[0] === f)) counts[f.key][values[i]] = (counts[f.key][values[i]] || 0) + 1;
+    });
+    return !fails.length;
+  });
+  drawFunnel(counts);
 
   const [field, dir] = state.sort.split("-");
   const sign = dir === "asc" ? 1 : -1;
@@ -1104,13 +1233,68 @@ function renderOverdeclaredNote() {
     + `${n} in red declare more than ${ALLOWED_MAX_VERSION}</a>`;
 }
 
+// The funnel's button (its dot, what it does now in its tooltip) and its tiles, made once and updated in place, so
+// that the keyboard's focus stays where it is.
+function drawFunnel(counts) {
+  const box = document.getElementById("filters"), btn = document.getElementById("funnel");
+  if (!box.firstChild) {
+    box.innerHTML = `<div class="top"><b>Filter Plugins</b><button type="button" id="clearFunnel">Clear</button>`
+      + `<button type="button" class="x" id="closeFunnel" aria-label="Close">✕</button></div>`
+      + FACETS.map(f => `<div class="facet" role="group" aria-label="${escapeHtml(f.label)}"><h3 title="${escapeHtml(f.tip)}">${escapeHtml(f.label)}</h3><div class="tiles">`
+        + f.values.map(([v, label]) => `<button type="button" class="tile" data-facet="${f.key}" data-value="${escapeHtml(v)}">`
+          + `<span class="${f.key === "rating" ? GRADES[v]?.tone || "" : ""}">${escapeHtml(label)}</span> <span class="n"></span></button>`).join("")
+        + `</div></div>`).join("")
+      + `<div class="hint">Click to show only, ${/Mac|iPhone|iPad/.test(navigator.platform) ? "Option" : "Alt"}+click to hide</div>`;
+  }
+  const said = [];
+  for (const f of FACETS) {
+    const pick = state.picks[f.key];
+    const names = set => f.values.filter(([v]) => set.has(v)).map(x => x[1]).join(", ");
+    if (pick.inc.size) said.push(`${f.label}: ${names(pick.inc)}`);
+    if (pick.exc.size) said.push(`${f.label}: not ${names(pick.exc)}`);
+  }
+  for (const tile of box.querySelectorAll(".tile")) {
+    const pick = state.picks[tile.dataset.facet], v = tile.dataset.value, n = counts[tile.dataset.facet][v] || 0;
+    markPick(tile, pick, v);
+    tile.classList.toggle("none", !n && !pick.inc.has(v) && !pick.exc.has(v));
+    tile.querySelector(".n").textContent = n.toLocaleString("en-US");
+  }
+  btn.classList.toggle("lit", said.length > 0);
+  btn.title = said.length ? `Filter plugins\n${said.join("\n")}` : "Filter plugins";
+  document.getElementById("clearFunnel").disabled = !said.length;
+}
+
+function markPick(el, pick, value) {
+  const on = pick.inc.has(value), off = pick.exc.has(value);
+  el.classList.toggle("on", on);
+  el.classList.toggle("off", off);
+  el.setAttribute("aria-pressed", String(on || off));
+  if (off) el.setAttribute("aria-description", "hidden"); else el.removeAttribute("aria-description");
+}
+
+function openFunnel(open) {
+  const box = document.getElementById("filters"), btn = document.getElementById("funnel");
+  box.hidden = !open;
+  btn.setAttribute("aria-expanded", String(open));
+}
+
+function clearPicks(keys) {
+  for (const k of keys) { state.picks[k].inc.clear(); state.picks[k].exc.clear(); }
+}
+
 function renderTagChips() {
   const counts = {};
   for (const p of state.all) for (const t of (p.tags || [])) counts[t] = (counts[t] || 0) + 1;
   const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
   document.getElementById("tagChips").innerHTML = sorted.map(([t, n]) =>
-    `<span class="chip" data-tag="${escapeHtml(t)}" style="--tag-color: ${tagColor(t)}">${escapeHtml(t)} <span style="opacity:0.6">${n}</span></span>`
+    `<button type="button" class="chip" data-tag="${escapeHtml(t)}" title="Click to show only, ${/Mac|iPhone|iPad/.test(navigator.platform) ? "Option" : "Alt"}+click to hide" style="--tag-color: ${tagColor(t)}">${escapeHtml(t)} <span class="n">${n}</span></button>`
   ).join("");
+  for (const v of [state.picks.tag.inc, state.picks.tag.exc]) for (const t of v) if (!counts[t]) v.delete(t);   // an old link's tag
+  markTagChips();
+}
+
+function markTagChips() {
+  for (const chip of document.querySelectorAll("#tagChips .chip")) markPick(chip, state.picks.tag, chip.dataset.tag);
 }
 
 function wire() {
@@ -1170,9 +1354,37 @@ function wire() {
   document.getElementById("tagChips").addEventListener("click", e => {
     const chip = e.target.closest(".chip");
     if (!chip) return;
-    const t = chip.dataset.tag;
-    if (state.activeTags.has(t)) { state.activeTags.delete(t); chip.classList.remove("on"); }
-    else { state.activeTags.add(t); chip.classList.add("on"); }
+    togglePick(state.picks.tag, chip.dataset.tag, e.altKey);
+    markTagChips();
+    updateURLState();
+    applyFilters();
+  });
+
+  const box = document.getElementById("filters"), funnel = document.getElementById("funnel");
+  funnel.addEventListener("click", () => openFunnel(box.hidden));
+  box.addEventListener("click", e => {
+    const tile = e.target.closest(".tile");
+    if (tile) togglePick(state.picks[tile.dataset.facet], tile.dataset.value, e.altKey);
+    else if (e.target.closest("#clearFunnel")) { clearPicks(FACETS.map(f => f.key)); funnel.focus(); }
+    else if (e.target.closest("#closeFunnel")) { openFunnel(false); funnel.focus(); return; }
+    else return;
+    updateURLState();
+    applyFilters();
+  });
+  // Closed by a press elsewhere, not by one on the tags: both filter together.
+  document.addEventListener("pointerdown", e => {
+    if (!box.hidden && !e.target.closest("#filters, #funnel, #tagChips")) openFunnel(false);
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && !box.hidden) { openFunnel(false); funnel.focus(); }
+  });
+  document.getElementById("clearAll").addEventListener("click", () => {
+    clearPicks(Object.keys(state.picks));
+    state.query = document.getElementById("q").value = "";
+    state.zTarget = document.getElementById("z-target").value = "";
+    state.listed = document.getElementById("listed-in").value = "";
+    markTagChips();
+    updateURLState();
     applyFilters();
   });
 }

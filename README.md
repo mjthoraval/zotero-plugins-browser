@@ -25,7 +25,9 @@ Mirrors the Zotero Addons list view (minus the local-install columns):
 
 Plugins whose newest release declares a `strict_max_version` higher than Zotero allows are marked in red, with the declared maximum. Since Zotero 11's [feature freeze announcement of 2026-11-27](https://groups.google.com/g/zotero-dev/c/sKXoY_k2V3k), and Zotero's answer there on 2026-11-28 that `11.*` is fine (no minor releases are planned, only 11.0.x patches), the limit is Zotero 11: `11.0.*`, `11.*`, `11.*.*` and `11.1` are all allowed, and only a higher major or no maximum at all (`*`) is marked (see [Updating plugin compatibility](https://www.zotero.org/support/dev/zotero_11_for_developers#updating_plugin_compatibility), which now says to declare `11.*`). The Zotero version selector stops at the allowed major. Both are set in `index.html` (`ALLOWED_ZOTERO_MAJOR`, `ALLOWED_MAX_VERSION`), to raise when Zotero announces the next feature freeze.
 
-Plus: search, tag filters, sort by stars / rating / date / downloads / name / XPI size, Zotero version selector, and a light/dark theme that follows the OS.
+Plus: search, sort by stars / rating / date / downloads / name / XPI size, Zotero version selector, and a light/dark theme that follows the OS.
+
+Filters: a click on a tag shows only the plugins with it, Alt+click hides them. The funnel after the search field does the same for the rating, the age of the latest and of the first release, stars, downloads, open issues and the declared Zotero limit; each tile counts what a click on it gives. The filters are kept in the page's address, so a refresh or a shared link keeps them (`?rating=A%2B,A`, `?tag-not=ai`).
 
 ## Run it yourself
 
