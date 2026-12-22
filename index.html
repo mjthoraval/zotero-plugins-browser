@@ -117,6 +117,7 @@
   }
   .tile:hover { background: color-mix(in srgb, var(--fg) 12%, var(--bg)); }
   .tile .n { color: var(--fg-muted); font-size: 0.92em; margin-left: 0.15em; font-variant-numeric: tabular-nums; }
+  .tile[hidden] { display: none; }
   .tile.none { opacity: 0.45; }
   .tile.on { background: var(--on-fill); border-color: var(--on-line); }
   .tile .good { color: var(--grade-good); font-weight: 700; }
@@ -1256,6 +1257,8 @@ function drawFunnel(counts) {
   for (const tile of box.querySelectorAll(".tile")) {
     const pick = state.picks[tile.dataset.facet], v = tile.dataset.value, n = counts[tile.dataset.facet][v] || 0;
     markPick(tile, pick, v);
+    // The Atlas dropped its A+ on 22 Dec 2026: no tile for it while no plugin has it.
+    tile.hidden = v === "A+" && !pick.inc.has(v) && !pick.exc.has(v) && !Object.values(state.atlas).some(a => a.grade === "A+");
     tile.classList.toggle("none", !n && !pick.inc.has(v) && !pick.exc.has(v));
     tile.querySelector(".n").textContent = n.toLocaleString("en-US");
   }
