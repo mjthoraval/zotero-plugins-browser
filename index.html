@@ -1279,6 +1279,15 @@ function openFunnel(open) {
   const box = document.getElementById("filters"), btn = document.getElementById("funnel");
   box.hidden = !open;
   btn.setAttribute("aria-expanded", String(open));
+  placeFunnel();
+}
+
+// The popup ends at the funnel; in a window where that puts its start off the screen, it moves right to fit.
+function placeFunnel() {
+  const box = document.getElementById("filters");
+  box.style.marginRight = "";
+  const left = box.hidden ? 8 : box.getBoundingClientRect().left;
+  if (left < 8) box.style.marginRight = (left - 8) + "px";
 }
 
 function clearPicks(keys) {
@@ -1375,8 +1384,9 @@ function wire() {
     applyFilters();
   });
   // Closed by a press elsewhere, not by one on the tags: both filter together.
+  addEventListener("resize", placeFunnel);
   document.addEventListener("pointerdown", e => {
-    if (!box.hidden && !e.target.closest("#filters, #funnel, #tagChips")) openFunnel(false);
+    if (!box.hidden && !e.target.closest("#filters, #funnel, #tagChips .chip")) openFunnel(false);
   });
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && !box.hidden) { openFunnel(false); funnel.focus(); }
