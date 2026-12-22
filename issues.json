@@ -857,7 +857,7 @@
   "closed": 0
  },
  "FluentRead/FluentRead": {
-  "open": 15,
+  "open": 18,
   "closed": 373
  },
  "Foolish-Han/ContextReader": {
@@ -1574,8 +1574,8 @@
   "closed": 1
  },
  "LuckYang1/zotero2eagle": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "LuckyFulong/zotlite": {
   "open": 0,
@@ -1809,7 +1809,7 @@
   "closed": 154
  },
  "MuiseDestiny/zotero-style": {
-  "open": 1,
+  "open": 2,
   "closed": 1309
  },
  "MuxiZhaoyang/zotero-colorful-tags": {
@@ -2160,8 +2160,8 @@
   "closed": 0
  },
  "Royshare/zotero-spotlight": {
-  "open": 7,
-  "closed": 16
+  "open": 6,
+  "closed": 17
  },
  "Rphone/zotero-tab-enhance": {
   "open": 2,
@@ -2999,8 +2999,8 @@
   "closed": 0
  },
  "ZorroStardust/zotero-vim-plus": {
-  "open": 1,
-  "closed": 10
+  "open": 0,
+  "closed": 11
  },
  "Zotero-Cat/Zotero-Cat": {
   "open": 1,
@@ -3092,7 +3092,7 @@
  },
  "aidenlx/zotlit": {
   "open": 1,
-  "closed": 1415
+  "closed": 1416
  },
  "ailsammy03152-jpg/zotero-plugging": {
   "open": 0,
@@ -3434,7 +3434,7 @@
   "closed": 0
  },
  "boan-anbo/cite-non-english": {
-  "open": 6,
+  "open": 7,
   "closed": 6
  },
  "boan-anbo/zotero-title-without-articles": {
@@ -3685,8 +3685,8 @@
   "closed": 0
  },
  "cookjohn/zotero-mcp": {
-  "open": 5,
-  "closed": 87
+  "open": 4,
+  "closed": 88
  },
  "core-hn/KOBO2Zotero": {
   "open": 0,
@@ -3905,7 +3905,7 @@
   "closed": 0
  },
  "dpowless517/zotero-item-list-expand-collapse-buttons": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "dragonlau0924/zotero-hover-bars": {
@@ -3917,8 +3917,8 @@
   "closed": 13
  },
  "dschaehi/Zotero-Focused-Mode": {
-  "open": 3,
-  "closed": 18
+  "open": 2,
+  "closed": 19
  },
  "dsmoz/scholar-companion": {
   "open": 0,
@@ -3940,8 +3940,8 @@
   "closed": 0
  },
  "dzackgarza/zotero-local-write-api": {
-  "open": 7,
-  "closed": 41
+  "open": 4,
+  "closed": 44
  },
  "e1025/zotero_mistral_ocr": {
   "open": 0,
@@ -4660,7 +4660,7 @@
   "closed": 1
  },
  "iliasbeshimov/zotero-atlas": {
-  "open": 0,
+  "open": 1,
   "closed": 4
  },
  "iliasbeshimov/zotero-source-finder": {
@@ -4895,7 +4895,7 @@
   "closed": 0
  },
  "jlegewie/beaver-zotero": {
-  "open": 35,
+  "open": 36,
   "closed": 89
  },
  "jlegewie/zotfile": {
@@ -6237,7 +6237,7 @@
   "closed": 2
  },
  "qrkks/zotero-annotation-markdown": {
-  "open": 0,
+  "open": 1,
   "closed": 5
  },
  "quertt/zotero-keyword-highlighter": {
@@ -6297,8 +6297,8 @@
   "closed": 38
  },
  "redleafnew/zotero-updateifsE": {
-  "open": 12,
-  "closed": 153
+  "open": 13,
+  "closed": 154
  },
  "reginalluna/zotero-ciation-preview": {
   "open": 0,
@@ -6594,6 +6594,10 @@
   "open": 1,
   "closed": 0
  },
+ "shengf314/FacetTags": {
+  "open": 0,
+  "closed": 0
+ },
  "shenghuang-123/cupertino-for-zotero": {
   "open": 0,
   "closed": 0
@@ -6833,8 +6837,8 @@
   "closed": 2
  },
  "swcxito/zotero-ai-bar": {
-  "open": 1,
-  "closed": 11
+  "open": 0,
+  "closed": 12
  },
  "swsquaredstudio/zotero-paper-learning": {
   "open": 0,
@@ -6917,8 +6921,8 @@
   "closed": 66
  },
  "tenglvjun/mktero": {
-  "open": 8,
-  "closed": 15
+  "open": 3,
+  "closed": 20
  },
  "text70/zotero_ai": {
   "open": 0,
@@ -7222,7 +7226,7 @@
  },
  "wileyyugioh/zotmoov": {
   "open": 43,
-  "closed": 98
+  "closed": 99
  },
  "williamjasmine211-netizen/zotero-figure-peek": {
   "open": 0,
@@ -7273,7 +7277,7 @@
   "closed": 88
  },
  "windingwind/zotero-pdf-translate": {
-  "open": 8,
+  "open": 9,
   "closed": 1087
  },
  "windingwind/zotero-plugin-template": {
@@ -7304,7 +7308,7 @@
   "closed": 0
  },
  "wshanks/Zutilo": {
-  "open": 80,
+  "open": 81,
   "closed": 144
  },
  "wshanks/lyz": {
@@ -7735,7 +7739,7 @@
   "closed": 0
  },
  "zerolfl/zotero-split-view-reader": {
-  "open": 6,
+  "open": 7,
   "closed": 11
  },
  "zerollpaper/zotero-hover-translate": {
