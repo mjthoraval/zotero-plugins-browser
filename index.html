@@ -349,6 +349,15 @@ async function fetchAtlasOnly() {
   } catch { return []; }
 }
 
+// Plugins added by hand while neither list has them yet (own_list.json, the same shape). A repo
+// that either list carries is that list's row, so an entry here needs no urgent removal. Optional.
+async function fetchOwnList() {
+  try {
+    const res = await fetch("own_list.json");
+    return res.ok ? await res.json() : [];
+  } catch { return []; }
+}
+
 async function fetchAtlas() {
   try {
     const res = await fetch("atlas.json");
@@ -928,8 +937,10 @@ function authorLine(p) {
 }
 
 // "both" when the scraper lists it and the Atlas has it (atlas.json, matched on the repo),
-// "addons" for the scraper alone, "atlas" for the Atlas alone (atlas_only.json).
+// "addons" for the scraper alone, "atlas" for the Atlas alone (atlas_only.json), "own" for
+// neither yet (own_list.json).
 function listedIn(p) {
+  if (p.listedIn === "own") return "own";
   if (p.listedIn === "atlas") return "atlas";
   return state.atlas[p.repo] ? "both" : "addons";
 }
@@ -940,6 +951,7 @@ function listedIn(p) {
 // plugin, so its icon is not a link.
 function sourceIcons(p) {
   const v = listedIn(p);
+  if (v === "own") return "";   // in neither list yet: no icon
   let out = "";
   if (v !== "atlas") {
     out += '<img src="icons/zotero-addons.svg" alt="Zotero Addons" title="Listed in Zotero Addons (syt2/zotero-addons-scraper, the list the Zotero Addons plugin shows)">';
@@ -1167,10 +1179,11 @@ function wire() {
 
 async function load() {
   try {
-    let atlasOnly;
-    [state.all, atlasOnly, state.firstRelease, state.issues, state.lastRelease, state.latestDownloads, state.xpiSize, state.authors, state.atlas] = await Promise.all([
+    let atlasOnly, own;
+    [state.all, atlasOnly, own, state.firstRelease, state.issues, state.lastRelease, state.latestDownloads, state.xpiSize, state.authors, state.atlas] = await Promise.all([
       fetchFirst(SOURCES),
       fetchAtlasOnly(),
+      fetchOwnList(),
       fetchFirstReleases(),
       fetchIssues(),
       fetchLastReleases(),
@@ -1179,9 +1192,11 @@ async function load() {
       fetchAuthors(),
       fetchAtlas(),
     ]);
-    // The Atlas-only plugins after the scraper's; a repo both carry is the scraper's row.
-    const have = new Set(state.all.map(p => (p.repo || "").toLowerCase()));
-    state.all = state.all.concat(atlasOnly.filter(p => p.repo && !have.has(p.repo.toLowerCase())));
+    // The Atlas-only plugins after the scraper's, then the ones added by hand; a repo already there keeps its row.
+    for (const more of [atlasOnly, own]) {
+      const have = new Set(state.all.map(p => (p.repo || "").toLowerCase()));
+      state.all = state.all.concat(more.filter(p => p.repo && !have.has(p.repo.toLowerCase())));
+    }
     renderTagChips();
     renderOverdeclaredNote();
     populateZTargets();

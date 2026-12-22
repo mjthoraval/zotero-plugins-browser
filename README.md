@@ -6,6 +6,8 @@ Live: **https://mjthoraval.github.io/zotero-plugins-browser/**
 
 The plugin list comes from two sources. [`syt2/zotero-addons-scraper`](https://github.com/syt2/zotero-addons-scraper) is the same source used by the in-Zotero [Zotero Addons](https://github.com/syt2/zotero-addons) plugin; the page fetches its published JSON live on each load, from raw GitHub with jsDelivr as a fallback, so it stays in sync with the scraper. The [Zotero Plugins Atlas](https://zoteroplugins.org) lists many more plugins; a daily job adds the ones the scraper does not list (`atlas_only.json`, matched on the GitHub repo, following renames). Each plugin's name is followed by the icon of every list that includes it (the Atlas icon opens the plugin's Atlas page), with a "Listed in" filter. Scheduled jobs in this repo add what the scraper doesn't carry: release dates, download counts, issue counts, XPI sizes and authors from GitHub, and ratings from the [Zotero Plugins Atlas](https://zoteroplugins.org).
 
+A few plugins too new for either list are added by hand (`own_list.json`); such a row gives way as soon as one of the two lists has the plugin.
+
 ## What it shows
 
 Mirrors the Zotero Addons list view (minus the local-install columns):
