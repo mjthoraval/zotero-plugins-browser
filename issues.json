@@ -865,7 +865,7 @@
   "closed": 0
  },
  "FluentRead/FluentRead": {
-  "open": 19,
+  "open": 20,
   "closed": 373
  },
  "Foolish-Han/ContextReader": {
@@ -2477,7 +2477,7 @@
   "closed": 0
  },
  "TerenceLiu98/zotero-sapientia": {
-  "open": 0,
+  "open": 1,
   "closed": 21
  },
  "TerryWen2023/Zotero-C1LIFE": {
@@ -3513,10 +3513,6 @@
   "open": 0,
   "closed": 0
  },
- "burkap/zotero-claude-paper-review": {
-  "open": 0,
-  "closed": 0
- },
  "bwiernik/zotero-shortdoi": {
   "open": 29,
   "closed": 23
@@ -4372,8 +4368,8 @@
   "closed": 0
  },
  "guaguastandup/zotero-pdf2zh": {
-  "open": 39,
-  "closed": 257
+  "open": 38,
+  "closed": 258
  },
  "guanjunz432-ctrl/zotero-bilingual-reader": {
   "open": 0,
@@ -4408,6 +4404,18 @@
   "closed": 0
  },
  "guzhiling/lolping_zotero": {
+  "open": 0,
+  "closed": 0
+ },
+ "haitaibaobaobao-sketch/zotero-checkup": {
+  "open": 0,
+  "closed": 0
+ },
+ "haitaibaobaobao-sketch/zotero-doi-batch": {
+  "open": 0,
+  "closed": 0
+ },
+ "haitaibaobaobao-sketch/zotero-migrate-helper": {
   "open": 0,
   "closed": 0
  },
@@ -4915,8 +4923,8 @@
   "closed": 0
  },
  "jlegewie/beaver-zotero": {
-  "open": 36,
-  "closed": 89
+  "open": 35,
+  "closed": 90
  },
  "jlegewie/zotfile": {
   "open": 280,
@@ -5451,16 +5459,12 @@
   "open": 0,
   "closed": 0
  },
- "linfeng-du/semantic-scholar-citations": {
+ "linfeng-du/zotero-citation-counts": {
   "open": 0,
   "closed": 0
  },
  "lingyupeng/Zotero_Highlight_Collector": {
   "open": 1,
-  "closed": 0
- },
- "linjiangxian110/zotero-local-academic-tts": {
-  "open": 0,
   "closed": 0
  },
  "linxbxxh/retainpdf-zotero-plugin": {
@@ -5753,7 +5757,7 @@
   "closed": 4
  },
  "milekpl/zotero-search-replace": {
-  "open": 2,
+  "open": 3,
   "closed": 1
  },
  "mizumoto-cn/zotero-rainbow": {
@@ -7154,8 +7158,8 @@
   "disabled": true
  },
  "volatile-static/Chartero": {
-  "open": 35,
-  "closed": 115
+  "open": 34,
+  "closed": 116
  },
  "volatile-static/zotero-reading-bridge": {
   "open": 0,
@@ -7607,8 +7611,8 @@
   "closed": 0
  },
  "yilewang/llm-for-zotero": {
-  "open": 193,
-  "closed": 238
+  "open": 191,
+  "closed": 240
  },
  "yimmy23/zotero-refs": {
   "open": 1,
