@@ -62,7 +62,7 @@
  "Agoniedi/zotero-youyayi": {
   "grade": "C",
   "slug": "zotero-youyayi",
-  "why": "it installs and runs npm or PyPI packages without a fixed version"
+  "why": "its code is obfuscated: deliberately scrambled, so we couldn't check all of it"
  },
  "Alioth5670/zotero-metadata-reconciler": {
   "grade": "B",
@@ -487,7 +487,7 @@
  "MuiseDestiny/zotero-reference": {
   "grade": "C",
   "slug": "zotero-reference",
-  "why": "it runs encrypted code we can't read"
+  "why": "its code is obfuscated: deliberately scrambled, so we couldn't check all of it, and 1 more finding"
  },
  "MuiseDestiny/zotero-style": {
   "grade": "C",
@@ -910,9 +910,9 @@
   "why": "every code check came out low"
  },
  "by1907047/zotero-management-bridge": {
-  "grade": "A",
+  "grade": "B",
   "slug": "zotero-management-bridge",
-  "why": "every code check came out low"
+  "why": "it launches programs on your computer, and 1 more finding"
  },
  "cannolis/ZotRead": {
   "grade": "B",
@@ -1792,7 +1792,7 @@
  "tenglvjun/mktero": {
   "grade": "B",
   "slug": "mktero",
-  "why": "its code names the developer's server: api.mktero.com"
+  "why": "it contacts servers we couldn't identify: api.vercel.com and oidc.vercel.com"
  },
  "theRatramnus/Zotero-download-DigiVatLib-pdf": {
   "grade": "B",
@@ -1817,7 +1817,7 @@
  "volatile-static/Chartero": {
   "grade": "B",
   "slug": "chartero",
-  "why": "it contacts a server we couldn't identify: img.shields.io, and 2 more findings"
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "vvvastrong/MarginMind": {
   "grade": "B",
@@ -2194,14 +2194,14 @@
   "slug": "zoteroquicklookng",
   "why": "it launches programs on your computer"
  },
- "LilyKun064/Autotag_zotero_plugin": {
-  "grade": "A",
-  "slug": "autotag-zotero-plugin",
-  "why": "every code check came out low"
- },
  "danieleongari/zotero-openalex": {
   "grade": "A",
   "slug": "zotero-openalex",
+  "why": "every code check came out low"
+ },
+ "LilyKun064/Autotag_zotero_plugin": {
+  "grade": "A",
+  "slug": "autotag-zotero-plugin",
   "why": "every code check came out low"
  },
  "reginalluna/zotero-doi-manager": {
@@ -2244,15 +2244,15 @@
   "slug": "zotero-custom-item-fields",
   "why": "every code check came out low"
  },
- "liunuozhi/zotero-scholar": {
-  "grade": "B",
-  "slug": "zotero-scholar",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
  "ilDon/zotero-semantic-search": {
   "grade": "B",
   "slug": "zotero-semantic-search",
   "why": "it launches programs on your computer"
+ },
+ "liunuozhi/zotero-scholar": {
+  "grade": "B",
+  "slug": "zotero-scholar",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "ppavlidis/better-find-full-text": {
   "grade": "A",
@@ -2274,15 +2274,15 @@
   "slug": "paper-curio",
   "why": "it installs and runs npm or PyPI packages without a fixed version"
  },
- "danepps/zotero": {
-  "grade": "A",
-  "slug": "zotero",
-  "why": "every code check came out low"
- },
  "CODRbio/RAG": {
   "grade": "B",
   "slug": "rag",
   "why": "it contacts a server we couldn't identify: 159.226.158.86"
+ },
+ "danepps/zotero": {
+  "grade": "A",
+  "slug": "zotero",
+  "why": "every code check came out low"
  },
  "cboulanger/zotero-rag": {
   "grade": "A",
@@ -2304,15 +2304,15 @@
   "slug": "zotero-auto-tagger",
   "why": "every code check came out low"
  },
- "bpiwowar/zotero-remarkable-sync": {
-  "grade": "–",
-  "slug": "zotero-remarkable-sync",
-  "why": "we're still checking where its network code sends data"
- },
  "alessmor-projects/zotero-citation-map": {
   "grade": "A",
   "slug": "zotero-citation-map--alessmor-projects",
   "why": "every code check came out low"
+ },
+ "bpiwowar/zotero-remarkable-sync": {
+  "grade": "–",
+  "slug": "zotero-remarkable-sync",
+  "why": "we're still checking where its network code sends data"
  },
  "serbernardo/AI-Assistant-for-Zotero": {
   "grade": "C",
@@ -2322,22 +2322,22 @@
  "groele/Zotero-MetaFlow": {
   "grade": "B",
   "slug": "zotero-metaflow",
-  "why": "it contacts a server we couldn't identify: api.figshare.com, and 4 more findings"
+  "why": "it keeps its own tables in Zotero's database, and 3 more findings"
  },
  "Acatechnic/obsidian-notepad-for-zotero": {
   "grade": "A",
   "slug": "obsidian-notepad-for-zotero",
   "why": "every code check came out low"
  },
+ "groele/Zotero-BridgeFlow": {
+  "grade": "B",
+  "slug": "zotero-bridgeflow",
+  "why": "it loads native code, and 1 more finding"
+ },
  "hockeykharlamov/journal-impact-factor-zotero-plugin": {
   "grade": "B",
   "slug": "journal-impact-factor-zotero-plugin",
   "why": "it contacts a server on a hosting platform: jif-update.evanowbaxter.workers.dev"
- },
- "groele/Zotero-BridgeFlow": {
-  "grade": "B",
-  "slug": "zotero-bridgeflow",
-  "why": "it loads native code"
  },
  "solsongli/deepread": {
   "grade": "A",
@@ -2354,10 +2354,20 @@
   "slug": "zotero-annota",
   "why": "it launches programs on your computer"
  },
+ "FluentRead/FluentRead": {
+  "grade": "A",
+  "slug": "fluentread",
+  "why": "every code check came out low"
+ },
  "PhoenixChenLu/zotero-local-mcp-bridge": {
   "grade": "A",
   "slug": "zotero-local-mcp-bridge",
   "why": "every code check came out low"
+ },
+ "Alphainfix/AlphainZ": {
+  "grade": "B",
+  "slug": "alphainz",
+  "why": "its code names a developer's server: www.beaverapp.ai, and 3 more findings"
  },
  "JunyeolYu/line_focus": {
   "grade": "B",
@@ -2373,16 +2383,6 @@
   "grade": "B",
   "slug": "zotero-highlight-collector",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "Alphainfix/AlphainZ": {
-  "grade": "B",
-  "slug": "alphainz",
-  "why": "its code names a developer's server: www.beaverapp.ai, and 3 more findings"
- },
- "FluentRead/FluentRead": {
-  "grade": "A",
-  "slug": "fluentread",
-  "why": "every code check came out low"
  },
  "fdossi/zotfetch": {
   "grade": "A",
@@ -2414,15 +2414,15 @@
   "slug": "zotero-research-copilot",
   "why": "every code check came out low"
  },
- "ppavlidis/group-tabs-by-collection": {
-  "grade": "A",
-  "slug": "group-tabs-by-collection",
-  "why": "every code check came out low"
- },
  "jorgepb96/nodus-research": {
   "grade": "C",
   "slug": "nodus-research",
   "why": "it downloads and runs a program we haven't reviewed yet"
+ },
+ "ppavlidis/group-tabs-by-collection": {
+  "grade": "A",
+  "slug": "group-tabs-by-collection",
+  "why": "every code check came out low"
  },
  "maverickzyc/zotero-context-translate": {
   "grade": "B",
@@ -2454,20 +2454,25 @@
   "slug": "zotero-skimread",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
  },
- "white-ink-cell/lingkuma-zotero": {
-  "grade": "B",
-  "slug": "lingkuma-zotero",
-  "why": "its code names the developer's servers: dashboard.lingkuma.org and lingkuma.org, and 1 more finding"
- },
  "paulluis-roehl/zotero-cover-view": {
   "grade": "B",
   "slug": "zotero-cover-view",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
+ "white-ink-cell/lingkuma-zotero": {
+  "grade": "B",
+  "slug": "lingkuma-zotero",
+  "why": "its code names the developer's servers: dashboard.lingkuma.org and lingkuma.org, and 1 more finding"
+ },
  "gchapron/ZoteroOllama": {
   "grade": "A",
   "slug": "zoteroollama",
   "why": "every code check came out low"
+ },
+ "jsglazer/enhanced-notes": {
+  "grade": "B",
+  "slug": "enhanced-notes",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
  },
  "roey-angel/zotero-semantic-tagger": {
   "grade": "B",
@@ -2484,11 +2489,6 @@
   "slug": "zotero10-hide-citation-highlights",
   "why": "every code check came out low"
  },
- "jsglazer/enhanced-notes": {
-  "grade": "B",
-  "slug": "enhanced-notes",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
- },
  "iliasbeshimov/zotero-source-finder": {
   "grade": "A",
   "slug": "zotero-source-finder",
@@ -2504,14 +2504,29 @@
   "slug": "zotero-update-metadata",
   "why": "every code check came out low"
  },
+ "GuoXin-Ink/codex-zotero-bridge": {
+  "grade": "A",
+  "slug": "codex-zotero-bridge",
+  "why": "every code check came out low"
+ },
  "groele/Zotero-RefFlow": {
   "grade": "A",
   "slug": "zotero-refflow",
   "why": "every code check came out low"
  },
- "GuoXin-Ink/codex-zotero-bridge": {
+ "ruijie-xi/zotero-chat-pdf": {
   "grade": "A",
-  "slug": "codex-zotero-bridge",
+  "slug": "zotero-chat-pdf",
+  "why": "every code check came out low"
+ },
+ "CUNY-AI-Lab/zotero-autofill": {
+  "grade": "B",
+  "slug": "zotero-autofill",
+  "why": "it contacts a developer's server: tools.ailab.gc.cuny.edu"
+ },
+ "julianschelb/zotero-citation-graph": {
+  "grade": "A",
+  "slug": "zotero-citation-graph--julianschelb",
   "why": "every code check came out low"
  },
  "gchapron/ZoteroQuickLookMac": {
@@ -2519,40 +2534,25 @@
   "slug": "zoteroquicklookmac",
   "why": "it launches programs on your computer, and 1 more finding"
  },
- "ruijie-xi/zotero-chat-pdf": {
-  "grade": "A",
-  "slug": "zotero-chat-pdf",
-  "why": "every code check came out low"
- },
  "groele/Zotero-TaskFlow": {
   "grade": "–",
   "slug": "zotero-taskflow",
   "why": "we're still checking where its network code sends data"
- },
- "julianschelb/zotero-citation-graph": {
-  "grade": "A",
-  "slug": "zotero-citation-graph--julianschelb",
-  "why": "every code check came out low"
  },
  "wxs0625/zotero-si-auto-attach": {
   "grade": "B",
   "slug": "zotero-si-auto-attach",
   "why": "it contacts a server we couldn't identify: ars.els-cdn.com, and 2 more findings"
  },
- "CUNY-AI-Lab/zotero-autofill": {
+ "ajs7270/zotero-ai-summary": {
   "grade": "B",
-  "slug": "zotero-autofill",
-  "why": "it contacts a developer's server: tools.ailab.gc.cuny.edu"
+  "slug": "zotero-ai-summary",
+  "why": "a website that knows an item's key could change your library through it"
  },
  "nikhilweee/zotfetch": {
   "grade": "A",
   "slug": "zotfetch",
   "why": "every code check came out low"
- },
- "ajs7270/zotero-ai-summary": {
-  "grade": "B",
-  "slug": "zotero-ai-summary",
-  "why": "a website that knows an item's key could change your library through it"
  },
  "vishnutskumar/zotero-ai-explain": {
   "grade": "B",
@@ -2567,6 +2567,11 @@
  "groele/Zotero-PaperFlow": {
   "grade": "A",
   "slug": "zotero-paperflow",
+  "why": "every code check came out low"
+ },
+ "janbaykara/zotero-youtube-transcripts": {
+  "grade": "A",
+  "slug": "zotero-youtube-transcripts",
   "why": "every code check came out low"
  },
  "jkroes/zotero-hide-citation-highlights": {
@@ -2584,19 +2589,24 @@
   "slug": "lidia-zotero",
   "why": "every code check came out low"
  },
- "andrew-healey/open-inline-citation": {
-  "grade": "A",
-  "slug": "open-inline-citation",
-  "why": "every code check came out low"
- },
  "karwanoa/ZoteroCitationCountsManager": {
   "grade": "A",
   "slug": "zoterocitationcountsmanager--karwanoa",
   "why": "every code check came out low"
  },
- "janbaykara/zotero-youtube-transcripts": {
+ "andrew-healey/open-inline-citation": {
   "grade": "A",
-  "slug": "zotero-youtube-transcripts",
+  "slug": "open-inline-citation",
+  "why": "every code check came out low"
+ },
+ "alexplaka/Zocrates": {
+  "grade": "B",
+  "slug": "zocrates",
+  "why": "it installs and runs software packages from npm or PyPI, and 1 more finding"
+ },
+ "fredyyoussif/zotero-extra-columns": {
+  "grade": "A",
+  "slug": "zotero-extra-columns--fredyyoussif",
   "why": "every code check came out low"
  },
  "haobbc/zotero-ai-notes": {
@@ -2604,20 +2614,10 @@
   "slug": "zotero-ai-notes--haobbc",
   "why": "every code check came out low"
  },
- "fredyyoussif/zotero-extra-columns": {
-  "grade": "A",
-  "slug": "zotero-extra-columns--fredyyoussif",
-  "why": "every code check came out low"
- },
  "c7w/papersgpt-for-zotero-sidebar": {
   "grade": "C",
   "slug": "papersgpt-for-zotero-sidebar",
   "why": "it runs the AI model's replies as code"
- },
- "alexplaka/Zocrates": {
-  "grade": "B",
-  "slug": "zocrates",
-  "why": "it installs and runs software packages from npm or PyPI, and 1 more finding"
  },
  "dnnunn/zotero-doi-finder": {
   "grade": "A",
@@ -2629,29 +2629,29 @@
   "slug": "zotero-narrative-citations",
   "why": "every code check came out low"
  },
- "yiyangbyts/twintext-releases": {
-  "grade": "B",
-  "slug": "twintext-releases",
-  "why": "it downloads and runs a Python translation engine (about 460 MB) the first time you translate a PDF; we haven't checked what's inside it, and 3 more findings"
- },
  "Echo-Lian/Zotero-TTS-Plugin": {
   "grade": "A",
   "slug": "zotero-tts-plugin",
   "why": "every code check came out low"
+ },
+ "yiyangbyts/twintext-releases": {
+  "grade": "B",
+  "slug": "twintext-releases",
+  "why": "it downloads and runs a Python translation engine (about 460 MB) the first time you translate a PDF; we haven't checked what's inside it, and 3 more findings"
  },
  "guokelei1/zotero-export-pdf": {
   "grade": "B",
   "slug": "zotero-export-pdf",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "GuotuanWang/cesi": {
-  "grade": "A",
-  "slug": "cesi",
-  "why": "every code check came out low"
- },
  "SamyAteia/ZotExtract": {
   "grade": "A",
   "slug": "zotextract",
+  "why": "every code check came out low"
+ },
+ "GuotuanWang/cesi": {
+  "grade": "A",
+  "slug": "cesi",
   "why": "every code check came out low"
  },
  "kenanking/ZotClip": {
@@ -2669,25 +2669,25 @@
   "slug": "zotero-duplicates-plugin",
   "why": "every code check came out low"
  },
+ "Frankkk1912/xpolar": {
+  "grade": "B",
+  "slug": "xpolar",
+  "why": "it launches programs on your computer, and 1 more finding"
+ },
  "zouyonghao/zotero-sync-to-tablet": {
   "grade": "A",
   "slug": "zotero-sync-to-tablet",
   "why": "every code check came out low"
  },
- "Frankkk1912/xpolar": {
+ "SeptYagu/zotero-margin-fit": {
   "grade": "A",
-  "slug": "xpolar",
+  "slug": "zotero-margin-fit",
   "why": "every code check came out low"
  },
  "shalom-lab/deepread": {
   "grade": "B",
   "slug": "deepread",
   "why": "it loads native code"
- },
- "techne-tools/logios": {
-  "grade": "B",
-  "slug": "logios",
-  "why": "it launches programs on your computer"
  },
  "dnnunn/zotero-scihub-fetcher": {
   "grade": "B",
@@ -2699,15 +2699,15 @@
   "slug": "deepseek-zotero",
   "why": "every code check came out low"
  },
+ "techne-tools/logios": {
+  "grade": "B",
+  "slug": "logios",
+  "why": "it launches programs on your computer"
+ },
  "X-T-E-R/Zotero-MCP-Neo": {
   "grade": "B",
   "slug": "zotero-mcp-neo",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
- },
- "SeptYagu/zotero-margin-fit": {
-  "grade": "A",
-  "slug": "zotero-margin-fit",
-  "why": "every code check came out low"
  },
  "zhongyangchuwu/Zotero-Neo": {
   "grade": "B",
@@ -2724,6 +2724,11 @@
   "slug": "zotero-paper-search",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
+ "fuchsi3010/zotero-selection-popup-on-alt": {
+  "grade": "A",
+  "slug": "zotero-selection-popup-on-alt",
+  "why": "every code check came out low"
+ },
  "shourovj/zotero-tab-groups": {
   "grade": "B",
   "slug": "zotero-tab-groups",
@@ -2734,35 +2739,35 @@
   "slug": "zotero-default-attachment",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "fuchsi3010/zotero-selection-popup-on-alt": {
-  "grade": "A",
-  "slug": "zotero-selection-popup-on-alt",
-  "why": "every code check came out low"
+ "MuiseDestiny/zotero-claudero": {
+  "grade": "–",
+  "slug": "zotero-claudero",
+  "why": "claudero.xpi is 204 MB, over our 60 MB analysis limit"
  },
  "alfakini/zotero-reMarkable-plugin": {
   "grade": "A",
   "slug": "zotero-remarkable-plugin",
   "why": "every code check came out low"
  },
- "MuiseDestiny/zotero-claudero": {
-  "grade": "–",
-  "slug": "zotero-claudero",
-  "why": "claudero.xpi is 204 MB, over our 60 MB analysis limit"
+ "ZhaoPuEE/zotero-eye-care": {
+  "grade": "A",
+  "slug": "zotero-eye-care",
+  "why": "every code check came out low"
  },
  "groele/Zotero-CiteFlow": {
   "grade": "B",
   "slug": "zotero-citeflow",
   "why": "it changes other plugins, and 1 more finding"
  },
- "ZhaoPuEE/zotero-eye-care": {
-  "grade": "A",
-  "slug": "zotero-eye-care",
-  "why": "every code check came out low"
- },
  "zhonghaoyi/zotero-ai-reading": {
   "grade": "B",
   "slug": "zotero-ai-reading",
   "why": "it launches programs on your computer"
+ },
+ "etShaw-zh/zotero-evidence": {
+  "grade": "B",
+  "slug": "zotero-evidence",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "06-month/paperflow": {
   "grade": "A",
@@ -2773,11 +2778,6 @@
   "grade": "B",
   "slug": "protpeek",
   "why": "it contacts a server we couldn't identify: alphafold.ebi.ac.uk"
- },
- "etShaw-zh/zotero-evidence": {
-  "grade": "B",
-  "slug": "zotero-evidence",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "sorinhostiuc/en2zotero": {
   "grade": "A",
@@ -2794,15 +2794,10 @@
   "slug": "zotero-fig",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
  },
- "HRS0986/ZoteroPDF": {
-  "grade": "B",
-  "slug": "zoteropdf",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "brant-ruan/zotero-kentridge": {
-  "grade": "B",
-  "slug": "zotero-kentridge",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ "XvHaoR/paper-translation-master": {
+  "grade": "C",
+  "slug": "paper-translation-master",
+  "why": "it downloads and runs a program we haven't reviewed yet"
  },
  "coderirse/zotero-fulltext-pdf-translate": {
   "grade": "B",
@@ -2812,6 +2807,16 @@
  "ShiWenber/zotero-paper-copilot": {
   "grade": "B",
   "slug": "zotero-paper-copilot",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "brant-ruan/zotero-kentridge": {
+  "grade": "B",
+  "slug": "zotero-kentridge",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "HRS0986/ZoteroPDF": {
+  "grade": "B",
+  "slug": "zoteropdf",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "reginalluna/zotero-reading-tracker": {
@@ -2824,20 +2829,15 @@
   "slug": "zotero-orbit",
   "why": "every code check came out low"
  },
- "XvHaoR/paper-translation-master": {
-  "grade": "C",
-  "slug": "paper-translation-master",
-  "why": "it downloads and runs a program we haven't reviewed yet"
+ "JunyanKang/paper-loom": {
+  "grade": "B",
+  "slug": "paper-loom",
+  "why": "it launches programs on your computer"
  },
  "0then0/margincarry": {
   "grade": "A",
   "slug": "margincarry",
   "why": "every code check came out low"
- },
- "JunyanKang/paper-loom": {
-  "grade": "B",
-  "slug": "paper-loom",
-  "why": "it launches programs on your computer"
  },
  "waterwoods-ai/clautero": {
   "grade": "B",
@@ -2847,6 +2847,11 @@
  "Houxin2024/zotero-bilingual": {
   "grade": "A",
   "slug": "zotero-bilingual",
+  "why": "every code check came out low"
+ },
+ "mohui666/zotero-chatgpt-sidebar": {
+  "grade": "A",
+  "slug": "zotero-chatgpt-sidebar",
   "why": "every code check came out low"
  },
  "SiriYep/zotero-obsidian-linker": {
@@ -2864,34 +2869,19 @@
   "slug": "zotero-plugins--jaeyoonsung",
   "why": "it contacts servers we couldn't identify: api.bsky.app and hn.algolia.com, and 1 more finding"
  },
- "mohui666/zotero-chatgpt-sidebar": {
-  "grade": "A",
-  "slug": "zotero-chatgpt-sidebar",
-  "why": "every code check came out low"
- },
  "socratic-irony/zotero-snowball": {
   "grade": "A",
   "slug": "zotero-snowball",
   "why": "every code check came out low"
- },
- "onyxaegis/zotero-tag-cited": {
-  "grade": "A",
-  "slug": "zotero-tag-cited",
-  "why": "every code check came out low"
- },
- "ajdavis/zotero-metadata-search-plugin": {
-  "grade": "B",
-  "slug": "zotero-metadata-search-plugin",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "jorgepb96/nodus-for-zotero": {
   "grade": "C",
   "slug": "nodus-for-zotero",
   "why": "it downloads and runs a program we haven't reviewed yet"
  },
- "kirinccchang/zotero-perma-archiver": {
+ "onyxaegis/zotero-tag-cited": {
   "grade": "A",
-  "slug": "zotero-perma-archiver",
+  "slug": "zotero-tag-cited",
   "why": "every code check came out low"
  },
  "xfxf233/zotero-latex-math-tool": {
@@ -2899,14 +2889,24 @@
   "slug": "zotero-latex-math-tool",
   "why": "every code check came out low"
  },
- "TianSuya/ZoteroChat": {
+ "ajdavis/zotero-metadata-search-plugin": {
+  "grade": "B",
+  "slug": "zotero-metadata-search-plugin",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "kirinccchang/zotero-perma-archiver": {
   "grade": "A",
-  "slug": "zoterochat",
+  "slug": "zotero-perma-archiver",
   "why": "every code check came out low"
  },
  "kmaog15-damao/bilingual-metadata": {
   "grade": "A",
   "slug": "bilingual-metadata",
+  "why": "every code check came out low"
+ },
+ "TianSuya/ZoteroChat": {
+  "grade": "A",
+  "slug": "zoterochat",
   "why": "every code check came out low"
  },
  "musstafasnn/zotero-latin": {
@@ -2919,6 +2919,16 @@
   "slug": "pdf-fetcher",
   "why": "it contacts a server we couldn't identify: api.jlss.vip, and 2 more findings"
  },
+ "reginalluna/zotero-pdf-translate": {
+  "grade": "B",
+  "slug": "zotero-pdf-translate--reginalluna",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 4 more findings"
+ },
+ "senyamiku1101/glossa": {
+  "grade": "B",
+  "slug": "glossa",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
  "Amogh-Joshi/zotero-rsvp": {
   "grade": "A",
   "slug": "zotero-rsvp",
@@ -2928,11 +2938,6 @@
   "grade": "A",
   "slug": "zotero-obsidian-bridge",
   "why": "every code check came out low"
- },
- "reginalluna/zotero-pdf-translate": {
-  "grade": "B",
-  "slug": "zotero-pdf-translate--reginalluna",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 4 more findings"
  },
  "vdcmathieu/zotero-ai-toolkit": {
   "grade": "A",
@@ -2944,14 +2949,29 @@
   "slug": "zotero-local-pdf-manager",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
+ "SrMateos/zotero-pinakes": {
+  "grade": "B",
+  "slug": "zotero-pinakes",
+  "why": "it contacts a server we couldn't identify: sparql.dblp.org"
+ },
+ "edouardArmit/zotero-hover-abstract": {
+  "grade": "B",
+  "slug": "zotero-hover-abstract",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "ZhiboRao/zotero-meta-refresh": {
+  "grade": "A",
+  "slug": "zotero-meta-refresh",
+  "why": "every code check came out low"
+ },
  "roderickvella/Zotero-Item-Key-Column": {
   "grade": "B",
   "slug": "zotero-item-key-column",
   "why": "updates are set to come from an address someone else could control"
  },
- "edouardArmit/zotero-hover-abstract": {
+ "ChrisShank/zemble": {
   "grade": "B",
-  "slug": "zotero-hover-abstract",
+  "slug": "zemble",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "zx33/zotero-cool-paper": {
@@ -2964,20 +2984,10 @@
   "slug": "zotero-github-plugin",
   "why": "every code check came out low"
  },
- "ZhiboRao/zotero-meta-refresh": {
-  "grade": "A",
-  "slug": "zotero-meta-refresh",
-  "why": "every code check came out low"
- },
- "senyamiku1101/glossa": {
+ "josesiqueira/zotero-stylero": {
   "grade": "B",
-  "slug": "glossa",
+  "slug": "zotero-stylero",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "SrMateos/zotero-pinakes": {
-  "grade": "B",
-  "slug": "zotero-pinakes",
-  "why": "it contacts a server we couldn't identify: sparql.dblp.org"
  },
  "bobyu89/ZotMax": {
   "grade": "B",
@@ -2987,6 +2997,11 @@
  "AllanChain/zotero-sort-by-color-tag": {
   "grade": "A",
   "slug": "zotero-sort-by-color-tag",
+  "why": "every code check came out low"
+ },
+ "zpeters/zotero-random-read": {
+  "grade": "A",
+  "slug": "zotero-random-read--zpeters",
   "why": "every code check came out low"
  },
  "fenzirong/zotero-zh-info": {
@@ -3004,30 +3019,10 @@
   "slug": "texglot",
   "why": "it hands your documents to TeXGlot; we can't check where they go from there"
  },
- "ChrisShank/zemble": {
-  "grade": "B",
-  "slug": "zemble",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "josesiqueira/zotero-stylero": {
-  "grade": "B",
-  "slug": "zotero-stylero",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "zpeters/zotero-random-read": {
-  "grade": "A",
-  "slug": "zotero-random-read--zpeters",
-  "why": "every code check came out low"
- },
  "Golden-Pigeon/zotero-pdf-translate-plus-plus": {
   "grade": "B",
   "slug": "zotero-pdf-translate-plus-plus",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
- },
- "yebuqiu/zotero-papilot": {
-  "grade": "C",
-  "slug": "zotero-papilot",
-  "why": "any website you visit can change your library through it"
  },
  "OliverDudgeon/zotero-named-annotations": {
   "grade": "A",
@@ -3039,6 +3034,11 @@
   "slug": "zotero-crawler",
   "why": "every code check came out low"
  },
+ "yebuqiu/zotero-papilot": {
+  "grade": "C",
+  "slug": "zotero-papilot",
+  "why": "any website you visit can change your library through it"
+ },
  "jiaojiaodubai/banyan": {
   "grade": "B",
   "slug": "banyan",
@@ -3048,6 +3048,16 @@
   "grade": "B",
   "slug": "mc2zotero",
   "why": "it launches programs on your computer"
+ },
+ "JackBlack419/wenxian-yidu": {
+  "grade": "C",
+  "slug": "wenxian-yidu",
+  "why": "it downloads and runs a program we haven't reviewed yet"
+ },
+ "kl3574/deep-research": {
+  "grade": "A",
+  "slug": "deep-research",
+  "why": "every code check came out low"
  },
  "tsmdt/zotero-tagwiz": {
   "grade": "A",
@@ -3059,25 +3069,25 @@
   "slug": "zotagent",
   "why": "it launches programs on your computer"
  },
- "kl3574/deep-research": {
-  "grade": "A",
-  "slug": "deep-research",
-  "why": "every code check came out low"
- },
  "Aaronkhodami/ZotGit": {
   "grade": "A",
   "slug": "zotgit",
   "why": "every code check came out low"
  },
- "JackBlack419/wenxian-yidu": {
-  "grade": "C",
-  "slug": "wenxian-yidu",
-  "why": "it downloads and runs a program we haven't reviewed yet"
- },
  "onlyls/DocBoxTrans": {
   "grade": "B",
   "slug": "docboxtrans",
   "why": "it watches Zotero's network traffic"
+ },
+ "josesiqueira/zotero-meta-data-repair": {
+  "grade": "A",
+  "slug": "zotero-meta-data-repair",
+  "why": "every code check came out low"
+ },
+ "bapungiri/litmatrix": {
+  "grade": "A",
+  "slug": "litmatrix",
+  "why": "every code check came out low"
  },
  "flychen50/ZoteroCitationCountsAgent": {
   "grade": "A",
@@ -3094,16 +3104,6 @@
   "slug": "zotero-add-missing-snapshots",
   "why": "every code check came out low"
  },
- "bapungiri/litmatrix": {
-  "grade": "A",
-  "slug": "litmatrix",
-  "why": "every code check came out low"
- },
- "moonbowterfly/pop-fish": {
-  "grade": "B",
-  "slug": "pop-fish",
-  "why": "it contacts a server we couldn't identify: api.byteslink.cn"
- },
  "CrazyHalfDay/ima-zotero-sync": {
   "grade": "B",
   "slug": "ima-zotero-sync",
@@ -3114,20 +3114,20 @@
   "slug": "zotero-cover-grid",
   "why": "every code check came out low"
  },
- "josesiqueira/zotero-meta-data-repair": {
+ "moonbowterfly/pop-fish": {
+  "grade": "B",
+  "slug": "pop-fish",
+  "why": "it contacts a server we couldn't identify: api.byteslink.cn"
+ },
+ "Lyn6969/mineru-parse": {
   "grade": "A",
-  "slug": "zotero-meta-data-repair",
+  "slug": "mineru-parse",
   "why": "every code check came out low"
  },
  "CavalloScuro/LGFetcher": {
   "grade": "A",
   "slug": "lgfetcher",
   "why": "every code check came out low"
- },
- "young-bo-i/zotero-enterscholar": {
-  "grade": "B",
-  "slug": "zotero-enterscholar",
-  "why": "it contacts the developer's server: enterscholar.com"
  },
  "aguvener/zTLDR": {
   "grade": "B",
@@ -3139,10 +3139,20 @@
   "slug": "zotero-focus-reader--spgsu",
   "why": "every code check came out low"
  },
+ "young-bo-i/zotero-enterscholar": {
+  "grade": "B",
+  "slug": "zotero-enterscholar",
+  "why": "it contacts the developer's server: enterscholar.com"
+ },
  "MemorushB/zotero-smart-highlighter": {
   "grade": "B",
   "slug": "zotero-smart-highlighter",
   "why": "it launches programs on your computer, and 1 more finding"
+ },
+ "isCopyman/zotero-bilingual-reader": {
+  "grade": "B",
+  "slug": "zotero-bilingual-reader--iscopyman",
+  "why": "it launches programs on your computer"
  },
  "YufeiXIA/zotero-claude-code": {
   "grade": "B",
@@ -3154,20 +3164,30 @@
   "slug": "papertranslate-zotero-plugin",
   "why": "every code check came out low"
  },
- "isCopyman/zotero-bilingual-reader": {
-  "grade": "B",
-  "slug": "zotero-bilingual-reader--iscopyman",
-  "why": "it launches programs on your computer"
+ "fdamken/zotero-remarkable": {
+  "grade": "A",
+  "slug": "zotero-remarkable",
+  "why": "every code check came out low"
  },
  "cboulanger/zotero-language-categorizer": {
   "grade": "B",
   "slug": "zotero-language-categorizer",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "fdamken/zotero-remarkable": {
+ "pcf566/zotero-kokoro-read-aloud-bridge": {
   "grade": "A",
-  "slug": "zotero-remarkable",
+  "slug": "zotero-kokoro-read-aloud-bridge",
   "why": "every code check came out low"
+ },
+ "ma-ji/miscite-zotero-connector": {
+  "grade": "B",
+  "slug": "miscite-zotero-connector",
+  "why": "its code names a developer's server: miscite.review"
+ },
+ "forguse/zotero-paper-companion": {
+  "grade": "B",
+  "slug": "zotero-paper-companion--forguse",
+  "why": "it loads native code"
  },
  "sorinhostiuc/refdetect": {
   "grade": "A",
@@ -3199,16 +3219,6 @@
   "slug": "zotero-babeldoc",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
  },
- "Lyn6969/mineru-parse": {
-  "grade": "A",
-  "slug": "mineru-parse",
-  "why": "every code check came out low"
- },
- "forguse/zotero-paper-companion": {
-  "grade": "B",
-  "slug": "zotero-paper-companion--forguse",
-  "why": "it loads native code"
- },
  "charlesapetersen/zotero-pdf-transfer": {
   "grade": "A",
   "slug": "zotero-pdf-transfer",
@@ -3224,29 +3234,39 @@
   "slug": "zotero-md-note",
   "why": "every code check came out low"
  },
+ "cnzotero/zotero-plugin-market": {
+  "grade": "B",
+  "slug": "zotero-plugin-market",
+  "why": "it installs other add-ons"
+ },
  "jaehho/zotero-tray": {
   "grade": "B",
   "slug": "zotero-tray",
   "why": "it launches programs on your computer"
  },
- "ma-ji/miscite-zotero-connector": {
-  "grade": "B",
-  "slug": "miscite-zotero-connector",
-  "why": "its code names a developer's server: miscite.review"
+ "stem-sw/zotero-reader-tool-shortcuts": {
+  "grade": "A",
+  "slug": "zotero-reader-tool-shortcuts",
+  "why": "every code check came out low"
  },
  "pandaAIGC/zotero-duplicate-doctor": {
   "grade": "B",
   "slug": "zotero-duplicate-doctor",
   "why": "it keeps its own tables in Zotero's database"
  },
+ "sorinhostiuc/pp2zotero": {
+  "grade": "B",
+  "slug": "pp2zotero",
+  "why": "it launches programs on your computer"
+ },
+ "noahweidig/refwright": {
+  "grade": "A",
+  "slug": "refwright",
+  "why": "every code check came out low"
+ },
  "kvarnelis/zotero-quiet-theme": {
   "grade": "A",
   "slug": "zotero-quiet-theme",
-  "why": "every code check came out low"
- },
- "stem-sw/zotero-reader-tool-shortcuts": {
-  "grade": "A",
-  "slug": "zotero-reader-tool-shortcuts",
   "why": "every code check came out low"
  },
  "Shuenhoy/zotero-break-pdf": {
@@ -3259,14 +3279,9 @@
   "slug": "zotero-tab-manager",
   "why": "every code check came out low"
  },
- "cnzotero/zotero-plugin-market": {
-  "grade": "B",
-  "slug": "zotero-plugin-market",
-  "why": "it installs other add-ons"
- },
- "CatCodeMe/zotero-global-number": {
+ "Ching-Chiang/zotero-elsevier-fulltext": {
   "grade": "A",
-  "slug": "zotero-global-number",
+  "slug": "zotero-elsevier-fulltext",
   "why": "every code check came out low"
  },
  "coekfung/zotero-extra": {
@@ -3274,29 +3289,29 @@
   "slug": "zotero-extra",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "kylekahraman/zotero-flat-export": {
-  "grade": "A",
-  "slug": "zotero-flat-export",
-  "why": "every code check came out low"
- },
  "lzy248/zotero-cs-venues": {
   "grade": "A",
   "slug": "zotero-cs-venues",
   "why": "every code check came out low"
  },
- "pcf566/zotero-kokoro-read-aloud-bridge": {
+ "CatCodeMe/zotero-global-number": {
   "grade": "A",
-  "slug": "zotero-kokoro-read-aloud-bridge",
+  "slug": "zotero-global-number",
   "why": "every code check came out low"
  },
- "sorinhostiuc/pp2zotero": {
-  "grade": "B",
-  "slug": "pp2zotero",
-  "why": "it launches programs on your computer"
- },
- "Ching-Chiang/zotero-elsevier-fulltext": {
+ "kylekahraman/zotero-flat-export": {
   "grade": "A",
-  "slug": "zotero-elsevier-fulltext",
+  "slug": "zotero-flat-export",
+  "why": "every code check came out low"
+ },
+ "CorsiQa/zotero-better-annotations": {
+  "grade": "A",
+  "slug": "zotero-better-annotations",
+  "why": "every code check came out low"
+ },
+ "joao-fisio/colecoes-coloridas-zotero": {
+  "grade": "A",
+  "slug": "colecoes-coloridas-zotero",
   "why": "every code check came out low"
  },
  "yiiwang118/zotero-glossa": {
@@ -3309,19 +3324,9 @@
   "slug": "zotero-qualified-references",
   "why": "every code check came out low"
  },
- "joao-fisio/colecoes-coloridas-zotero": {
-  "grade": "A",
-  "slug": "colecoes-coloridas-zotero",
-  "why": "every code check came out low"
- },
  "YufeiXIA/zotero-warm-theme": {
   "grade": "A",
   "slug": "zotero-warm-theme",
-  "why": "every code check came out low"
- },
- "noahweidig/refwright": {
-  "grade": "A",
-  "slug": "refwright",
   "why": "every code check came out low"
  },
  "dawaltconley/zotero-plugin-pdf-filters": {
@@ -3329,10 +3334,10 @@
   "slug": "zotero-plugin-pdf-filters",
   "why": "every code check came out low"
  },
- "CorsiQa/zotero-better-annotations": {
-  "grade": "A",
-  "slug": "zotero-better-annotations",
-  "why": "every code check came out low"
+ "XinJZhou/zotero-tray": {
+  "grade": "B",
+  "slug": "zotero-tray--xinjzhou",
+  "why": "it loads native code"
  },
  "core-hn/readeck2zotero": {
   "grade": "A",
@@ -3349,6 +3354,11 @@
   "slug": "retainpdf-zotero-plugin",
   "why": "it launches programs on your computer"
  },
+ "ZJW11398925/zotero-retrieval-index": {
+  "grade": "A",
+  "slug": "zotero-retrieval-index",
+  "why": "every code check came out low"
+ },
  "Diraw/zotero-split-theme": {
   "grade": "A",
   "slug": "zotero-split-theme",
@@ -3358,16 +3368,6 @@
   "grade": "A",
   "slug": "zoterothumblibrary",
   "why": "every code check came out low"
- },
- "ZJW11398925/zotero-retrieval-index": {
-  "grade": "A",
-  "slug": "zotero-retrieval-index",
-  "why": "every code check came out low"
- },
- "chrislucy838-collab/zotero-research-copilot": {
-  "grade": "B",
-  "slug": "zotero-research-copilot--chrislucy838-colla",
-  "why": "it keeps its own tables in Zotero's database, and 2 more findings"
  },
  "jaehho/zotero-citegraph": {
   "grade": "B",
@@ -3379,14 +3379,29 @@
   "slug": "zotero-mark-reader",
   "why": "every code check came out low"
  },
+ "chrislucy838-collab/zotero-research-copilot": {
+  "grade": "B",
+  "slug": "zotero-research-copilot--chrislucy838-colla",
+  "why": "it keeps its own tables in Zotero's database, and 2 more findings"
+ },
+ "he-chun/paper-library-checker": {
+  "grade": "A",
+  "slug": "paper-library-checker",
+  "why": "every code check came out low"
+ },
  "kinranlau/zotero_tag_recommender": {
   "grade": "B",
   "slug": "zotero-tag-recommender",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "he-chun/paper-library-checker": {
+ "liyang-tju/AI-Web-for-Zotero": {
   "grade": "A",
-  "slug": "paper-library-checker",
+  "slug": "ai-web-for-zotero",
+  "why": "every code check came out low"
+ },
+ "kvarnelis/zotero-notebooklm-pane": {
+  "grade": "A",
+  "slug": "zotero-notebooklm-pane",
   "why": "every code check came out low"
  },
  "KESHEN-ZHOU/PaperRouter": {
@@ -3404,9 +3419,9 @@
   "slug": "zotero-vertical-toolbar",
   "why": "every code check came out low"
  },
- "liyang-tju/AI-Web-for-Zotero": {
+ "Logan12l/pinyin-for-zotero": {
   "grade": "A",
-  "slug": "ai-web-for-zotero",
+  "slug": "pinyin-for-zotero",
   "why": "every code check came out low"
  },
  "Crowmane420/zotero-scientific-name-italicizer": {
@@ -3424,11 +3439,6 @@
   "slug": "zotero-open-citations--josesiqueira",
   "why": "every code check came out low"
  },
- "kvarnelis/zotero-notebooklm-pane": {
-  "grade": "A",
-  "slug": "zotero-notebooklm-pane",
-  "why": "every code check came out low"
- },
  "zhuzihan728/zotero-minimise-tray": {
   "grade": "B",
   "slug": "zotero-minimise-tray",
@@ -3444,10 +3454,10 @@
   "slug": "zotero-ai-companion",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "XinJZhou/zotero-tray": {
-  "grade": "B",
-  "slug": "zotero-tray--xinjzhou",
-  "why": "it loads native code"
+ "arrancurran/ZoTag": {
+  "grade": "A",
+  "slug": "zotag",
+  "why": "every code check came out low"
  },
  "andriwild/zotero-auto-export": {
   "grade": "A",
@@ -3469,10 +3479,10 @@
   "slug": "zotero-csvenue",
   "why": "every code check came out low"
  },
- "Logan12l/pinyin-for-zotero": {
-  "grade": "A",
-  "slug": "pinyin-for-zotero",
-  "why": "every code check came out low"
+ "xiaoxuanli-a/zotero_agent_reader_plugin": {
+  "grade": "B",
+  "slug": "zotero-agent-reader-plugin",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
  },
  "KravornN/Zotero-easyGPT": {
   "grade": "B",
@@ -3489,6 +3499,21 @@
   "slug": "zotero-word-learning",
   "why": "every code check came out low"
  },
+ "zzangho/zotero-gemini": {
+  "grade": "B",
+  "slug": "zotero-gemini",
+  "why": "updates are set to come from an address someone else could control, and 2 more findings"
+ },
+ "jmiba/zotero-redisearch-rag": {
+  "grade": "A",
+  "slug": "zotero-redisearch-rag",
+  "why": "every code check came out low"
+ },
+ "wakatime/zotero-wakatime": {
+  "grade": "B",
+  "slug": "zotero-wakatime",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
+ },
  "KateW11/Zotero-imprint": {
   "grade": "B",
   "slug": "zotero-imprint",
@@ -3504,39 +3529,39 @@
   "slug": "openreview-fetcher",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "xiaoxuanli-a/zotero_agent_reader_plugin": {
-  "grade": "B",
-  "slug": "zotero-agent-reader-plugin",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
- },
- "arrancurran/ZoTag": {
-  "grade": "A",
-  "slug": "zotag",
-  "why": "every code check came out low"
- },
- "zzangho/zotero-gemini": {
-  "grade": "B",
-  "slug": "zotero-gemini",
-  "why": "updates are set to come from an address someone else could control, and 2 more findings"
- },
  "lojeunhou/zotero-notes-sync-zotero-plugin": {
   "grade": "A",
   "slug": "zotero-notes-sync-zotero-plugin",
   "why": "every code check came out low"
  },
- "jmiba/zotero-redisearch-rag": {
-  "grade": "A",
-  "slug": "zotero-redisearch-rag",
-  "why": "every code check came out low"
+ "yiyabo/zotero-reading-assistant": {
+  "grade": "B",
+  "slug": "zotero-reading-assistant",
+  "why": "it contacts a server we couldn't identify: new.yxgz.cc"
  },
  "Moonweave-Research/zotero-vocab-flow": {
   "grade": "A",
   "slug": "zotero-vocab-flow",
   "why": "every code check came out low"
  },
- "wakatime/zotero-wakatime": {
+ "Encrypia/zotero-paper-enricher": {
   "grade": "B",
-  "slug": "zotero-wakatime",
+  "slug": "zotero-paper-enricher",
+  "why": "it runs a local server; a setting (off by default) opens it to your network"
+ },
+ "huangyxi/zotero-alt-reader": {
+  "grade": "A",
+  "slug": "zotero-alt-reader",
+  "why": "every code check came out low"
+ },
+ "Heptazero/obsidian-lexis": {
+  "grade": "A",
+  "slug": "obsidian-lexis",
+  "why": "every code check came out low"
+ },
+ "janbaykara/zotero-photo-highlights": {
+  "grade": "B",
+  "slug": "zotero-photo-highlights",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
  },
  "lineex/Zotero-WebAI": {
@@ -3544,14 +3569,24 @@
   "slug": "zotero-webai",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
+ "all11250/zotero-selection-translator": {
+  "grade": "B",
+  "slug": "zotero-selection-translator",
+  "why": "it contacts a server we couldn't identify: oneshot-free.www.deepl.com"
+ },
  "Hashmapw/HJFY-PDFTranslate": {
   "grade": "A",
   "slug": "hjfy-pdftranslate",
   "why": "every code check came out low"
  },
- "Heptazero/obsidian-lexis": {
+ "GronuJ/zotero-paper-buddy": {
+  "grade": "B",
+  "slug": "zotero-paper-buddy",
+  "why": "it contacts a server we couldn't identify: chat-ai.academiccloud.de"
+ },
+ "Vic-c33/zotero-pdf-attachment-downloader": {
   "grade": "A",
-  "slug": "obsidian-lexis",
+  "slug": "zotero-pdf-attachment-downloader",
   "why": "every code check came out low"
  },
  "ShengjieJin/pdftrim-for-llm": {
@@ -3574,16 +3609,6 @@
   "slug": "zotero-agentibility",
   "why": "every code check came out low"
  },
- "huangyxi/zotero-alt-reader": {
-  "grade": "A",
-  "slug": "zotero-alt-reader",
-  "why": "every code check came out low"
- },
- "chgwan/beaver-zotero-local": {
-  "grade": "B",
-  "slug": "beaver-zotero-local",
-  "why": "its code names a developer's server: www.beaverapp.ai, and 1 more finding"
- },
  "howtoexitvim/zotero-folder-import": {
   "grade": "A",
   "slug": "zotero-folder-import--howtoexitvim",
@@ -3594,20 +3619,15 @@
   "slug": "zotero-memory",
   "why": "it installs other add-ons, and 1 more finding"
  },
- "Vic-c33/zotero-pdf-attachment-downloader": {
-  "grade": "A",
-  "slug": "zotero-pdf-attachment-downloader",
-  "why": "every code check came out low"
- },
  "alanzeng423/zotero-paperlens": {
   "grade": "A",
   "slug": "zotero-paperlens--alanzeng423",
   "why": "every code check came out low"
  },
- "Encrypia/zotero-paper-enricher": {
+ "chgwan/beaver-zotero-local": {
   "grade": "B",
-  "slug": "zotero-paper-enricher",
-  "why": "it runs a local server; a setting (off by default) opens it to your network"
+  "slug": "beaver-zotero-local",
+  "why": "its code names a developer's server: www.beaverapp.ai, and 1 more finding"
  },
  "ShiyangZheng/zometaker": {
   "grade": "A",
@@ -3619,10 +3639,10 @@
   "slug": "zotero-notebooklm",
   "why": "it installs and runs npm or PyPI packages without a fixed version"
  },
- "yiyabo/zotero-reading-assistant": {
+ "edwardlewis35/zotero-translate": {
   "grade": "B",
-  "slug": "zotero-reading-assistant",
-  "why": "it contacts a server we couldn't identify: new.yxgz.cc"
+  "slug": "zotero-translate--edwardlewis35",
+  "why": "it contacts a server we couldn't identify: token-plan.maas.qianwenaiapi.com"
  },
  "damarals/zotero-page-count": {
   "grade": "A",
@@ -3654,11 +3674,6 @@
   "slug": "zotwanglele",
   "why": "it installs and runs npm or PyPI packages without a fixed version"
  },
- "GronuJ/zotero-paper-buddy": {
-  "grade": "B",
-  "slug": "zotero-paper-buddy",
-  "why": "it contacts a server we couldn't identify: chat-ai.academiccloud.de"
- },
  "dawaltconley/zotero-pdf-content-flow": {
   "grade": "A",
   "slug": "zotero-pdf-content-flow",
@@ -3669,30 +3684,25 @@
   "slug": "zotero-structured-tags",
   "why": "every code check came out low"
  },
- "forxhunter/Deduplication_by_Folder_zotero": {
-  "grade": "B",
-  "slug": "deduplication-by-folder-zotero",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
  "harrywang/zotero-attachments-markdown": {
   "grade": "B",
   "slug": "zotero-attachments-markdown",
   "why": "it contacts a server we couldn't identify: c2.com"
  },
- "edwardlewis35/zotero-translate": {
+ "takahashi-seiryu/noctua-zotero": {
   "grade": "B",
-  "slug": "zotero-translate--edwardlewis35",
-  "why": "it contacts a server we couldn't identify: token-plan.maas.qianwenaiapi.com"
+  "slug": "noctua-zotero",
+  "why": "it runs a server other computers on your network can reach, and 1 more finding"
+ },
+ "forxhunter/Deduplication_by_Folder_zotero": {
+  "grade": "B",
+  "slug": "deduplication-by-folder-zotero",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "Achuan-2/zotero-figure-extract": {
   "grade": "A",
   "slug": "zotero-figure-extract--achuan-2",
   "why": "every code check came out low"
- },
- "janbaykara/zotero-photo-highlights": {
-  "grade": "B",
-  "slug": "zotero-photo-highlights",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
  },
  "royenheart/zotero-proxy-gui": {
   "grade": "B",
@@ -3703,6 +3713,11 @@
   "grade": "B",
   "slug": "ohm-zotero",
   "why": "it contacts the developer's server: index.openhistorymap.org"
+ },
+ "shi-keke/vocab-for-zotero": {
+  "grade": "A",
+  "slug": "vocab-for-zotero",
+  "why": "every code check came out low"
  },
  "Tenor-John/Zotero-Lit_Ai_Matrix": {
   "grade": "B",
@@ -3729,11 +3744,6 @@
   "slug": "zotero-praetor",
   "why": "it launches programs on your computer"
  },
- "shi-keke/vocab-for-zotero": {
-  "grade": "A",
-  "slug": "vocab-for-zotero",
-  "why": "every code check came out low"
- },
  "arjansiddhpura/ZotChat": {
   "grade": "A",
   "slug": "zotchat",
@@ -3758,11 +3768,6 @@
   "grade": "B",
   "slug": "zotero-cat",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "all11250/zotero-selection-translator": {
-  "grade": "B",
-  "slug": "zotero-selection-translator",
-  "why": "it contacts a server we couldn't identify: oneshot-free.www.deepl.com"
  },
  "MiguelDLM/author-harvester": {
   "grade": "A",
@@ -3799,16 +3804,6 @@
   "slug": "my-zotero-ocr",
   "why": "it uses the network; we couldn't tell where, and 1 more finding"
  },
- "takahashi-seiryu/noctua-zotero": {
-  "grade": "B",
-  "slug": "noctua-zotero",
-  "why": "it runs a server other computers on your network can reach, and 1 more finding"
- },
- "excellentenough/ScholarPop": {
-  "grade": "A",
-  "slug": "scholarpop",
-  "why": "every code check came out low"
- },
  "text70/zotero_ai": {
   "grade": "A",
   "slug": "zotero-ai",
@@ -3819,9 +3814,14 @@
   "slug": "zotero-compact-pane",
   "why": "every code check came out low"
  },
- "USEPA/epa-zotero-plugin": {
+ "git-jiwon/zotero-pdf-metadata-refresh": {
+  "grade": "B",
+  "slug": "zotero-pdf-metadata-refresh",
+  "why": "it contacts servers we couldn't identify: www.aladin.co.kr, www.nl.go.kr and www.yes24.com, and 3 more findings"
+ },
+ "excellentenough/ScholarPop": {
   "grade": "A",
-  "slug": "epa-zotero-plugin",
+  "slug": "scholarpop",
   "why": "every code check came out low"
  },
  "synesis-lang/zotero-synesis-export": {
@@ -3832,6 +3832,11 @@
  "coro-afk/zotero-mouse-navigation": {
   "grade": "A",
   "slug": "zotero-mouse-navigation",
+  "why": "every code check came out low"
+ },
+ "USEPA/epa-zotero-plugin": {
+  "grade": "A",
+  "slug": "epa-zotero-plugin",
   "why": "every code check came out low"
  },
  "KatayamaLab/z-permalink": {
@@ -3854,11 +3859,6 @@
   "slug": "zotero-conference-abbreviations",
   "why": "every code check came out low"
  },
- "git-jiwon/zotero-pdf-metadata-refresh": {
-  "grade": "B",
-  "slug": "zotero-pdf-metadata-refresh",
-  "why": "it contacts servers we couldn't identify: www.aladin.co.kr, www.nl.go.kr and www.yes24.com, and 3 more findings"
- },
  "loonghfut/zotero-siyuan": {
   "grade": "B",
   "slug": "zotero-siyuan",
@@ -3868,6 +3868,21 @@
   "grade": "B",
   "slug": "adhd-lens",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "TheoCUC/zotero-arxiv-reader": {
+  "grade": "B",
+  "slug": "zotero-arxiv-reader",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "zpeters/zotero-page-count": {
+  "grade": "A",
+  "slug": "zotero-page-count--zpeters",
+  "why": "every code check came out low"
+ },
+ "kvarnelis/zotero-page-view": {
+  "grade": "A",
+  "slug": "zotero-page-view",
+  "why": "every code check came out low"
  },
  "Kazuma-yj/preprint-bridge": {
   "grade": "A",
@@ -3879,10 +3894,10 @@
   "slug": "zotero-google-this",
   "why": "every code check came out low"
  },
- "kvarnelis/zotero-page-view": {
-  "grade": "A",
-  "slug": "zotero-page-view",
-  "why": "every code check came out low"
+ "Asstrole/zotero-taxonomy-notetaker": {
+  "grade": "B",
+  "slug": "zotero-taxonomy-notetaker",
+  "why": "it changes Zotero settings that aren't its own"
  },
  "newtontech/Zotero-AI-Newton": {
   "grade": "B",
@@ -3894,20 +3909,15 @@
   "slug": "zotero-deselect",
   "why": "every code check came out low"
  },
- "TheoCUC/zotero-arxiv-reader": {
-  "grade": "B",
-  "slug": "zotero-arxiv-reader",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ "p1aintiff/zotero-rule-outline": {
+  "grade": "A",
+  "slug": "zotero-rule-outline",
+  "why": "every code check came out low"
  },
  "NakamuraTakumu/Zotero-Gemini-PDF": {
   "grade": "B",
   "slug": "zotero-gemini-pdf",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "zpeters/zotero-page-count": {
-  "grade": "A",
-  "slug": "zotero-page-count--zpeters",
-  "why": "every code check came out low"
  },
  "howarddong711/PaperPet": {
   "grade": "A",
@@ -3924,20 +3934,20 @@
   "slug": "zotero-abs-ranker",
   "why": "every code check came out low"
  },
- "fanyc22/arch-note": {
-  "grade": "B",
-  "slug": "arch-note",
-  "why": "it contacts a server we couldn't identify: api.poixe.com"
- },
- "Asstrole/zotero-taxonomy-notetaker": {
-  "grade": "B",
-  "slug": "zotero-taxonomy-notetaker",
-  "why": "it changes Zotero settings that aren't its own"
+ "TShippen/zotero-adobe-ocr-plugin": {
+  "grade": "A",
+  "slug": "zotero-adobe-ocr-plugin",
+  "why": "every code check came out low"
  },
  "benshen94/zotero-ask": {
   "grade": "B",
   "slug": "zotero-ask",
   "why": "it launches programs on your computer"
+ },
+ "fanyc22/arch-note": {
+  "grade": "B",
+  "slug": "arch-note",
+  "why": "it contacts a server we couldn't identify: api.poixe.com"
  },
  "DragonGong/zotero-math-patch": {
   "grade": "A",
@@ -3954,34 +3964,44 @@
   "slug": "zotero-paper2speech",
   "why": "it launches programs on your computer"
  },
- "whiteofalien/zotero-ai-tab": {
+ "Mengzeovo/zotero-agent-bridge": {
   "grade": "B",
-  "slug": "zotero-ai-tab",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "p1aintiff/zotero-rule-outline": {
-  "grade": "A",
-  "slug": "zotero-rule-outline",
-  "why": "every code check came out low"
+  "slug": "zotero-agent-bridge",
+  "why": "it launches programs on your computer"
  },
  "ThaneJoss/ccfa-for-zotero": {
   "grade": "A",
   "slug": "ccfa-for-zotero",
   "why": "every code check came out low"
  },
+ "Vithrive/llm-for-zotero-sync": {
+  "grade": "A",
+  "slug": "llm-for-zotero-sync",
+  "why": "every code check came out low"
+ },
+ "boan-anbo/zotero-title-without-articles": {
+  "grade": "B",
+  "slug": "zotero-title-without-articles",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
  "endoretic/zontex-zotero-librarian": {
   "grade": "A",
   "slug": "zontex-zotero-librarian",
   "why": "every code check came out low"
  },
- "TShippen/zotero-adobe-ocr-plugin": {
-  "grade": "A",
-  "slug": "zotero-adobe-ocr-plugin",
-  "why": "every code check came out low"
+ "whiteofalien/zotero-ai-tab": {
+  "grade": "B",
+  "slug": "zotero-ai-tab",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "Toby-Shi-cloud/Zotero-Auto-CCF-Tag-Plugin": {
   "grade": "B",
   "slug": "zotero-auto-ccf-tag-plugin",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "WuGuangHeng/zotero-ragflow": {
+  "grade": "B",
+  "slug": "zotero-ragflow",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "dawaltconley/zotero-paged-snapshots": {
@@ -3999,11 +4019,6 @@
   "slug": "zotero-quick-switcher",
   "why": "every code check came out low"
  },
- "LuisHCalderon/scihub-zotero-8": {
-  "grade": "A",
-  "slug": "scihub-zotero-8",
-  "why": "every code check came out low"
- },
  "BarishNamazov/zotero-site-metadata": {
   "grade": "A",
   "slug": "zotero-site-metadata",
@@ -4013,11 +4028,6 @@
   "grade": "A",
   "slug": "zostats",
   "why": "every code check came out low"
- },
- "WuGuangHeng/zotero-ragflow": {
-  "grade": "B",
-  "slug": "zotero-ragflow",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "yasu/zotero-washo-salvager": {
   "grade": "A",
@@ -4039,19 +4049,14 @@
   "slug": "zotero-repository-detector",
   "why": "every code check came out low"
  },
- "boan-anbo/zotero-title-without-articles": {
-  "grade": "B",
-  "slug": "zotero-title-without-articles",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ "LuisHCalderon/scihub-zotero-8": {
+  "grade": "A",
+  "slug": "scihub-zotero-8",
+  "why": "every code check came out low"
  },
  "Hanson-Wang-chn/zotero-keep-reader-ready": {
   "grade": "A",
   "slug": "zotero-keep-reader-ready",
-  "why": "every code check came out low"
- },
- "Vithrive/llm-for-zotero-sync": {
-  "grade": "A",
-  "slug": "llm-for-zotero-sync",
   "why": "every code check came out low"
  },
  "yedadasd/scholar-published-bibtex": {
@@ -4073,11 +4078,6 @@
   "grade": "A",
   "slug": "zotero-pdf-noir",
   "why": "every code check came out low"
- },
- "Mengzeovo/zotero-agent-bridge": {
-  "grade": "B",
-  "slug": "zotero-agent-bridge",
-  "why": "it launches programs on your computer"
  },
  "UniTian/zotero-memory-management": {
   "grade": "A",
@@ -4139,20 +4139,15 @@
   "slug": "zotero-reading-bridge",
   "why": "every code check came out low"
  },
- "dklsgui/zotMod": {
-  "grade": "A",
-  "slug": "zotmod",
-  "why": "every code check came out low"
- },
  "zhuzihan728/zotero-paperlink": {
   "grade": "A",
   "slug": "zotero-paperlink",
   "why": "every code check came out low"
  },
- "iiwenwen/zotero-quicklook": {
+ "Woif-sha/reference-for-zotro": {
   "grade": "B",
-  "slug": "zotero-quicklook",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+  "slug": "reference-for-zotro",
+  "why": "it signs in using another app's identity, and 3 more findings"
  },
  "mcburton/zotero-clavicularius": {
   "grade": "A",
@@ -4168,6 +4163,21 @@
   "grade": "A",
   "slug": "zotero-inbox-organizer",
   "why": "every code check came out low"
+ },
+ "techczech/zoterolm": {
+  "grade": "B",
+  "slug": "zoterolm",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "dklsgui/zotMod": {
+  "grade": "A",
+  "slug": "zotmod",
+  "why": "every code check came out low"
+ },
+ "iiwenwen/zotero-quicklook": {
+  "grade": "B",
+  "slug": "zotero-quicklook",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "mbradaschia/zotero-companion-launcher": {
   "grade": "A",
@@ -4194,39 +4204,14 @@
   "slug": "zotero-readray",
   "why": "it launches programs on your computer"
  },
- "Woif-sha/reference-for-zotro": {
-  "grade": "B",
-  "slug": "reference-for-zotro",
-  "why": "it signs in using another app's identity, and 3 more findings"
- },
  "BCS1037/synapse": {
   "grade": "B",
   "slug": "synapse",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "techczech/zoterolm": {
-  "grade": "B",
-  "slug": "zoterolm",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "TerryWen2023/Zotero-C1LIFE": {
-  "grade": "B",
-  "slug": "zotero-c1life",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "altairwei/ZutiloRE": {
-  "grade": "A",
-  "slug": "zutilore",
-  "why": "every code check came out low"
- },
  "offmor/TitleDrop": {
   "grade": "A",
   "slug": "titledrop",
-  "why": "every code check came out low"
- },
- "xcjames/zotero_timer": {
-  "grade": "A",
-  "slug": "zotero-timer",
   "why": "every code check came out low"
  },
  "Drezil/zotero-read-ai": {
@@ -4239,29 +4224,24 @@
   "slug": "jujube-zotero-joplin",
   "why": "every code check came out low"
  },
- "nebula0/zotero-llm-wiki": {
+ "TerryWen2023/Zotero-C1LIFE": {
   "grade": "B",
-  "slug": "zotero-llm-wiki--nebula0",
-  "why": "it launches programs on your computer"
+  "slug": "zotero-c1life",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "altairwei/ZutiloRE": {
+  "grade": "A",
+  "slug": "zutilore",
+  "why": "every code check came out low"
  },
  "DreamPerday/PaperLens-Zotero": {
   "grade": "A",
   "slug": "paperlens-zotero",
   "why": "every code check came out low"
  },
- "BeichenZhao/zotero-remind-me": {
-  "grade": "B",
-  "slug": "zotero-remind-me",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
  "legojeon/Zotero2Notion": {
   "grade": "A",
   "slug": "zotero2notion",
-  "why": "every code check came out low"
- },
- "xamspanda/zotero-kokoro-tts": {
-  "grade": "A",
-  "slug": "zotero-kokoro-tts",
   "why": "every code check came out low"
  },
  "junhwan26/zotero-margin-notes": {
@@ -4269,19 +4249,34 @@
   "slug": "zotero-margin-notes--junhwan26",
   "why": "every code check came out low"
  },
- "nexdep/zotero-ntags": {
+ "zhuhu00/Obsitero": {
+  "grade": "B",
+  "slug": "obsitero",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "nebula0/zotero-llm-wiki": {
+  "grade": "B",
+  "slug": "zotero-llm-wiki--nebula0",
+  "why": "it launches programs on your computer"
+ },
+ "BeichenZhao/zotero-remind-me": {
+  "grade": "B",
+  "slug": "zotero-remind-me",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "xcjames/zotero_timer": {
   "grade": "A",
-  "slug": "zotero-ntags",
+  "slug": "zotero-timer",
   "why": "every code check came out low"
  },
- "acaValkyrie/zotero-handwritten-notes": {
+ "xamspanda/zotero-kokoro-tts": {
   "grade": "A",
-  "slug": "zotero-handwritten-notes",
+  "slug": "zotero-kokoro-tts",
   "why": "every code check came out low"
  },
- "marysethomas/zotero-read-tracker": {
+ "groele/ZoteroPreview": {
   "grade": "A",
-  "slug": "zotero-read-tracker",
+  "slug": "zoteropreview",
   "why": "every code check came out low"
  },
  "zgdd12345/AIPaperAnalysis": {
@@ -4289,30 +4284,40 @@
   "slug": "aipaperanalysis",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
+ "nexdep/zotero-ntags": {
+  "grade": "A",
+  "slug": "zotero-ntags",
+  "why": "every code check came out low"
+ },
+ "qiangqianglab/scansci-zotero": {
+  "grade": "B",
+  "slug": "scansci-zotero",
+  "why": "it launches programs on your computer"
+ },
+ "acaValkyrie/zotero-handwritten-notes": {
+  "grade": "A",
+  "slug": "zotero-handwritten-notes",
+  "why": "every code check came out low"
+ },
  "nexdep/zotero-npdfpages": {
   "grade": "A",
   "slug": "zotero-npdfpages",
   "why": "every code check came out low"
  },
- "zhuhu00/Obsitero": {
-  "grade": "B",
-  "slug": "obsitero",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "liuuang/researchgraph-releases": {
-  "grade": "B",
-  "slug": "researchgraph-releases",
-  "why": "it hands your data to a program on this computer; we can't check where it goes from there, and 1 more finding"
- },
- "groele/ZoteroPreview": {
+ "marysethomas/zotero-read-tracker": {
   "grade": "A",
-  "slug": "zoteropreview",
+  "slug": "zotero-read-tracker",
   "why": "every code check came out low"
  },
  "zxing258974/zotero-knode-plugin": {
   "grade": "A",
   "slug": "zotero-knode-plugin",
   "why": "every code check came out low"
+ },
+ "liuuang/researchgraph-releases": {
+  "grade": "B",
+  "slug": "researchgraph-releases",
+  "why": "it hands your data to a program on this computer; we can't check where it goes from there, and 1 more finding"
  },
  "jun0404/Zotero-Semantic-Scholar-Citation-Count": {
   "grade": "A",
@@ -4344,6 +4349,16 @@
   "slug": "zotero-translate-ant",
   "why": "it writes to Zotero's database directly"
  },
+ "wyxu95/zotero-copy-pdf-path": {
+  "grade": "A",
+  "slug": "zotero-copy-pdf-path--wyxu95",
+  "why": "every code check came out low"
+ },
+ "Wu-Lipeng/LexiNote": {
+  "grade": "A",
+  "slug": "lexinote",
+  "why": "every code check came out low"
+ },
  "wuzirui/paper-meta-update": {
   "grade": "B",
   "slug": "paper-meta-update",
@@ -4354,14 +4369,14 @@
   "slug": "writeflex-app",
   "why": "every code check came out low"
  },
+ "KorhonenAleksi/zotero-fix-caps": {
+  "grade": "B",
+  "slug": "zotero-fix-caps",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
  "GrainRainRingo/zotero-storage-cleaner": {
   "grade": "A",
   "slug": "zotero-storage-cleaner--grainrainringo",
-  "why": "every code check came out low"
- },
- "el0808/zotfile-lite": {
-  "grade": "A",
-  "slug": "zotfile-lite",
   "why": "every code check came out low"
  },
  "pymaster17/zotero-agent-parser": {
@@ -4369,25 +4384,40 @@
   "slug": "zotero-agent-parser",
   "why": "every code check came out low"
  },
- "leauny/ZoteroTransnator": {
-  "grade": "B",
-  "slug": "zoterotransnator",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
  "dcy456/kokoro-reader": {
   "grade": "B",
   "slug": "kokoro-reader",
   "why": "it uses the network; we couldn't tell where, and 2 more findings"
  },
+ "partlyjadedyouth/marktero": {
+  "grade": "A",
+  "slug": "marktero",
+  "why": "every code check came out low"
+ },
+ "Rsuiyi/Zotero_PaperLoom": {
+  "grade": "A",
+  "slug": "zotero-paperloom",
+  "why": "every code check came out low"
+ },
+ "leauny/ZoteroTransnator": {
+  "grade": "B",
+  "slug": "zoterotransnator",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "el0808/zotfile-lite": {
+  "grade": "A",
+  "slug": "zotfile-lite",
+  "why": "every code check came out low"
+ },
+ "sachajw/aiops-zotero-mcp": {
+  "grade": "A",
+  "slug": "aiops-zotero-mcp",
+  "why": "every code check came out low"
+ },
  "anka-afk/PaperBridge": {
   "grade": "B",
   "slug": "paperbridge--anka-afk",
   "why": "it watches Zotero's network traffic, and 2 more findings"
- },
- "qiangqianglab/scansci-zotero": {
-  "grade": "B",
-  "slug": "scansci-zotero",
-  "why": "it launches programs on your computer"
  },
  "mcburton/vinculum-zotero": {
   "grade": "A",
@@ -4409,16 +4439,6 @@
   "slug": "zoterocitationmaps",
   "why": "every code check came out low"
  },
- "wyxu95/zotero-copy-pdf-path": {
-  "grade": "A",
-  "slug": "zotero-copy-pdf-path--wyxu95",
-  "why": "every code check came out low"
- },
- "Wu-Lipeng/LexiNote": {
-  "grade": "A",
-  "slug": "lexinote",
-  "why": "every code check came out low"
- },
  "Flemington8/Lumina": {
   "grade": "A",
   "slug": "lumina",
@@ -4429,30 +4449,25 @@
   "slug": "zotero-paper-lens",
   "why": "every code check came out low"
  },
- "dingdinglz/zotero-translate": {
-  "grade": "B",
-  "slug": "zotero-translate",
-  "why": "it contacts a server we couldn't identify: free-oxr.somark.ai, and 2 more findings"
- },
  "0xc1c4da/zotero7-datalab": {
   "grade": "B",
   "slug": "zotero7-datalab",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "KorhonenAleksi/zotero-fix-caps": {
+ "louis1642/zotero-trackpad-navigation": {
+  "grade": "A",
+  "slug": "zotero-trackpad-navigation",
+  "why": "every code check came out low"
+ },
+ "dingdinglz/zotero-translate": {
   "grade": "B",
-  "slug": "zotero-fix-caps",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+  "slug": "zotero-translate",
+  "why": "it contacts a server we couldn't identify: free-oxr.somark.ai, and 2 more findings"
  },
- "partlyjadedyouth/marktero": {
-  "grade": "A",
-  "slug": "marktero",
-  "why": "every code check came out low"
- },
- "Rsuiyi/Zotero_PaperLoom": {
-  "grade": "A",
-  "slug": "zotero-paperloom",
-  "why": "every code check came out low"
+ "wwtwwwt/zotero-drawio-integration": {
+  "grade": "B",
+  "slug": "zotero-drawio-integration",
+  "why": "it contacts servers we couldn't identify: log.diagrams.net, log.draw.io and www.draw.io"
  },
  "aadi219/defn": {
   "grade": "A",
@@ -4469,15 +4484,15 @@
   "slug": "zotero-tab-fix",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "louis1642/zotero-trackpad-navigation": {
-  "grade": "A",
-  "slug": "zotero-trackpad-navigation",
-  "why": "every code check came out low"
- },
  "ltzyl/zotero-paper-companion": {
   "grade": "B",
   "slug": "zotero-paper-companion",
   "why": "it contacts servers we couldn't identify: pypi.tuna.tsinghua.edu.cn and www.scigreat.com, and 1 more finding"
+ },
+ "luxun-spec/zotero-papercompare": {
+  "grade": "A",
+  "slug": "zotero-papercompare",
+  "why": "every code check came out low"
  },
  "sentient-codebot/zotero-remarkable-usb": {
   "grade": "A",
@@ -4494,11 +4509,6 @@
   "slug": "zotero-opendata-cite",
   "why": "we're still checking where its network code sends data"
  },
- "luxun-spec/zotero-papercompare": {
-  "grade": "A",
-  "slug": "zotero-papercompare",
-  "why": "every code check came out low"
- },
  "agentsmith29/Zotero-MCP-Plugin": {
   "grade": "B",
   "slug": "zotero-mcp-plugin",
@@ -4507,6 +4517,21 @@
  "cpsimpson/zotero-todoist-bridge": {
   "grade": "A",
   "slug": "zotero-todoist-bridge",
+  "why": "every code check came out low"
+ },
+ "ChanglinWu/zotero-claude-bridge": {
+  "grade": "A",
+  "slug": "zotero-claude-bridge",
+  "why": "every code check came out low"
+ },
+ "yuukibarns/zotero-compact-menu": {
+  "grade": "A",
+  "slug": "zotero-compact-menu",
+  "why": "every code check came out low"
+ },
+ "alexanderjfink/zotero-vim": {
+  "grade": "A",
+  "slug": "zotero-vim--alexanderjfink",
   "why": "every code check came out low"
  },
  "Derican/zotero-annotes": {
@@ -4519,16 +4544,6 @@
   "slug": "zotero-spellcheck-plugin",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "dinosv/ZotTablet": {
-  "grade": "B",
-  "slug": "zottablet",
-  "why": "updates are set to come from an address someone else could control"
- },
- "yuukibarns/zotero-compact-menu": {
-  "grade": "A",
-  "slug": "zotero-compact-menu",
-  "why": "every code check came out low"
- },
  "dawaltconley/zotero-grayscale-ui": {
   "grade": "A",
   "slug": "zotero-grayscale-ui",
@@ -4539,10 +4554,30 @@
   "slug": "rmzotero",
   "why": "every code check came out low"
  },
+ "QDryougi/zotero-mcp-tags": {
+  "grade": "B",
+  "slug": "zotero-mcp-tags",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
+ },
  "CommanderPho/zotero-plugin-noduplicates": {
   "grade": "B",
   "slug": "zotero-plugin-noduplicates",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "Dannyzimmer/zottelkasten": {
+  "grade": "A",
+  "slug": "zottelkasten",
+  "why": "every code check came out low"
+ },
+ "dinosv/ZotTablet": {
+  "grade": "B",
+  "slug": "zottablet",
+  "why": "updates are set to come from an address someone else could control"
+ },
+ "Aquascend/zotero-metafolio": {
+  "grade": "A",
+  "slug": "zotero-metafolio",
+  "why": "every code check came out low"
  },
  "sameggleton/zotero-organiser": {
   "grade": "A",
@@ -4554,44 +4589,29 @@
   "slug": "zotero-voice",
   "why": "every code check came out low"
  },
- "Dannyzimmer/zottelkasten": {
-  "grade": "A",
-  "slug": "zottelkasten",
-  "why": "every code check came out low"
- },
- "ChanglinWu/zotero-claude-bridge": {
-  "grade": "A",
-  "slug": "zotero-claude-bridge",
-  "why": "every code check came out low"
+ "KorhonenAleksi/zotero-reference-check": {
+  "grade": "B",
+  "slug": "zotero-reference-check",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "Leonezz/tasks-timeline-zotero": {
   "grade": "A",
   "slug": "tasks-timeline-zotero",
   "why": "every code check came out low"
  },
- "QDryougi/zotero-mcp-tags": {
-  "grade": "B",
-  "slug": "zotero-mcp-tags",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
- },
  "SeanComeOn/zotero7_json_importer_checker": {
   "grade": "A",
   "slug": "zotero7-json-importer-checker",
   "why": "every code check came out low"
  },
+ "KorhonenAleksi/zotero-research-radar": {
+  "grade": "B",
+  "slug": "zotero-research-radar",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
  "shamus-li/zotero-citation-cards": {
   "grade": "A",
   "slug": "zotero-citation-cards",
-  "why": "every code check came out low"
- },
- "Aquascend/zotero-metafolio": {
-  "grade": "A",
-  "slug": "zotero-metafolio",
-  "why": "every code check came out low"
- },
- "alexanderjfink/zotero-vim": {
-  "grade": "A",
-  "slug": "zotero-vim--alexanderjfink",
   "why": "every code check came out low"
  },
  "loveychen/zotero-chat": {
@@ -4599,30 +4619,20 @@
   "slug": "zotero-chat",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "KorhonenAleksi/zotero-reference-check": {
-  "grade": "B",
-  "slug": "zotero-reference-check",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
  "Robert-Stackflow/better-rss-for-zotero": {
   "grade": "B",
   "slug": "better-rss-for-zotero",
   "why": "it uses the network; we couldn't tell where, and 2 more findings"
  },
- "XuZhiangDLUT/ZoteroTLDR": {
-  "grade": "B",
-  "slug": "zoterotldr",
-  "why": "it contacts servers we couldn't identify: cpa.20020519.xyz and x666.me, and 2 more findings"
+ "tiagojct/zotero-gam": {
+  "grade": "A",
+  "slug": "zotero-gam",
+  "why": "every code check came out low"
  },
  "HopeLeeee/readerc": {
   "grade": "–",
   "slug": "readerc",
   "why": "we're still checking where its network code sends data"
- },
- "sachajw/aiops-zotero-mcp": {
-  "grade": "A",
-  "slug": "aiops-zotero-mcp",
-  "why": "every code check came out low"
  },
  "666666lyc/zotero-codex-translate": {
   "grade": "C",
@@ -4634,14 +4644,24 @@
   "slug": "easyread-zotero-sync",
   "why": "it launches programs on your computer"
  },
- "tiagojct/zotero-gam": {
-  "grade": "A",
-  "slug": "zotero-gam",
-  "why": "every code check came out low"
+ "XuZhiangDLUT/ZoteroTLDR": {
+  "grade": "B",
+  "slug": "zoterotldr",
+  "why": "it contacts servers we couldn't identify: cpa.20020519.xyz and x666.me, and 2 more findings"
  },
  "NickyNoName/zotero-saved-search-folders": {
   "grade": "A",
   "slug": "zotero-saved-search-folders",
+  "why": "every code check came out low"
+ },
+ "artkuo/ZotGlance": {
+  "grade": "A",
+  "slug": "zotglance",
+  "why": "every code check came out low"
+ },
+ "W-aPoint/zotero-auto-citation-insertion": {
+  "grade": "A",
+  "slug": "zotero-auto-citation-insertion",
   "why": "every code check came out low"
  },
  "un-seen/hedwigai-zotero": {
@@ -4649,69 +4669,19 @@
   "slug": "hedwigai-zotero",
   "why": "every code check came out low"
  },
- "anaxonda/uttermux-zotero": {
-  "grade": "B",
-  "slug": "uttermux-zotero",
-  "why": "it hands your data to UtterMux; we can't check where it goes from there"
- },
- "KorhonenAleksi/zotero-research-radar": {
-  "grade": "B",
-  "slug": "zotero-research-radar",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "imAlpaCat/zotero-arxiv-source-helper": {
-  "grade": "A",
-  "slug": "zotero-arxiv-source-helper--imalpacat",
-  "why": "every code check came out low"
- },
- "LiuFangshuo666/DSH-for-Zotero": {
-  "grade": "B",
-  "slug": "dsh-for-zotero",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
- },
  "Philippyang21/zotero-pdf-helper": {
   "grade": "B",
   "slug": "zotero-pdf-helper",
   "why": "it launches programs on your computer"
  },
- "yuukibarns/zotero-page-tools": {
-  "grade": "A",
-  "slug": "zotero-page-tools",
-  "why": "every code check came out low"
- },
- "jacob-aubrey/remarkable-sync-zotero": {
-  "grade": "–",
-  "slug": "remarkable-sync-zotero",
-  "why": "reMarkable-Sync-for-Zotero-0.19.50.xpi is 179 MB, over our 60 MB analysis limit"
- },
- "Hao-IANWY/zotero-retainpdf-plugin": {
+ "anaxonda/uttermux-zotero": {
   "grade": "B",
-  "slug": "zotero-retainpdf-plugin",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+  "slug": "uttermux-zotero",
+  "why": "it hands your data to UtterMux; we can't check where it goes from there"
  },
- "artkuo/ZotGlance": {
+ "imAlpaCat/zotero-arxiv-source-helper": {
   "grade": "A",
-  "slug": "zotglance",
-  "why": "every code check came out low"
- },
- "mtillman14/open-alex-work-id": {
-  "grade": "A",
-  "slug": "open-alex-work-id",
-  "why": "every code check came out low"
- },
- "GreyCatProductions/sentAI": {
-  "grade": "B",
-  "slug": "sentai",
-  "why": "it contacts a server we couldn't identify: 141.89.241.146, and 4 more findings"
- },
- "9527crazy-2025/ZotMind": {
-  "grade": "C",
-  "slug": "zotmind",
-  "why": "its code is obfuscated: deliberately scrambled, so we couldn't check all of it"
- },
- "Nova-Meteor/zotero-sentence-hover": {
-  "grade": "A",
-  "slug": "zotero-sentence-hover",
+  "slug": "zotero-arxiv-source-helper--imalpacat",
   "why": "every code check came out low"
  },
  "gdinh/citekey-url": {
@@ -4719,35 +4689,65 @@
   "slug": "citekey-url",
   "why": "every code check came out low"
  },
- "MinhHaDuong/search-works-for-zotero": {
+ "LiuFangshuo666/DSH-for-Zotero": {
+  "grade": "B",
+  "slug": "dsh-for-zotero",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
+ },
+ "yuukibarns/zotero-page-tools": {
   "grade": "A",
-  "slug": "search-works-for-zotero",
+  "slug": "zotero-page-tools",
   "why": "every code check came out low"
+ },
+ "Hao-IANWY/zotero-retainpdf-plugin": {
+  "grade": "B",
+  "slug": "zotero-retainpdf-plugin",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "GreyCatProductions/sentAI": {
+  "grade": "B",
+  "slug": "sentai",
+  "why": "it contacts a server we couldn't identify: 141.89.241.146, and 4 more findings"
+ },
+ "jacob-aubrey/remarkable-sync-zotero": {
+  "grade": "–",
+  "slug": "remarkable-sync-zotero",
+  "why": "reMarkable-Sync-for-Zotero-0.19.50.xpi is 179 MB, over our 60 MB analysis limit"
  },
  "p1aintiff/zotero-close-to-tray": {
   "grade": "B",
   "slug": "zotero-close-to-tray--p1aintiff",
   "why": "it launches programs on your computer"
  },
+ "Nova-Meteor/zotero-sentence-hover": {
+  "grade": "A",
+  "slug": "zotero-sentence-hover",
+  "why": "every code check came out low"
+ },
+ "mtillman14/open-alex-work-id": {
+  "grade": "A",
+  "slug": "open-alex-work-id",
+  "why": "every code check came out low"
+ },
+ "MinhHaDuong/search-works-for-zotero": {
+  "grade": "A",
+  "slug": "search-works-for-zotero",
+  "why": "every code check came out low"
+ },
  "fanyingfx/zotero-excerpt": {
   "grade": "B",
   "slug": "zotero-excerpt",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "luluyang928/zotero-paper-guide": {
-  "grade": "A",
-  "slug": "zotero-paper-guide",
-  "why": "every code check came out low"
+ "9527crazy-2025/ZotMind": {
+  "grade": "C",
+  "slug": "zotmind",
+  "why": "its code is obfuscated: deliberately scrambled, so we couldn't check all of it"
  },
  "Antonalia/PaperBridge": {
   "grade": "B",
   "slug": "paperbridge",
   "why": "it contacts a server we couldn't identify: mupdf.com, and 2 more findings"
- },
- "W-aPoint/zotero-auto-citation-insertion": {
-  "grade": "A",
-  "slug": "zotero-auto-citation-insertion",
-  "why": "every code check came out low"
  },
  "raykr/better-sync": {
   "grade": "B",
@@ -4759,30 +4759,25 @@
   "slug": "bibsonomy-zotero-sync",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "Yuxuan-Liang-git/zotero-margin-assistant": {
-  "grade": "B",
-  "slug": "zotero-margin-assistant",
-  "why": "it keeps its own tables in Zotero's database"
- },
- "samuelyeewl/zot-nasa-ads": {
-  "grade": "A",
-  "slug": "zot-nasa-ads",
-  "why": "every code check came out low"
- },
  "Verandathu/Zotero-AI": {
   "grade": "B",
   "slug": "zotero-ai--verandathu",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "wwtwwwt/zotero-drawio-integration": {
-  "grade": "B",
-  "slug": "zotero-drawio-integration",
-  "why": "it contacts servers we couldn't identify: log.diagrams.net, log.draw.io and www.draw.io"
+ "luluyang928/zotero-paper-guide": {
+  "grade": "A",
+  "slug": "zotero-paper-guide",
+  "why": "every code check came out low"
  },
  "Chengyue-Lu/literature-mind": {
   "grade": "A",
   "slug": "literature-mind",
   "why": "every code check came out low"
+ },
+ "Yuxuan-Liang-git/zotero-margin-assistant": {
+  "grade": "B",
+  "slug": "zotero-margin-assistant",
+  "why": "it keeps its own tables in Zotero's database"
  },
  "KuchinashiYume/Memorive": {
   "grade": "B",
@@ -4799,10 +4794,15 @@
   "slug": "wmu-journal-tags",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "primuszp/lyz": {
-  "grade": "B",
-  "slug": "lyz--primuszp",
-  "why": "it loads native code"
+ "samuelyeewl/zot-nasa-ads": {
+  "grade": "A",
+  "slug": "zot-nasa-ads",
+  "why": "every code check came out low"
+ },
+ "earnest-zhang/zotero-component-datasheets": {
+  "grade": "A",
+  "slug": "zotero-component-datasheets",
+  "why": "every code check came out low"
  },
  "Zotero-Flow/zotero-quick-highlight": {
   "grade": "A",
@@ -4819,15 +4819,15 @@
   "slug": "wikipedia-to-zotero",
   "why": "every code check came out low"
  },
+ "primuszp/lyz": {
+  "grade": "B",
+  "slug": "lyz--primuszp",
+  "why": "it loads native code"
+ },
  "liuaustin/zotero-pdf-mem-cleanup": {
   "grade": "B",
   "slug": "zotero-pdf-mem-cleanup",
   "why": "updates are set to come from an address someone else could control"
- },
- "earnest-zhang/zotero-component-datasheets": {
-  "grade": "A",
-  "slug": "zotero-component-datasheets",
-  "why": "every code check came out low"
  },
  "aykutcayir34/zotero-smart-organizer": {
   "grade": "A",
@@ -4839,14 +4839,14 @@
   "slug": "zotero-fetch-si",
   "why": "it launches programs on your computer"
  },
- "LLPetro/Zotero-Collection-Relations": {
-  "grade": "A",
-  "slug": "zotero-collection-relations",
-  "why": "every code check came out low"
- },
  "lin-qingming/zotero-md-editor": {
   "grade": "A",
   "slug": "zotero-md-editor",
+  "why": "every code check came out low"
+ },
+ "LLPetro/Zotero-Collection-Relations": {
+  "grade": "A",
+  "slug": "zotero-collection-relations",
   "why": "every code check came out low"
  },
  "zrqworkmail-cloud/zotero-vocab-review": {
@@ -4869,6 +4869,11 @@
   "slug": "zotero-pdf-region-export",
   "why": "every code check came out low"
  },
+ "PeberWang/zotero-sysdict-lookup": {
+  "grade": "A",
+  "slug": "zotero-sysdict-lookup",
+  "why": "every code check came out low"
+ },
  "wsxwj123/zotero-claudian": {
   "grade": "B",
   "slug": "zotero-claudian",
@@ -4879,9 +4884,9 @@
   "slug": "chat-with-paper",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "PeberWang/zotero-sysdict-lookup": {
+ "lartpang/zotero-fulltext-plus": {
   "grade": "A",
-  "slug": "zotero-sysdict-lookup",
+  "slug": "zotero-fulltext-plus",
   "why": "every code check came out low"
  },
  "Li-Kangling/zotero-watch-folder-multiroot": {
@@ -4889,19 +4894,14 @@
   "slug": "zotero-watch-folder-multiroot",
   "why": "every code check came out low"
  },
+ "shinmohuang/ZoteConf": {
+  "grade": "A",
+  "slug": "zoteconf",
+  "why": "every code check came out low"
+ },
  "thiagoelbert/collection-explorer-for-zotero": {
   "grade": "B",
   "slug": "collection-explorer-for-zotero",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "lartpang/zotero-fulltext-plus": {
-  "grade": "A",
-  "slug": "zotero-fulltext-plus",
-  "why": "every code check came out low"
- },
- "zhanghm1995/ZotarXiv": {
-  "grade": "B",
-  "slug": "zotarxiv",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "Asstrole/zotero-taxonomy-triage": {
@@ -4909,34 +4909,54 @@
   "slug": "zotero-taxonomy-triage",
   "why": "every code check came out low"
  },
- "shinmohuang/ZoteConf": {
-  "grade": "A",
-  "slug": "zoteconf",
-  "why": "every code check came out low"
- },
- "PeihengLu/zotero-synced-collections": {
-  "grade": "A",
-  "slug": "zotero-synced-collections",
-  "why": "every code check came out low"
+ "zhanghm1995/ZotarXiv": {
+  "grade": "B",
+  "slug": "zotarxiv",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "DinoMax00/codex_for_zotero": {
   "grade": "B",
   "slug": "codex-for-zotero",
   "why": "it launches programs on your computer"
  },
- "pengtb/zotero-custom-columns": {
-  "grade": "A",
-  "slug": "zotero-custom-columns",
-  "why": "every code check came out low"
- },
  "wzs2004/zotero-duxiu-meta": {
   "grade": "B",
   "slug": "zotero-duxiu-meta",
   "why": "it contacts servers we couldn't identify: www.douban.com and www.duxiu.com"
  },
+ "PeihengLu/zotero-synced-collections": {
+  "grade": "A",
+  "slug": "zotero-synced-collections",
+  "why": "every code check came out low"
+ },
+ "Fade-r/zotero-codex-listener": {
+  "grade": "B",
+  "slug": "zotero-codex-listener",
+  "why": "it uses the network; we couldn't tell where, and 1 more finding"
+ },
+ "SeptYagu/zotero-theme-toggle": {
+  "grade": "A",
+  "slug": "zotero-theme-toggle",
+  "why": "every code check came out low"
+ },
+ "pengtb/zotero-custom-columns": {
+  "grade": "A",
+  "slug": "zotero-custom-columns",
+  "why": "every code check came out low"
+ },
+ "murphyhoucn/zotero-plugin": {
+  "grade": "A",
+  "slug": "zotero-plugin--murphyhoucn",
+  "why": "every code check came out low"
+ },
  "groele/Zotero-TabFlow": {
   "grade": "A",
   "slug": "zotero-tabflow",
+  "why": "every code check came out low"
+ },
+ "Adhara666/QBadge": {
+  "grade": "A",
+  "slug": "qbadge",
   "why": "every code check came out low"
  },
  "northword/zotero-plugin-test": {
@@ -4944,15 +4964,15 @@
   "slug": "zotero-plugin-test",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "murphyhoucn/zotero-plugin": {
+ "lartpang/zotero-ref-peek": {
   "grade": "A",
-  "slug": "zotero-plugin--murphyhoucn",
+  "slug": "zotero-ref-peek",
   "why": "every code check came out low"
  },
- "Adhara666/QBadge": {
-  "grade": "A",
-  "slug": "qbadge",
-  "why": "every code check came out low"
+ "sorinhostiuc/zotero-zotcloud": {
+  "grade": "B",
+  "slug": "zotero-zotcloud",
+  "why": "it keeps its own tables in Zotero's database"
  },
  "kianmax0/zotero-chatgpt": {
   "grade": "–",
@@ -4964,11 +4984,6 @@
   "slug": "deepseek-for-zotero",
   "why": "it hands your data to a program on this computer; we can't check where it goes from there, and 2 more findings"
  },
- "lartpang/zotero-ref-peek": {
-  "grade": "A",
-  "slug": "zotero-ref-peek",
-  "why": "every code check came out low"
- },
  "JimCSuen/Zotero-reference-graph": {
   "grade": "B",
   "slug": "zotero-reference-graph",
@@ -4979,15 +4994,30 @@
   "slug": "pdftranslate-zotero",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
+ "CalyrexThePal/zotero-tab-groups": {
+  "grade": "A",
+  "slug": "zotero-tab-groups--calyrexthepal",
+  "why": "every code check came out low"
+ },
  "Zonezzc/zotero-xmnote": {
   "grade": "B",
   "slug": "zotero-xmnote",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "CalyrexThePal/zotero-tab-groups": {
+ "tomgoodell/zotero-tag-picker": {
   "grade": "A",
-  "slug": "zotero-tab-groups--calyrexthepal",
+  "slug": "zotero-tag-picker",
   "why": "every code check came out low"
+ },
+ "julyseaweed/adhd-reader-zotero": {
+  "grade": "A",
+  "slug": "adhd-reader-zotero",
+  "why": "every code check came out low"
+ },
+ "janbaykara/zotero-annas-archive": {
+  "grade": "B",
+  "slug": "zotero-annas-archive",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "songheeinformatics/zotero-highlight-mirror": {
   "grade": "A",
@@ -4999,24 +5029,24 @@
   "slug": "paperpilot",
   "why": "its AI agent can run commands on your computer without asking you"
  },
- "sorinhostiuc/zotero-zotcloud": {
-  "grade": "B",
-  "slug": "zotero-zotcloud",
-  "why": "it keeps its own tables in Zotero's database"
- },
  "wazeruan/zotero-translate-plugin": {
   "grade": "B",
   "slug": "zotero-translate-plugin",
   "why": "updates are set to come from an address someone else could control"
  },
- "julyseaweed/adhd-reader-zotero": {
-  "grade": "A",
-  "slug": "adhd-reader-zotero",
-  "why": "every code check came out low"
- },
  "camiska/zotero-batchimport": {
   "grade": "A",
   "slug": "zotero-batchimport",
+  "why": "every code check came out low"
+ },
+ "pymaster17/zotero-readtime": {
+  "grade": "A",
+  "slug": "zotero-readtime",
+  "why": "every code check came out low"
+ },
+ "zhongyangchuwu/Zotero-Bases": {
+  "grade": "A",
+  "slug": "zotero-bases",
   "why": "every code check came out low"
  },
  "Chan-Developer/zotero-bilingual-reader": {
@@ -5029,19 +5059,9 @@
   "slug": "docutranslate-zotero",
   "why": "it contacts servers we couldn't identify: s4.zstatic.net and token.sensenova.cn, and 1 more finding"
  },
- "pymaster17/zotero-readtime": {
+ "zhenyuanzhou/zotero-folder-watch": {
   "grade": "A",
-  "slug": "zotero-readtime",
-  "why": "every code check came out low"
- },
- "tomgoodell/zotero-tag-picker": {
-  "grade": "A",
-  "slug": "zotero-tag-picker",
-  "why": "every code check came out low"
- },
- "SeptYagu/zotero-theme-toggle": {
-  "grade": "A",
-  "slug": "zotero-theme-toggle",
+  "slug": "zotero-folder-watch",
   "why": "every code check came out low"
  },
  "ScienceLiveHub/zotero-nanopub-plugin": {
@@ -5049,24 +5069,9 @@
   "slug": "zotero-nanopub-plugin",
   "why": "every code check came out low"
  },
- "Fade-r/zotero-codex-listener": {
-  "grade": "B",
-  "slug": "zotero-codex-listener",
-  "why": "it uses the network; we couldn't tell where, and 1 more finding"
- },
  "maojianhuan/search4paper": {
   "grade": "A",
   "slug": "search4paper",
-  "why": "every code check came out low"
- },
- "zhongyangchuwu/Zotero-Bases": {
-  "grade": "A",
-  "slug": "zotero-bases",
-  "why": "every code check came out low"
- },
- "zhenyuanzhou/zotero-folder-watch": {
-  "grade": "A",
-  "slug": "zotero-folder-watch",
   "why": "every code check came out low"
  },
  "threeyang3/PaperRead": {
@@ -5079,19 +5084,14 @@
   "slug": "recto-plugin",
   "why": "every code check came out low"
  },
- "5HT2C/zotero-shortdoi": {
-  "grade": "A",
-  "slug": "zotero-shortdoi--5ht2c",
-  "why": "every code check came out low"
- },
- "panhaoyu/Zotero-Title": {
-  "grade": "B",
-  "slug": "zotero-title",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
  "Wegene38/zotero-auto-sort": {
   "grade": "A",
   "slug": "zotero-auto-sort",
+  "why": "every code check came out low"
+ },
+ "5HT2C/zotero-shortdoi": {
+  "grade": "A",
+  "slug": "zotero-shortdoi--5ht2c",
   "why": "every code check came out low"
  },
  "alberti42/zotero-pdf-preview-pane": {
@@ -5099,15 +5099,10 @@
   "slug": "zotero-pdf-preview-pane",
   "why": "every code check came out low"
  },
- "Ayanya-0628/zotero-mcp": {
-  "grade": "A",
-  "slug": "zotero-mcp--ayanya-0628",
-  "why": "every code check came out low"
- },
- "mrbell/copy-item-uri-zotero-plugin": {
-  "grade": "A",
-  "slug": "copy-item-uri-zotero-plugin",
-  "why": "every code check came out low"
+ "panhaoyu/Zotero-Title": {
+  "grade": "B",
+  "slug": "zotero-title",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "ActiveSky/zotero-hide-manage": {
   "grade": "A",
@@ -5124,44 +5119,49 @@
   "slug": "paper-translate-for-zotero",
   "why": "it signs in using another app's identity, and 3 more findings"
  },
+ "Ayanya-0628/zotero-mcp": {
+  "grade": "A",
+  "slug": "zotero-mcp--ayanya-0628",
+  "why": "every code check came out low"
+ },
+ "mrbell/copy-item-uri-zotero-plugin": {
+  "grade": "A",
+  "slug": "copy-item-uri-zotero-plugin",
+  "why": "every code check came out low"
+ },
  "JulianKimmig/zotero-reference-relationships": {
   "grade": "A",
   "slug": "zotero-reference-relationships",
   "why": "every code check came out low"
- },
- "AiGraythorn/ZoteroSyncAssistant": {
-  "grade": "B",
-  "slug": "zoterosyncassistant",
-  "why": "its code names a developer's server: pdf2zh.lfystat.cn"
  },
  "LXX006/zotero-rich-annotation": {
   "grade": "A",
   "slug": "zotero-rich-annotation",
   "why": "every code check came out low"
  },
- "zcjie1/Zotero-AI": {
-  "grade": "C",
-  "slug": "zotero-ai--zcjie1",
-  "why": "it installs and runs npm or PyPI packages without a fixed version"
- },
  "captainedV/zotero-ai-chinese-reader": {
   "grade": "B",
   "slug": "zotero-ai-chinese-reader",
   "why": "it installs other add-ons"
  },
- "janbaykara/zotero-annas-archive": {
+ "AiGraythorn/ZoteroSyncAssistant": {
   "grade": "B",
-  "slug": "zotero-annas-archive",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+  "slug": "zoterosyncassistant",
+  "why": "its code names a developer's server: pdf2zh.lfystat.cn"
+ },
+ "zcjie1/Zotero-AI": {
+  "grade": "C",
+  "slug": "zotero-ai--zcjie1",
+  "why": "it installs and runs npm or PyPI packages without a fixed version"
+ },
+ "itofrrr/zotero-reading-order": {
+  "grade": "A",
+  "slug": "zotero-reading-order",
+  "why": "every code check came out low"
  },
  "Naasi-LF/zotero-split-reader": {
   "grade": "A",
   "slug": "zotero-split-reader",
-  "why": "every code check came out low"
- },
- "rahriver/Z-DAENA": {
-  "grade": "A",
-  "slug": "z-daena",
   "why": "every code check came out low"
  },
  "cz-hit/zotero-markdown-notes": {
@@ -5169,29 +5169,34 @@
   "slug": "zotero-markdown-notes",
   "why": "updates are set to come from an address someone else could control, and 2 more findings"
  },
+ "rahriver/Z-DAENA": {
+  "grade": "A",
+  "slug": "z-daena",
+  "why": "every code check came out low"
+ },
  "Vithrive/llm-for-zotero-translator": {
   "grade": "B",
   "slug": "llm-for-zotero-translator",
   "why": "its release file was replaced after publication"
- },
- "steven-jianhao-li/zotero-AI-Butler-Fang": {
-  "grade": "A",
-  "slug": "zotero-ai-butler-fang",
-  "why": "every code check came out low"
- },
- "ICIRICECIECR/Zotero-Literature-Analizer": {
-  "grade": "B",
-  "slug": "zotero-literature-analizer",
-  "why": "it launches programs on your computer"
  },
  "liuguanlin80-cell/zotero-sync-translate": {
   "grade": "A",
   "slug": "zotero-sync-translate",
   "why": "every code check came out low"
  },
- "jnsheff/zotero-hicite": {
+ "utsmok/zotero-accessible": {
   "grade": "A",
-  "slug": "zotero-hicite",
+  "slug": "zotero-accessible",
+  "why": "every code check came out low"
+ },
+ "Wences91/zotero-valoracion": {
+  "grade": "A",
+  "slug": "zotero-valoracion",
+  "why": "every code check came out low"
+ },
+ "steven-jianhao-li/zotero-AI-Butler-Fang": {
+  "grade": "A",
+  "slug": "zotero-ai-butler-fang",
   "why": "every code check came out low"
  },
  "lllumos-luo/zotero-hover-focus": {
@@ -5199,9 +5204,14 @@
   "slug": "zotero-hover-focus",
   "why": "every code check came out low"
  },
- "shaowen-ye/zotero-duplicate-merge-manager-plugin": {
+ "ICIRICECIECR/Zotero-Literature-Analizer": {
+  "grade": "B",
+  "slug": "zotero-literature-analizer",
+  "why": "it launches programs on your computer"
+ },
+ "jnsheff/zotero-hicite": {
   "grade": "A",
-  "slug": "zotero-duplicate-merge-manager-plugin",
+  "slug": "zotero-hicite",
   "why": "every code check came out low"
  },
  "ryoryoryo3838/ndlocr-lite_for_zotero": {
@@ -5209,10 +5219,15 @@
   "slug": "ndlocr-lite-for-zotero",
   "why": "it writes to Zotero's database directly, and 1 more finding"
  },
- "kcodea516/zotero-ai-reader": {
-  "grade": "–",
-  "slug": "zotero-ai-reader--kcodea516",
-  "why": "we're still checking where its network code sends data"
+ "TerenceLiu98/zotero-sapientia": {
+  "grade": "C",
+  "slug": "zotero-sapientia",
+  "why": "it installs and runs npm or PyPI packages without a fixed version"
+ },
+ "wxs0625/translate-for-zotero": {
+  "grade": "B",
+  "slug": "translate-for-zotero",
+  "why": "it contacts a server we couldn't identify: wordstalk.ai, and 1 more finding"
  },
  "IPBES-Data/zotero-fix-proposals": {
   "grade": "A",
@@ -5222,6 +5237,11 @@
  "atturk/ZotRecall": {
   "grade": "A",
   "slug": "zotrecall",
+  "why": "every code check came out low"
+ },
+ "shaowen-ye/zotero-duplicate-merge-manager-plugin": {
+  "grade": "A",
+  "slug": "zotero-duplicate-merge-manager-plugin",
   "why": "every code check came out low"
  },
  "feiiiiii5/marginpack": {
@@ -5234,14 +5254,14 @@
   "slug": "scholarmarker",
   "why": "it loads native code"
  },
- "utsmok/zotero-accessible": {
-  "grade": "A",
-  "slug": "zotero-accessible",
-  "why": "every code check came out low"
+ "kcodea516/zotero-ai-reader": {
+  "grade": "–",
+  "slug": "zotero-ai-reader--kcodea516",
+  "why": "we're still checking where its network code sends data"
  },
- "Wences91/zotero-valoracion": {
+ "Shir0Ai/zotero-if-grid": {
   "grade": "A",
-  "slug": "zotero-valoracion",
+  "slug": "zotero-if-grid",
   "why": "every code check came out low"
  },
  "CrispStrobe/CrispZotLib": {
@@ -5249,19 +5269,29 @@
   "slug": "crispzotlib",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
+ "Mappedinfo/local-zotero-bridge": {
+  "grade": "A",
+  "slug": "local-zotero-bridge",
+  "why": "every code check came out low"
+ },
  "Israfil-Hossen/zotero-supplementary-downloader": {
   "grade": "A",
   "slug": "zotero-supplementary-downloader",
   "why": "every code check came out low"
  },
- "JingYangYuan/zotero-agent-mcp": {
-  "grade": "C",
-  "slug": "zotero-agent-mcp",
-  "why": "it writes to Zotero's database directly, and 1 more finding"
- },
- "Mappedinfo/local-zotero-bridge": {
+ "AlexGrandbell/zotero-wdim": {
   "grade": "A",
-  "slug": "local-zotero-bridge",
+  "slug": "zotero-wdim",
+  "why": "every code check came out low"
+ },
+ "zackmezera/zotero-autoscroll": {
+  "grade": "A",
+  "slug": "zotero-autoscroll",
+  "why": "every code check came out low"
+ },
+ "Fjalarr/Zotero-Organizer": {
+  "grade": "A",
+  "slug": "zotero-organizer",
   "why": "every code check came out low"
  },
  "Acatechnic/zotero-scholar-search": {
@@ -5274,19 +5304,9 @@
   "slug": "zotero-paper-download",
   "why": "it launches programs on your computer"
  },
- "wxs0625/translate-for-zotero": {
-  "grade": "B",
-  "slug": "translate-for-zotero",
-  "why": "it contacts a server we couldn't identify: wordstalk.ai, and 1 more finding"
- },
- "AlexGrandbell/zotero-wdim": {
+ "yunxop/Zotero-Superior-Intelligence": {
   "grade": "A",
-  "slug": "zotero-wdim",
-  "why": "every code check came out low"
- },
- "zackmezera/zotero-autoscroll": {
-  "grade": "A",
-  "slug": "zotero-autoscroll",
+  "slug": "zotero-superior-intelligence--yunxop",
   "why": "every code check came out low"
  },
  "fangchenghao/codex-bilingual-reader": {
@@ -5299,14 +5319,9 @@
   "slug": "ganglion-app",
   "why": "it hands your documents to a program on this computer automatically; we can't check where they go from there"
  },
- "Fjalarr/Zotero-Organizer": {
+ "groele/Zotero-JournalFlow": {
   "grade": "A",
-  "slug": "zotero-organizer",
-  "why": "every code check came out low"
- },
- "itofrrr/zotero-reading-order": {
-  "grade": "A",
-  "slug": "zotero-reading-order",
+  "slug": "zotero-journalflow",
   "why": "every code check came out low"
  },
  "koenigderorangen/AnnoSync": {
@@ -5319,10 +5334,10 @@
   "slug": "zotero-plugins--mr-k13",
   "why": "every code check came out low"
  },
- "Shir0Ai/zotero-if-grid": {
-  "grade": "A",
-  "slug": "zotero-if-grid",
-  "why": "every code check came out low"
+ "Yrooma/konnash": {
+  "grade": "B",
+  "slug": "konnash",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "jnsheff/zotero-legal-translators": {
   "grade": "A",
@@ -5334,29 +5349,14 @@
   "slug": "zotero-tts-byok",
   "why": "every code check came out low"
  },
- "jsglazer/zotero-audit": {
-  "grade": "A",
-  "slug": "zotero-audit",
-  "why": "every code check came out low"
- },
- "groele/Zotero-JournalFlow": {
-  "grade": "A",
-  "slug": "zotero-journalflow",
-  "why": "every code check came out low"
- },
- "yunxop/Zotero-Superior-Intelligence": {
-  "grade": "A",
-  "slug": "zotero-superior-intelligence--yunxop",
-  "why": "every code check came out low"
- },
- "Yrooma/konnash": {
-  "grade": "B",
-  "slug": "konnash",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
  "gulubao/zotero-eleven": {
   "grade": "A",
   "slug": "zotero-eleven",
+  "why": "every code check came out low"
+ },
+ "jsglazer/zotero-audit": {
+  "grade": "A",
+  "slug": "zotero-audit",
   "why": "every code check came out low"
  },
  "IPBES-Data/zotero-safe-edit": {
@@ -5369,6 +5369,11 @@
   "slug": "zotrems",
   "why": "every code check came out low"
  },
+ "lianghx123/zoteroknowledgemcp": {
+  "grade": "A",
+  "slug": "zoteroknowledgemcp",
+  "why": "every code check came out low"
+ },
  "Galapo/zotero-ai-referencing-plugin-releases": {
   "grade": "B",
   "slug": "zotero-ai-referencing-plugin-releases",
@@ -5378,21 +5383,6 @@
   "grade": "C",
   "slug": "zotero-pdf-to-md--k-ghoshal",
   "why": "it installs and runs npm or PyPI packages without a fixed version"
- },
- "TerenceLiu98/zotero-sapientia": {
-  "grade": "C",
-  "slug": "zotero-sapientia",
-  "why": "it installs and runs npm or PyPI packages without a fixed version"
- },
- "vecear/zotero-epub": {
-  "grade": "B",
-  "slug": "zotero-epub",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "lianghx123/zoteroknowledgemcp": {
-  "grade": "A",
-  "slug": "zoteroknowledgemcp",
-  "why": "every code check came out low"
  },
  "GuCarpenter/zotmcp": {
   "grade": "B",
@@ -5419,15 +5409,20 @@
   "slug": "zotero-pin",
   "why": "every code check came out low"
  },
- "jrjfonseca/zotero_merge_supplementary_plugin": {
+ "vecear/zotero-epub": {
   "grade": "B",
-  "slug": "zotero-merge-supplementary-plugin",
-  "why": "it contacts a server we couldn't identify: api.figshare.com, and 3 more findings"
+  "slug": "zotero-epub",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "seojihyuk26/reference-search-zotero": {
   "grade": "A",
   "slug": "reference-search-zotero",
   "why": "every code check came out low"
+ },
+ "jrjfonseca/zotero_merge_supplementary_plugin": {
+  "grade": "B",
+  "slug": "zotero-merge-supplementary-plugin",
+  "why": "it contacts a server we couldn't identify: api.figshare.com, and 3 more findings"
  },
  "UtkuBilenDemir/kanzi": {
   "grade": "C",
@@ -5439,24 +5434,14 @@
   "slug": "zotero-nature-reader",
   "why": "every code check came out low"
  },
- "AriyanBe/Science-Lense": {
-  "grade": "A",
-  "slug": "science-lense",
-  "why": "every code check came out low"
- },
- "evelasko/zotero-citation-linker": {
-  "grade": "B",
-  "slug": "zotero-citation-linker",
-  "why": "updates are set to come from an address someone else could control, and 2 more findings"
- },
- "apengtongzhi/zotero-bilingual-arxiv": {
-  "grade": "B",
-  "slug": "zotero-bilingual-arxiv",
-  "why": "it launches programs on your computer"
- },
  "abdullahmushtaq19/zotero-preview-search-results": {
   "grade": "A",
   "slug": "zotero-preview-search-results",
+  "why": "every code check came out low"
+ },
+ "AriyanBe/Science-Lense": {
+  "grade": "A",
+  "slug": "science-lense",
   "why": "every code check came out low"
  },
  "haoning-Chen226/zotero-retainpdf": {
@@ -5469,14 +5454,29 @@
   "slug": "zotero-ask-gpt",
   "why": "it launches programs on your computer"
  },
- "gchapron/ZoteroThumbFile": {
-  "grade": "A",
-  "slug": "zoterothumbfile",
-  "why": "every code check came out low"
+ "evelasko/zotero-citation-linker": {
+  "grade": "B",
+  "slug": "zotero-citation-linker",
+  "why": "updates are set to come from an address someone else could control, and 2 more findings"
+ },
+ "apengtongzhi/zotero-bilingual-arxiv": {
+  "grade": "B",
+  "slug": "zotero-bilingual-arxiv",
+  "why": "it launches programs on your computer"
+ },
+ "Pinokuo/ResearchAnnotator": {
+  "grade": "B",
+  "slug": "researchannotator",
+  "why": "it launches programs on your computer"
  },
  "zfergus/zotero-better-read-aloud": {
   "grade": "A",
   "slug": "zotero-better-read-aloud",
+  "why": "every code check came out low"
+ },
+ "gchapron/ZoteroThumbFile": {
+  "grade": "A",
+  "slug": "zoterothumbfile",
   "why": "every code check came out low"
  },
  "Jakende/textfold-zotero-sync": {
@@ -5484,14 +5484,19 @@
   "slug": "textfold-zotero-sync",
   "why": "we're still checking where its network code sends data"
  },
- "Suresh-inbit/zotero-ai-chat": {
-  "grade": "B",
-  "slug": "zotero-ai-chat",
-  "why": "it contacts a server we couldn't identify: router.requesty.ai"
- },
- "dcondrey/zotero-validate": {
+ "Mrxixixixi/XiTags": {
   "grade": "A",
-  "slug": "zotero-validate",
+  "slug": "xitags",
+  "why": "every code check came out low"
+ },
+ "JingYangYuan/zotero-agent-mcp": {
+  "grade": "C",
+  "slug": "zotero-agent-mcp",
+  "why": "it writes to Zotero's database directly, and 1 more finding"
+ },
+ "jnsheff/lawcite": {
+  "grade": "A",
+  "slug": "lawcite",
   "why": "every code check came out low"
  },
  "StarlitSky27/zotero-renameAttachments": {
@@ -5499,15 +5504,30 @@
   "slug": "zotero-renameattachments",
   "why": "every code check came out low"
  },
- "Pinokuo/ResearchAnnotator": {
-  "grade": "B",
-  "slug": "researchannotator",
-  "why": "it launches programs on your computer"
- },
  "MatanEcon/zotero-remarkable-desktop": {
   "grade": "B",
   "slug": "zotero-remarkable-desktop",
   "why": "it launches programs on your computer"
+ },
+ "Suresh-inbit/zotero-ai-chat": {
+  "grade": "B",
+  "slug": "zotero-ai-chat",
+  "why": "it contacts a server we couldn't identify: router.requesty.ai"
+ },
+ "ashenp/palingo-zotero": {
+  "grade": "B",
+  "slug": "palingo-zotero",
+  "why": "its code names the developer's server: api.palingo.pro"
+ },
+ "dcondrey/zotero-validate": {
+  "grade": "A",
+  "slug": "zotero-validate",
+  "why": "every code check came out low"
+ },
+ "brian-j-griffith/StorScan": {
+  "grade": "A",
+  "slug": "storscan",
+  "why": "every code check came out low"
  },
  "longkou1988/zotero-submission-tracker": {
   "grade": "B",
@@ -5524,9 +5544,14 @@
   "slug": "zotero-toc",
   "why": "it launches programs on your computer"
  },
- "jnsheff/lawcite": {
+ "Drew131382/zotero-paper-questions": {
+  "grade": "B",
+  "slug": "zotero-paper-questions",
+  "why": "it launches programs on your computer"
+ },
+ "xrl-tjrxgq/zotero-draggable-reader-popup": {
   "grade": "A",
-  "slug": "lawcite",
+  "slug": "zotero-draggable-reader-popup",
   "why": "every code check came out low"
  },
  "bulletproof-system/zotero-paralens": {
@@ -5534,14 +5559,9 @@
   "slug": "zotero-paralens",
   "why": "it launches programs on your computer"
  },
- "Mrxixixixi/XiTags": {
+ "urtzienriquez/zotero.nvim": {
   "grade": "A",
-  "slug": "xitags",
-  "why": "every code check came out low"
- },
- "xrl-tjrxgq/zotero-draggable-reader-popup": {
-  "grade": "A",
-  "slug": "zotero-draggable-reader-popup",
+  "slug": "zotero-nvim",
   "why": "every code check came out low"
  },
  "PitButtchereit/zotero-reading-status": {
@@ -5549,30 +5569,10 @@
   "slug": "zotero-reading-status",
   "why": "every code check came out low"
  },
- "Yyu-ang/zotero-skill-task-mcp": {
-  "grade": "B",
-  "slug": "zotero-skill-task-mcp",
-  "why": "it runs a server other computers on your network can reach"
- },
- "brian-j-griffith/StorScan": {
-  "grade": "A",
-  "slug": "storscan",
-  "why": "every code check came out low"
- },
  "taotaochen86/zbridge": {
   "grade": "C",
   "slug": "zbridge",
   "why": "it runs code web pages send it"
- },
- "Drew131382/zotero-paper-questions": {
-  "grade": "B",
-  "slug": "zotero-paper-questions",
-  "why": "it launches programs on your computer"
- },
- "YIKUYOO/zotero-page-images": {
-  "grade": "A",
-  "slug": "zotero-page-images",
-  "why": "every code check came out low"
  },
  "wprimett/academic-lens-plugin": {
   "grade": "B",
@@ -5584,40 +5584,35 @@
   "slug": "zotero-auto-relate",
   "why": "every code check came out low"
  },
- "ashenp/palingo-zotero": {
+ "Yyu-ang/zotero-skill-task-mcp": {
   "grade": "B",
-  "slug": "palingo-zotero",
-  "why": "its code names the developer's server: api.palingo.pro"
- },
- "ADeravi/zotero-scrape-update-report": {
-  "grade": "B",
-  "slug": "zotero-scrape-update-report",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+  "slug": "zotero-skill-task-mcp",
+  "why": "it runs a server other computers on your network can reach"
  },
  "jaehho/zotero-vim": {
   "grade": "A",
   "slug": "zotero-vim",
   "why": "every code check came out low"
  },
- "aramosalv/zotero-apa7-uoc": {
-  "grade": "A",
-  "slug": "zotero-apa7-uoc",
-  "why": "every code check came out low"
- },
- "valeryzhu/just-translate-releases": {
+ "tgcsjk/zotero-md-translate": {
   "grade": "B",
-  "slug": "just-translate-releases",
-  "why": "it launches programs on your computer"
+  "slug": "zotero-md-translate",
+  "why": "its code names a server we couldn't identify: 223.5.5.5, and 1 more finding"
  },
- "Victor-Levindo/nuvem-palavras-z": {
+ "YIKUYOO/zotero-page-images": {
   "grade": "A",
-  "slug": "nuvem-palavras-z",
+  "slug": "zotero-page-images",
   "why": "every code check came out low"
  },
  "111112200/zotero-pdf-ai-translate": {
   "grade": "A",
   "slug": "zotero-pdf-ai-translate",
   "why": "every code check came out low"
+ },
+ "ADeravi/zotero-scrape-update-report": {
+  "grade": "B",
+  "slug": "zotero-scrape-update-report",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "matospiso/zotero-topk": {
   "grade": "B",
@@ -5634,6 +5629,31 @@
   "slug": "zotero-s2",
   "why": "every code check came out low"
  },
+ "aramosalv/zotero-apa7-uoc": {
+  "grade": "A",
+  "slug": "zotero-apa7-uoc",
+  "why": "every code check came out low"
+ },
+ "valeryzhu/just-translate-releases": {
+  "grade": "B",
+  "slug": "just-translate-releases",
+  "why": "it launches programs on your computer"
+ },
+ "daniel-eder/zotero-note-template-variables": {
+  "grade": "A",
+  "slug": "zotero-note-template-variables",
+  "why": "every code check came out low"
+ },
+ "Victor-Levindo/nuvem-palavras-z": {
+  "grade": "A",
+  "slug": "nuvem-palavras-z",
+  "why": "every code check came out low"
+ },
+ "nikstuckenbrock/zotero-auto-translate": {
+  "grade": "A",
+  "slug": "zotero-auto-translate",
+  "why": "every code check came out low"
+ },
  "vict0rg/cupertino-zotero-soft-theme": {
   "grade": "A",
   "slug": "cupertino-zotero-soft-theme",
@@ -5644,14 +5664,19 @@
   "slug": "daxiang-zotero-tools",
   "why": "every code check came out low"
  },
- "daniel-eder/zotero-note-template-variables": {
-  "grade": "A",
-  "slug": "zotero-note-template-variables",
-  "why": "every code check came out low"
- },
  "belferIR/notes-migrator-basic": {
   "grade": "A",
   "slug": "notes-migrator-basic",
+  "why": "every code check came out low"
+ },
+ "poimaino/ScanFixer": {
+  "grade": "–",
+  "slug": "scanfixer",
+  "why": "we're still checking where its network code sends data"
+ },
+ "bioglp/trama": {
+  "grade": "A",
+  "slug": "trama",
   "why": "every code check came out low"
  },
  "chrisyangqn/zotero-zhutero": {
@@ -5659,15 +5684,10 @@
   "slug": "zotero-zhutero",
   "why": "every code check came out low"
  },
- "nikstuckenbrock/zotero-auto-translate": {
-  "grade": "A",
-  "slug": "zotero-auto-translate",
-  "why": "every code check came out low"
- },
- "urtzienriquez/zotero.nvim": {
-  "grade": "A",
-  "slug": "zotero-nvim",
-  "why": "every code check came out low"
+ "NightSky0425/zotero-bilingual-pdf": {
+  "grade": "B",
+  "slug": "zotero-bilingual-pdf--nightsky0425",
+  "why": "it launches programs on your computer"
  },
  "koabula/zotero-margin": {
   "grade": "A",
@@ -5679,15 +5699,35 @@
   "slug": "paper-connections",
   "why": "every code check came out low"
  },
- "poimaino/ScanFixer": {
-  "grade": "–",
-  "slug": "scanfixer",
-  "why": "we're still checking where its network code sends data"
+ "suliuguang6/PaperLingo": {
+  "grade": "B",
+  "slug": "paperlingo",
+  "why": "it contacts a server we couldn't identify: openaipublic.blob.core.windows.net, and 1 more finding"
+ },
+ "luckilygou86/research-copilot-zotero": {
+  "grade": "A",
+  "slug": "research-copilot-zotero",
+  "why": "every code check came out low"
+ },
+ "huahsinsun/zotero-reading-mentor": {
+  "grade": "A",
+  "slug": "zotero-reading-mentor",
+  "why": "every code check came out low"
  },
  "Faibk/zotlit-notifier": {
   "grade": "A",
   "slug": "zotlit-notifier",
   "why": "every code check came out low"
+ },
+ "NysaMisty/Batch-Citations": {
+  "grade": "B",
+  "slug": "batch-citations",
+  "why": "it loads native code"
+ },
+ "ice-cream-cpu/Zotero-Plugin-Paper-Reading": {
+  "grade": "B",
+  "slug": "zotero-plugin-paper-reading",
+  "why": "it loads native code"
  },
  "kzhangsci/zotero-library-sync": {
   "grade": "B",
@@ -5704,35 +5744,35 @@
   "slug": "zotero-researcher",
   "why": "it launches programs on your computer"
  },
- "NysaMisty/Batch-Citations": {
-  "grade": "B",
-  "slug": "batch-citations",
-  "why": "it loads native code"
+ "hsiaotung-tan/zotero-inplace-restore": {
+  "grade": "A",
+  "slug": "zotero-inplace-restore",
+  "why": "every code check came out low"
  },
- "ice-cream-cpu/Zotero-Plugin-Paper-Reading": {
-  "grade": "B",
-  "slug": "zotero-plugin-paper-reading",
-  "why": "it loads native code"
+ "jsglazer/no-hover-preview": {
+  "grade": "A",
+  "slug": "no-hover-preview",
+  "why": "every code check came out low"
+ },
+ "ErTeZheng/retractionrisk-scanner-zotero": {
+  "grade": "A",
+  "slug": "retractionrisk-scanner-zotero",
+  "why": "every code check came out low"
  },
  "windingwind/zotero-spotlight-search": {
   "grade": "C",
   "slug": "zotero-spotlight-search",
   "why": "it changes settings in other programs or on your computer"
  },
- "bioglp/trama": {
+ "wwwzj26/zotero-locallink": {
   "grade": "A",
-  "slug": "trama",
+  "slug": "zotero-locallink",
   "why": "every code check came out low"
  },
  "ZhangLinqi-07/zotero-pdf2zh-body-only": {
   "grade": "B",
   "slug": "zotero-pdf2zh-body-only",
   "why": "it changes settings in other programs or on your computer, and 3 more findings"
- },
- "jsglazer/no-hover-preview": {
-  "grade": "A",
-  "slug": "no-hover-preview",
-  "why": "every code check came out low"
  },
  "JunyanKang/paper-nexus": {
   "grade": "B",
@@ -5742,11 +5782,6 @@
  "alan-hpc/zotero-paper-weave": {
   "grade": "A",
   "slug": "zotero-paper-weave",
-  "why": "every code check came out low"
- },
- "huahsinsun/zotero-reading-mentor": {
-  "grade": "A",
-  "slug": "zotero-reading-mentor",
   "why": "every code check came out low"
  },
  "Kadzo/zotero-attachment-formats": {
@@ -5764,24 +5799,9 @@
   "slug": "zotero-paperchat",
   "why": "every code check came out low"
  },
- "ErTeZheng/retractionrisk-scanner-zotero": {
-  "grade": "A",
-  "slug": "retractionrisk-scanner-zotero",
-  "why": "every code check came out low"
- },
- "luckilygou86/research-copilot-zotero": {
-  "grade": "A",
-  "slug": "research-copilot-zotero",
-  "why": "every code check came out low"
- },
  "dvanoni/zotero-plugin-sandbox": {
   "grade": "A",
   "slug": "zotero-plugin-sandbox",
-  "why": "every code check came out low"
- },
- "wwwzj26/zotero-locallink": {
-  "grade": "A",
-  "slug": "zotero-locallink",
   "why": "every code check came out low"
  },
  "yuqingxing22/zotero-ai-reading-guide": {
@@ -5789,24 +5809,34 @@
   "slug": "zotero-ai-reading-guide",
   "why": "every code check came out low"
  },
+ "as-zdq/zotero-institutional-pdf-bridge": {
+  "grade": "A",
+  "slug": "zotero-institutional-pdf-bridge",
+  "why": "every code check came out low"
+ },
  "Makashibata02/zotero-local-bilingual": {
   "grade": "B",
   "slug": "zotero-local-bilingual",
   "why": "it launches programs on your computer"
+ },
+ "dahliasan/zotero-doi-manager": {
+  "grade": "A",
+  "slug": "zotero-doi-manager--dahliasan",
+  "why": "every code check came out low"
  },
  "leisongju/zotero-hjfy-split-reader-cn": {
   "grade": "B",
   "slug": "zotero-hjfy-split-reader-cn",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "hsiaotung-tan/zotero-inplace-restore": {
-  "grade": "A",
-  "slug": "zotero-inplace-restore",
-  "why": "every code check came out low"
+ "WaytrueDeng/zotero-ablesci": {
+  "grade": "B",
+  "slug": "zotero-ablesci",
+  "why": "it contacts the developer's server: www.ablesci.com"
  },
- "as-zdq/zotero-institutional-pdf-bridge": {
+ "situkangsayur/zotero-graphanalysis-plugin": {
   "grade": "A",
-  "slug": "zotero-institutional-pdf-bridge",
+  "slug": "zotero-graphanalysis-plugin",
   "why": "every code check came out low"
  },
  "alfredhw/zotero-to-voyant": {
@@ -5814,25 +5844,25 @@
   "slug": "zotero-to-voyant",
   "why": "updates are set to come from an address someone else could control"
  },
- "dahliasan/zotero-doi-manager": {
-  "grade": "A",
-  "slug": "zotero-doi-manager--dahliasan",
-  "why": "every code check came out low"
- },
  "pad-mac/Zotero-Group-Linked-Files": {
   "grade": "A",
   "slug": "zotero-group-linked-files",
   "why": "every code check came out low"
+ },
+ "naulonapp/naulon-zotero": {
+  "grade": "B",
+  "slug": "naulon-zotero",
+  "why": "it uses the network; we couldn't tell where"
  },
  "ZhangHangjia/zotero-note-preview-column": {
   "grade": "A",
   "slug": "zotero-note-preview-column",
   "why": "every code check came out low"
  },
- "suliuguang6/PaperLingo": {
+ "purplelink-llc/purplelink-zotero": {
   "grade": "B",
-  "slug": "paperlingo",
-  "why": "it contacts a server we couldn't identify: openaipublic.blob.core.windows.net, and 1 more finding"
+  "slug": "purplelink-zotero",
+  "why": "it contacts the developer's server: ben-ampel--purplelink-latextools-web.modal.run, and 2 more findings"
  },
  "erlichlab/search-for-doi": {
   "grade": "A",
@@ -5849,9 +5879,14 @@
   "slug": "zotero-file",
   "why": "a button in its settings downloads and runs a PDF tool on Intel Macs; it comes over plain http, so anyone on your network could swap it"
  },
- "situkangsayur/zotero-graphanalysis-plugin": {
+ "18297928865/zotero-for-antigravity": {
+  "grade": "B",
+  "slug": "zotero-for-antigravity",
+  "why": "it launches programs on your computer"
+ },
+ "hsiaotung-tan/zotero-native-proxy": {
   "grade": "A",
-  "slug": "zotero-graphanalysis-plugin",
+  "slug": "zotero-native-proxy",
   "why": "every code check came out low"
  },
  "yuyichao/zotero-tray": {
@@ -5889,20 +5924,15 @@
   "slug": "zotero-pdf-copy",
   "why": "every code check came out low"
  },
- "naulonapp/naulon-zotero": {
-  "grade": "B",
-  "slug": "naulon-zotero",
-  "why": "it uses the network; we couldn't tell where"
+ "Yu-TingSun/LitGap": {
+  "grade": "A",
+  "slug": "litgap",
+  "why": "every code check came out low"
  },
- "purplelink-llc/purplelink-zotero": {
-  "grade": "B",
-  "slug": "purplelink-zotero",
-  "why": "it contacts the developer's server: ben-ampel--purplelink-latextools-web.modal.run, and 2 more findings"
- },
- "WaytrueDeng/zotero-ablesci": {
-  "grade": "B",
-  "slug": "zotero-ablesci",
-  "why": "it contacts the developer's server: www.ablesci.com"
+ "kleinlennart/zotero-quick-highlight": {
+  "grade": "A",
+  "slug": "zotero-quick-highlight--kleinlennart",
+  "why": "every code check came out low"
  },
  "historiaoralmx/zotero-ia": {
   "grade": "B",
@@ -5919,19 +5949,9 @@
   "slug": "iris-zotero",
   "why": "it installs and runs npm or PyPI packages without a fixed version"
  },
- "Yu-TingSun/LitGap": {
+ "linfeng-du/zotero-citation-counts": {
   "grade": "A",
-  "slug": "litgap",
-  "why": "every code check came out low"
- },
- "kleinlennart/zotero-quick-highlight": {
-  "grade": "A",
-  "slug": "zotero-quick-highlight--kleinlennart",
-  "why": "every code check came out low"
- },
- "hsiaotung-tan/zotero-native-proxy": {
-  "grade": "A",
-  "slug": "zotero-native-proxy",
+  "slug": "zotero-citation-counts--linfeng-du",
   "why": "every code check came out low"
  },
  "windfollowingheart/zotero-claw": {
@@ -5949,20 +5969,35 @@
   "slug": "pubmed-importer",
   "why": "every code check came out low"
  },
- "Maxccess/zotero-vocab": {
-  "grade": "A",
-  "slug": "zotero-vocab",
-  "why": "every code check came out low"
- },
  "patrick-mikk/ZotAcronym": {
   "grade": "A",
   "slug": "zotacronym",
   "why": "every code check came out low"
  },
- "linfeng-du/zotero-citation-counts": {
+ "Maxccess/zotero-vocab": {
   "grade": "A",
-  "slug": "zotero-citation-counts--linfeng-du",
+  "slug": "zotero-vocab",
   "why": "every code check came out low"
+ },
+ "dongZheX/zotero-ai-reader": {
+  "grade": "A",
+  "slug": "zotero-ai-reader--dongzhex",
+  "why": "every code check came out low"
+ },
+ "Cennyk-learner/zotero-codex-translate": {
+  "grade": "B",
+  "slug": "zotero-codex-translate--cennyk-learner",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
+ },
+ "physedu/zotero-reading-priority": {
+  "grade": "A",
+  "slug": "zotero-reading-priority",
+  "why": "every code check came out low"
+ },
+ "UtkuBilenDemir/zhessty": {
+  "grade": "–",
+  "slug": "zhessty",
+  "why": "we're still checking where its network code sends data"
  },
  "dlestarjette/zotero-key-reveal": {
   "grade": "A",
@@ -5974,29 +6009,19 @@
   "slug": "zotero-tts-reader",
   "why": "updates are set to come from an address someone else could control"
  },
- "dongZheX/zotero-ai-reader": {
-  "grade": "A",
-  "slug": "zotero-ai-reader--dongzhex",
-  "why": "every code check came out low"
- },
- "18297928865/zotero-for-antigravity": {
-  "grade": "B",
-  "slug": "zotero-for-antigravity",
-  "why": "it launches programs on your computer"
- },
- "YuChen-06/Zotero-HTML-Style": {
-  "grade": "A",
-  "slug": "zotero-html-style",
-  "why": "every code check came out low"
- },
  "FKkzz/AIAgent": {
   "grade": "A",
   "slug": "aiagent",
   "why": "every code check came out low"
  },
- "physedu/zotero-reading-priority": {
+ "neutron-simlab/juena-zotero": {
   "grade": "A",
-  "slug": "zotero-reading-priority",
+  "slug": "juena-zotero",
+  "why": "every code check came out low"
+ },
+ "YuChen-06/Zotero-HTML-Style": {
+  "grade": "A",
+  "slug": "zotero-html-style",
   "why": "every code check came out low"
  },
  "tim-vdl/ZotExtend": {
@@ -6004,20 +6029,30 @@
   "slug": "zotextend",
   "why": "every code check came out low"
  },
- "1281300805/zotero-inline-translate": {
+ "Nemo4110/zotwiki-releases": {
   "grade": "B",
-  "slug": "zotero-inline-translate",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+  "slug": "zotwiki-releases",
+  "why": "it loads native code"
  },
  "xmfbit/zotero-plugins": {
   "grade": "A",
   "slug": "zotero-plugins--xmfbit",
   "why": "every code check came out low"
  },
- "Nemo4110/zotwiki-releases": {
+ "1281300805/zotero-inline-translate": {
   "grade": "B",
-  "slug": "zotwiki-releases",
-  "why": "it loads native code"
+  "slug": "zotero-inline-translate",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "TheGadflyAndMontalleni/Zotero_download_from_scihub": {
+  "grade": "A",
+  "slug": "zotero-download-from-scihub",
+  "why": "every code check came out low"
+ },
+ "Vncntvx/zotero-scribe": {
+  "grade": "A",
+  "slug": "zotero-scribe",
+  "why": "every code check came out low"
  },
  "liyanyi21/research-grid": {
   "grade": "A",
@@ -6029,74 +6064,34 @@
   "slug": "zotero-term-ai",
   "why": "every code check came out low"
  },
- "NightSky0425/zotero-bilingual-pdf": {
-  "grade": "B",
-  "slug": "zotero-bilingual-pdf--nightsky0425",
-  "why": "it launches programs on your computer"
+ "Zzt-flash/zotero-annotation-comment-filter": {
+  "grade": "A",
+  "slug": "zotero-annotation-comment-filter",
+  "why": "every code check came out low"
  },
  "jinhao-luo/anytero": {
   "grade": "B",
   "slug": "anytero",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "jwow-schneider/zotero-shortdoi": {
+ "jyKim-97/paper-read-assist": {
   "grade": "A",
-  "slug": "zotero-shortdoi--jwow-schneider",
+  "slug": "paper-read-assist",
   "why": "every code check came out low"
- },
- "11zhouxuan/vibe-zotero-translate": {
-  "grade": "A",
-  "slug": "vibe-zotero-translate",
-  "why": "every code check came out low"
- },
- "UtkuBilenDemir/zhessty": {
-  "grade": "–",
-  "slug": "zhessty",
-  "why": "we're still checking where its network code sends data"
- },
- "Chocay/Zotero-Latex-Fix": {
-  "grade": "B",
-  "slug": "zotero-latex-fix",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "zyyu1/zotero-reflow-translator": {
-  "grade": "C",
-  "slug": "zotero-reflow-translator",
-  "why": "it downloads and runs a program we haven't reviewed yet"
- },
- "Vncntvx/zotero-scribe": {
-  "grade": "A",
-  "slug": "zotero-scribe",
-  "why": "every code check came out low"
- },
- "MARS-ROBOTICS-star/Local-Immersive-Translate": {
-  "grade": "B",
-  "slug": "local-immersive-translate",
-  "why": "it downloads and runs a setup script when you press Install / Repair Local Backend; its developer can change what runs at any time, and 3 more findings"
- },
- "Zzt-flash/zotero-annotation-comment-filter": {
-  "grade": "A",
-  "slug": "zotero-annotation-comment-filter",
-  "why": "every code check came out low"
- },
- "Cennyk-learner/zotero-codex-translate": {
-  "grade": "B",
-  "slug": "zotero-codex-translate--cennyk-learner",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
  },
  "zeyu42/breeze": {
   "grade": "A",
   "slug": "breeze",
   "why": "every code check came out low"
  },
- "BKBrooklyn/zotero-citation-auto-collection": {
-  "grade": "A",
-  "slug": "zotero-citation-auto-collection",
-  "why": "every code check came out low"
- },
  "jianglinghan/Zotero-copy-attachment-url": {
   "grade": "A",
   "slug": "zotero-copy-attachment-url",
+  "why": "every code check came out low"
+ },
+ "jwow-schneider/zotero-shortdoi": {
+  "grade": "A",
+  "slug": "zotero-shortdoi--jwow-schneider",
   "why": "every code check came out low"
  },
  "ShAn3003/ellipse-study-releases": {
@@ -6108,6 +6103,51 @@
   "grade": "B",
   "slug": "zotero-literature-review--n0t1cs",
   "why": "it keeps its own tables in Zotero's database"
+ },
+ "11zhouxuan/vibe-zotero-translate": {
+  "grade": "A",
+  "slug": "vibe-zotero-translate",
+  "why": "every code check came out low"
+ },
+ "Chocay/Zotero-Latex-Fix": {
+  "grade": "B",
+  "slug": "zotero-latex-fix",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
+ "zyyu1/zotero-reflow-translator": {
+  "grade": "C",
+  "slug": "zotero-reflow-translator",
+  "why": "it downloads and runs a program we haven't reviewed yet"
+ },
+ "ytks5123/mingseek-zotero-plugin": {
+  "grade": "B",
+  "slug": "mingseek-zotero-plugin",
+  "why": "it contacts the developer's server: mingseek.com"
+ },
+ "MARS-ROBOTICS-star/Local-Immersive-Translate": {
+  "grade": "B",
+  "slug": "local-immersive-translate",
+  "why": "it downloads and runs a setup script when you press Install / Repair Local Backend; its developer can change what runs at any time, and 3 more findings"
+ },
+ "BKBrooklyn/zotero-citation-auto-collection": {
+  "grade": "A",
+  "slug": "zotero-citation-auto-collection",
+  "why": "every code check came out low"
+ },
+ "SparkleMuff1n/zotero-collection-colors": {
+  "grade": "A",
+  "slug": "zotero-collection-colors",
+  "why": "every code check came out low"
+ },
+ "Zzt-flash/zotero-copy-pdf": {
+  "grade": "B",
+  "slug": "zotero-copy-pdf",
+  "why": "it launches programs on your computer"
+ },
+ "nian1147/zotero-pdf-translate-medical": {
+  "grade": "B",
+  "slug": "zotero-pdf-translate-medical",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "CnTeng/OneDict": {
   "grade": "A",
@@ -6124,50 +6164,40 @@
   "slug": "research-assistant-zotero",
   "why": "it launches programs on your computer"
  },
- "TheGadflyAndMontalleni/Zotero_download_from_scihub": {
-  "grade": "A",
-  "slug": "zotero-download-from-scihub",
-  "why": "every code check came out low"
- },
  "SparkleMuff1n/zotero-author-search": {
   "grade": "B",
   "slug": "zotero-author-search",
   "why": "updates are set to come from an address someone else could control"
+ },
+ "nkbaim/zotero-ai-note": {
+  "grade": "A",
+  "slug": "zotero-ai-note",
+  "why": "every code check came out low"
  },
  "Zhang-ren/Zotero-AI-Summarizer": {
   "grade": "B",
   "slug": "zotero-ai-summarizer",
   "why": "updates are set to come from an address someone else could control, and 2 more findings"
  },
+ "DogWY/zotero-star-plugin": {
+  "grade": "A",
+  "slug": "zotero-star-plugin",
+  "why": "every code check came out low"
+ },
  "lubinxtu/zotero-paper-translator": {
   "grade": "A",
   "slug": "zotero-paper-translator",
   "why": "every code check came out low"
  },
- "jyKim-97/paper-read-assist": {
-  "grade": "A",
-  "slug": "paper-read-assist",
-  "why": "every code check came out low"
- },
- "SparkleMuff1n/zotero-collection-colors": {
-  "grade": "A",
-  "slug": "zotero-collection-colors",
-  "why": "every code check came out low"
- },
- "Zzt-flash/zotero-copy-pdf": {
+ "sdyzjx/zotero-coread-ai": {
   "grade": "B",
-  "slug": "zotero-copy-pdf",
-  "why": "it launches programs on your computer"
+  "slug": "zotero-coread-ai",
+  "why": "it changes settings in other programs or on your computer, and 1 more finding"
  },
- "neutron-simlab/juena-zotero": {
-  "grade": "A",
-  "slug": "juena-zotero",
-  "why": "every code check came out low"
- },
- "nian1147/zotero-pdf-translate-medical": {
+ "dinnercooker/minimize-zotero-to-tray-plus": {
   "grade": "B",
-  "slug": "zotero-pdf-translate-medical",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+  "slug": "minimize-zotero-to-tray-plus",
+  "why": "it loads native code, and 1 more finding"
  },
  "let778750-cpu/transfer-plus": {
   "grade": "B",
@@ -6184,24 +6214,44 @@
   "slug": "zotero-smart-translate",
   "why": "every code check came out low"
  },
- "nkbaim/zotero-ai-note": {
+ "jonsch318/zotero-venue-rank": {
   "grade": "A",
-  "slug": "zotero-ai-note",
+  "slug": "zotero-venue-rank",
   "why": "every code check came out low"
+ },
+ "LeoDreamer2004/zotero-harness-integration": {
+  "grade": "B",
+  "slug": "zotero-harness-integration",
+  "why": "it launches programs on your computer"
  },
  "EthanWangHaven/Zotero-Math-Inline-Fixer": {
   "grade": "A",
   "slug": "zotero-math-inline-fixer",
   "why": "every code check came out low"
  },
+ "Saxena224pawan/zotero-scholar-assistant": {
+  "grade": "A",
+  "slug": "zotero-scholar-assistant",
+  "why": "every code check came out low"
+ },
+ "meizano/zotfile": {
+  "grade": "B",
+  "slug": "zotfile--meizano",
+  "why": "it launches programs on your computer"
+ },
  "klskzyh/zotero-english-assistant": {
   "grade": "B",
   "slug": "zotero-english-assistant",
   "why": "it launches programs on your computer"
  },
- "DogWY/zotero-star-plugin": {
+ "Qihoo360/zotero-yunpan-sync": {
+  "grade": "B",
+  "slug": "zotero-yunpan-sync",
+  "why": "it changes Zotero settings that aren't its own"
+ },
+ "gaute-dot/ai-summary-zotero": {
   "grade": "A",
-  "slug": "zotero-star-plugin",
+  "slug": "ai-summary-zotero",
   "why": "every code check came out low"
  },
  "normanify/zotero-attach-size": {
@@ -6214,20 +6264,20 @@
   "slug": "zotero-bibtex-to-clipboard",
   "why": "every code check came out low"
  },
- "sdyzjx/zotero-coread-ai": {
-  "grade": "B",
-  "slug": "zotero-coread-ai",
-  "why": "it changes settings in other programs or on your computer, and 1 more finding"
- },
- "dinnercooker/minimize-zotero-to-tray-plus": {
-  "grade": "B",
-  "slug": "minimize-zotero-to-tray-plus",
-  "why": "it loads native code, and 1 more finding"
- },
- "jonsch318/zotero-venue-rank": {
+ "Chennono/focus-reader": {
   "grade": "A",
-  "slug": "zotero-venue-rank",
+  "slug": "focus-reader",
   "why": "every code check came out low"
+ },
+ "Ash-one/zotero-mineru-md": {
+  "grade": "B",
+  "slug": "zotero-mineru-md",
+  "why": "it launches programs on your computer"
+ },
+ "aaAarJimedes/zotero-pdf2zh-companion": {
+  "grade": "B",
+  "slug": "zotero-pdf2zh-companion",
+  "why": "it launches programs on your computer"
  },
  "Talos-1/zotero-citationcounts": {
   "grade": "A",
@@ -6239,19 +6289,14 @@
   "slug": "zotero-ciation-preview",
   "why": "every code check came out low"
  },
- "LeoDreamer2004/zotero-harness-integration": {
-  "grade": "B",
-  "slug": "zotero-harness-integration",
-  "why": "it launches programs on your computer"
+ "jaehho/zotero-annotation-images": {
+  "grade": "A",
+  "slug": "zotero-annotation-images",
+  "why": "every code check came out low"
  },
  "homomorph1sm/zotero-draft-pdf-watch": {
   "grade": "A",
   "slug": "zotero-draft-pdf-watch",
-  "why": "every code check came out low"
- },
- "Chennono/focus-reader": {
-  "grade": "A",
-  "slug": "focus-reader",
   "why": "every code check came out low"
  },
  "y-0768/zotero-manuscript-grid": {
@@ -6264,15 +6309,15 @@
   "slug": "check-entry-zotero",
   "why": "it contacts servers we couldn't identify: api.nb.no, caselaw.nationalarchives.gov.uk and 5 more, and 1 more finding"
  },
- "Ash-one/zotero-mineru-md": {
-  "grade": "B",
-  "slug": "zotero-mineru-md",
-  "why": "it launches programs on your computer"
+ "ZXJC-niusile/PaperLoom": {
+  "grade": "A",
+  "slug": "paperloom--zxjc-niusile",
+  "why": "every code check came out low"
  },
- "aaAarJimedes/zotero-pdf2zh-companion": {
-  "grade": "B",
-  "slug": "zotero-pdf2zh-companion",
-  "why": "it launches programs on your computer"
+ "jlaserna/bibcheck": {
+  "grade": "A",
+  "slug": "bibcheck",
+  "why": "every code check came out low"
  },
  "Lukas7766/zotero-tag-viewer": {
   "grade": "A",
@@ -6289,34 +6334,59 @@
   "slug": "zotero-livereload",
   "why": "every code check came out low"
  },
- "Saxena224pawan/zotero-scholar-assistant": {
+ "ckern-cn/zotero-wps-bridge": {
+  "grade": "B",
+  "slug": "zotero-wps-bridge",
+  "why": "it uses the network; we couldn't tell where, and 1 more finding"
+ },
+ "zig-one/zotero-ink-pages": {
+  "grade": "B",
+  "slug": "zotero-ink-pages",
+  "why": "it uses the network; we couldn't tell where, and 1 more finding"
+ },
+ "sonia1maslova/3D-brain": {
   "grade": "A",
-  "slug": "zotero-scholar-assistant",
+  "slug": "3d-brain",
   "why": "every code check came out low"
  },
- "meizano/zotfile": {
-  "grade": "B",
-  "slug": "zotfile--meizano",
-  "why": "it launches programs on your computer"
+ "tavmata/zotero-animated-markups": {
+  "grade": "A",
+  "slug": "zotero-animated-markups",
+  "why": "every code check came out low"
  },
  "Lendle-King/zotero-bibtex-copy": {
   "grade": "B",
   "slug": "zotero-bibtex-copy",
   "why": "updates are set to come from an address someone else could control"
  },
+ "lartpang/zotero-cite-check": {
+  "grade": "A",
+  "slug": "zotero-cite-check",
+  "why": "every code check came out low"
+ },
  "aknahin/kozosync": {
   "grade": "A",
   "slug": "kozosync",
   "why": "every code check came out low"
+ },
+ "chs33/my-zotero-toolkit": {
+  "grade": "–",
+  "slug": "my-zotero-toolkit",
+  "why": "we couldn't analyse its code yet"
  },
  "vbcnft59/zotero-quicklex": {
   "grade": "A",
   "slug": "zotero-quicklex",
   "why": "every code check came out low"
  },
- "jlaserna/bibcheck": {
+ "Asstrole/zotero-taxonomy-constellation": {
   "grade": "A",
-  "slug": "bibcheck",
+  "slug": "zotero-taxonomy-constellation",
+  "why": "every code check came out low"
+ },
+ "firekern/venuerank": {
+  "grade": "A",
+  "slug": "venuerank",
   "why": "every code check came out low"
  },
  "merc-hecl/zota": {
@@ -6329,6 +6399,16 @@
   "slug": "zotero-moment-o7",
   "why": "it contacts a server on a hosting platform: zotero-archive-proxy.2pc9prprn5.workers.dev"
  },
+ "HappyAny/zotero-mupdf-engine": {
+  "grade": "–",
+  "slug": "zotero-mupdf-engine",
+  "why": "zotero-mupdf-engine-0.8.0.xpi is 90 MB, over our 60 MB analysis limit"
+ },
+ "kltng/zotero-reader-plugin": {
+  "grade": "A",
+  "slug": "zotero-reader-plugin",
+  "why": "every code check came out low"
+ },
  "su15289963779-cmd/zotero-bilingual-reader": {
   "grade": "B",
   "slug": "zotero-bilingual-reader--su15289963779-cmd",
@@ -6338,26 +6418,6 @@
   "grade": "B",
   "slug": "zotero-lingocloud",
   "why": "a zotero:// link can make it run code if you approve a prompt (from zotero-plugin-toolkit), and 1 more finding"
- },
- "ytks5123/mingseek-zotero-plugin": {
-  "grade": "B",
-  "slug": "mingseek-zotero-plugin",
-  "why": "it contacts the developer's server: mingseek.com"
- },
- "tavmata/zotero-animated-markups": {
-  "grade": "A",
-  "slug": "zotero-animated-markups",
-  "why": "every code check came out low"
- },
- "jaehho/zotero-annotation-images": {
-  "grade": "A",
-  "slug": "zotero-annotation-images",
-  "why": "every code check came out low"
- },
- "lartpang/zotero-cite-check": {
-  "grade": "A",
-  "slug": "zotero-cite-check",
-  "why": "every code check came out low"
  },
  "Lilynaux/CitePulse": {
   "grade": "A",
@@ -6379,35 +6439,20 @@
   "slug": "zotero-mineru-plugin",
   "why": "it launches programs on your computer"
  },
+ "Running-Turtle1/zotero-pdf-text-style": {
+  "grade": "A",
+  "slug": "zotero-pdf-text-style",
+  "why": "every code check came out low"
+ },
  "dariusada/zotero-reading-guide": {
   "grade": "B",
   "slug": "zotero-reading-guide",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "Asstrole/zotero-taxonomy-constellation": {
-  "grade": "A",
-  "slug": "zotero-taxonomy-constellation",
-  "why": "every code check came out low"
- },
- "kltng/zotero-reader-plugin": {
-  "grade": "A",
-  "slug": "zotero-reader-plugin",
-  "why": "every code check came out low"
- },
  "hhdkz123-creator/Zotero-jasminum-ai-outline": {
   "grade": "B",
   "slug": "zotero-jasminum-ai-outline",
   "why": "it contacts servers we couldn't identify: find.nlc.cn, ip.chinaz.com and www.douban.com, and 3 more findings"
- },
- "zig-one/zotero-ink-pages": {
-  "grade": "B",
-  "slug": "zotero-ink-pages",
-  "why": "it uses the network; we couldn't tell where, and 1 more finding"
- },
- "Qihoo360/zotero-yunpan-sync": {
-  "grade": "B",
-  "slug": "zotero-yunpan-sync",
-  "why": "it changes Zotero settings that aren't its own"
  },
  "shaowen-ye/zotero-collection-color-menu-plugin": {
   "grade": "A",
@@ -6419,14 +6464,19 @@
   "slug": "zotero-hermes-reader",
   "why": "every code check came out low"
  },
+ "Davtax/zotero-preprint-updater": {
+  "grade": "A",
+  "slug": "zotero-preprint-updater",
+  "why": "every code check came out low"
+ },
+ "Miracle0x0/search-bibtex": {
+  "grade": "A",
+  "slug": "search-bibtex",
+  "why": "every code check came out low"
+ },
  "cameron-utils/zotero_semantic_scholar_plugin": {
   "grade": "A",
   "slug": "zotero-semantic-scholar-plugin",
-  "why": "every code check came out low"
- },
- "firekern/venuerank": {
-  "grade": "A",
-  "slug": "venuerank",
   "why": "every code check came out low"
  },
  "xjf17/zotero-ai-extension": {
@@ -6434,15 +6484,15 @@
   "slug": "zotero-ai-extension",
   "why": "every code check came out low"
  },
+ "yellow-queer/zotero-LLM_summerize": {
+  "grade": "A",
+  "slug": "zotero-llm-summerize",
+  "why": "every code check came out low"
+ },
  "Max101Johnston/EmbeddingZotero": {
   "grade": "B",
   "slug": "embeddingzotero",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
- },
- "tgcsjk/zotero-md-translate": {
-  "grade": "B",
-  "slug": "zotero-md-translate",
-  "why": "its code names a server we couldn't identify: 223.5.5.5, and 1 more finding"
  },
  "MuxiZhaoyang/zotero-colorful-tags": {
   "grade": "A",
@@ -6457,6 +6507,16 @@
  "4-Dimethylamino-78-dihydroxyflavone/zsync": {
   "grade": "A",
   "slug": "zsync",
+  "why": "every code check came out low"
+ },
+ "6forwater29/citation-dialogue": {
+  "grade": "A",
+  "slug": "citation-dialogue",
+  "why": "every code check came out low"
+ },
+ "izjxnxn/PaperSail": {
+  "grade": "A",
+  "slug": "papersail",
   "why": "every code check came out low"
  },
  "wgcyeo/AItero": {
@@ -6474,26 +6534,6 @@
   "slug": "zotero-github-star-count",
   "why": "every code check came out low"
  },
- "chs33/my-zotero-toolkit": {
-  "grade": "B",
-  "slug": "my-zotero-toolkit",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
- },
- "ZXJC-niusile/PaperLoom": {
-  "grade": "A",
-  "slug": "paperloom--zxjc-niusile",
-  "why": "every code check came out low"
- },
- "Running-Turtle1/zotero-pdf-text-style": {
-  "grade": "A",
-  "slug": "zotero-pdf-text-style",
-  "why": "every code check came out low"
- },
- "Davtax/zotero-preprint-updater": {
-  "grade": "A",
-  "slug": "zotero-preprint-updater",
-  "why": "every code check came out low"
- },
  "2yubin/trans_yb": {
   "grade": "B",
   "slug": "trans-yb",
@@ -6509,20 +6549,30 @@
   "slug": "zotero-tag-editor",
   "why": "every code check came out low"
  },
+ "TaNgent-Owl/Zotero_Temporary_Ink": {
+  "grade": "A",
+  "slug": "zotero-temporary-ink",
+  "why": "every code check came out low"
+ },
+ "pmartinolli/ZotFlag": {
+  "grade": "A",
+  "slug": "zotflag",
+  "why": "every code check came out low"
+ },
  "mondyue1001-alt/zotero-ai-reader": {
   "grade": "A",
   "slug": "zotero-ai-reader--mondyue1001-alt",
-  "why": "every code check came out low"
- },
- "gaute-dot/ai-summary-zotero": {
-  "grade": "A",
-  "slug": "ai-summary-zotero",
   "why": "every code check came out low"
  },
  "gmf3/zotero-bookmark-editor": {
   "grade": "B",
   "slug": "zotero-bookmark-editor",
   "why": "updates are set to come from an address someone else could control, and 2 more findings"
+ },
+ "zycyjun/KeepZotero-Windows": {
+  "grade": "B",
+  "slug": "keepzotero-windows",
+  "why": "it uses the network; we couldn't tell where, and 1 more finding"
  },
  "TCXM/llm-for-zotero-ui": {
   "grade": "C",
@@ -6534,9 +6584,9 @@
   "slug": "zotero-merge-all-duplicates",
   "why": "every code check came out low"
  },
- "Miracle0x0/search-bibtex": {
+ "Zzt-flash/zotero-reader-note-tweaks": {
   "grade": "A",
-  "slug": "search-bibtex",
+  "slug": "zotero-reader-note-tweaks",
   "why": "every code check came out low"
  },
  "jkroes/zotero-tana": {
@@ -6549,9 +6599,9 @@
   "slug": "zotero-llm-assistant",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "yellow-queer/zotero-LLM_summerize": {
+ "zhaotao876/zotero-rating": {
   "grade": "A",
-  "slug": "zotero-llm-summerize",
+  "slug": "zotero-rating",
   "why": "every code check came out low"
  },
  "X-T-E-R/zotero-resource-search-mcp": {
@@ -6559,30 +6609,35 @@
   "slug": "zotero-resource-search-mcp",
   "why": "any website you visit can make it act through its local server: it doesn't check where requests come from, and 1 more finding"
  },
- "TaNgent-Owl/Zotero_Temporary_Ink": {
+ "vezzes/Zotero_Wordbook": {
   "grade": "A",
-  "slug": "zotero-temporary-ink",
+  "slug": "zotero-wordbook--vezzes",
   "why": "every code check came out low"
+ },
+ "yuwenfu9/zotero-huawei-drive": {
+  "grade": "B",
+  "slug": "zotero-huawei-drive",
+  "why": "it contacts a server we couldn't identify: oauth-login.cloud.huawei.com, and 1 more finding"
+ },
+ "huqilin0504/zotero-academic-translator": {
+  "grade": "B",
+  "slug": "zotero-academic-translator",
+  "why": "it launches programs on your computer"
  },
  "ZhenwanLi/zotero-worldlib-pdf": {
   "grade": "B",
   "slug": "zotero-worldlib-pdf",
   "why": "it uses the network; we couldn't tell where"
  },
- "6forwater29/citation-dialogue": {
-  "grade": "A",
-  "slug": "citation-dialogue",
-  "why": "every code check came out low"
- },
  "Adoream/zotero-citation-count": {
   "grade": "B",
   "slug": "zotero-citation-count",
   "why": "it contacts a server we couldn't identify: api.rua.dev"
  },
- "zycyjun/KeepZotero-Windows": {
-  "grade": "B",
-  "slug": "keepzotero-windows",
-  "why": "it uses the network; we couldn't tell where, and 1 more finding"
+ "ConnorB/zotero-shortdoi": {
+  "grade": "A",
+  "slug": "zotero-shortdoi--connorb",
+  "why": "every code check came out low"
  },
  "maedayoshiaki/zotero-mcp": {
   "grade": "–",
@@ -6614,6 +6669,11 @@
   "slug": "sumno-zotero",
   "why": "it contacts the developer's server: www.sumno.com.br"
  },
+ "OneOneLiu/zotero-tag-graph": {
+  "grade": "B",
+  "slug": "zotero-tag-graph",
+  "why": "updates are set to come from an address someone else could control"
+ },
  "booknary/zaichat": {
   "grade": "B",
   "slug": "zaichat",
@@ -6624,19 +6684,14 @@
   "slug": "zotero-csl-visual-editor-release",
   "why": "every code check came out low"
  },
- "yuwenfu9/zotero-huawei-drive": {
-  "grade": "B",
-  "slug": "zotero-huawei-drive",
-  "why": "it contacts a server we couldn't identify: oauth-login.cloud.huawei.com, and 1 more finding"
- },
  "HaoKnight/Zotero.Quicklook": {
   "grade": "B",
   "slug": "zotero-quicklook--haoknight",
   "why": "updates are set to come from an address someone else could control, and 1 more finding"
  },
- "pmartinolli/ZotFlag": {
+ "Tsai-ky/zoterochat": {
   "grade": "A",
-  "slug": "zotflag",
+  "slug": "zoterochat--tsai-ky",
   "why": "every code check came out low"
  },
  "wwqmovie/zotero-bilingual-pdf": {
@@ -6644,15 +6699,20 @@
   "slug": "zotero-bilingual-pdf--wwqmovie",
   "why": "it launches programs on your computer"
  },
- "sonia1maslova/3D-brain": {
+ "CorsiQa/zotero-better-tabs": {
+  "grade": "B",
+  "slug": "zotero-better-tabs",
+  "why": "it uses the network; we couldn't tell where"
+ },
+ "vikrantsantor1/zotero-fill-missing-metadata": {
   "grade": "A",
-  "slug": "3d-brain",
+  "slug": "zotero-fill-missing-metadata",
   "why": "every code check came out low"
  },
- "ConnorB/zotero-shortdoi": {
-  "grade": "A",
-  "slug": "zotero-shortdoi--connorb",
-  "why": "every code check came out low"
+ "kilianrouge/zotero-greylit": {
+  "grade": "B",
+  "slug": "zotero-greylit",
+  "why": "it contacts a server we couldn't identify: albert.api.etalab.gouv.fr"
  },
  "JasperYep/zotero-llm-selection-translate": {
   "grade": "A",
@@ -6664,16 +6724,6 @@
   "slug": "reader-mouse-nav",
   "why": "every code check came out low"
  },
- "Zzt-flash/zotero-reader-note-tweaks": {
-  "grade": "A",
-  "slug": "zotero-reader-note-tweaks",
-  "why": "every code check came out low"
- },
- "OneOneLiu/zotero-tag-graph": {
-  "grade": "B",
-  "slug": "zotero-tag-graph",
-  "why": "updates are set to come from an address someone else could control"
- },
  "ShZhao27208/ZotEasyTran": {
   "grade": "B",
   "slug": "zoteasytran",
@@ -6684,49 +6734,44 @@
   "slug": "zotero-ai-summarizer--dennisklappe",
   "why": "every code check came out low"
  },
+ "sorinhostiuc/zotero-instant-cite": {
+  "grade": "B",
+  "slug": "zotero-instant-cite",
+  "why": "it contacts servers we couldn't identify: catalog.bcub.ro and legis.medleg.ro, and 2 more findings"
+ },
+ "magicx09/zotero-mac-tray": {
+  "grade": "B",
+  "slug": "zotero-mac-tray",
+  "why": "it loads native code, and 2 more findings"
+ },
  "Xpropel/zotero-mcp": {
   "grade": "A",
   "slug": "zotero-mcp--xpropel",
   "why": "every code check came out low"
  },
- "zhaotao876/zotero-rating": {
+ "ToAmano/zotero-si-merge": {
   "grade": "A",
-  "slug": "zotero-rating",
+  "slug": "zotero-si-merge",
   "why": "every code check came out low"
  },
- "huqilin0504/zotero-academic-translator": {
+ "whiteMo0623/zotero-conference-pdf-metadata": {
   "grade": "B",
-  "slug": "zotero-academic-translator",
-  "why": "it launches programs on your computer"
- },
- "Tsai-ky/zoterochat": {
-  "grade": "A",
-  "slug": "zoterochat--tsai-ky",
-  "why": "every code check came out low"
- },
- "izjxnxn/PaperSail": {
-  "grade": "A",
-  "slug": "papersail",
-  "why": "every code check came out low"
+  "slug": "zotero-conference-pdf-metadata",
+  "why": "it contacts servers we couldn't identify: proceedings.mlr.press and sparql.dblp.org"
  },
  "38260/zotero-wysiwyg-pdf-export": {
   "grade": "A",
   "slug": "zotero-wysiwyg-pdf-export",
   "why": "every code check came out low"
  },
- "CorsiQa/zotero-better-tabs": {
-  "grade": "B",
-  "slug": "zotero-better-tabs",
-  "why": "it uses the network; we couldn't tell where"
+ "lostwildland/zotero-extra-columns": {
+  "grade": "A",
+  "slug": "zotero-extra-columns--lostwildland",
+  "why": "every code check came out low"
  },
  "unfound77/Fidoic": {
   "grade": "A",
   "slug": "fidoic",
-  "why": "every code check came out low"
- },
- "vikrantsantor1/zotero-fill-missing-metadata": {
-  "grade": "A",
-  "slug": "zotero-fill-missing-metadata",
   "why": "every code check came out low"
  },
  "MiguelDLM/Zotlit": {
@@ -6749,15 +6794,15 @@
   "slug": "zotero-show-keys",
   "why": "updates are set to come from an address someone else could control"
  },
+ "Seraphina523/zotero-ai-assistant": {
+  "grade": "B",
+  "slug": "zotero-ai-assistant--seraphina523",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
  "MUG-chen/zotero-context-translator": {
   "grade": "A",
   "slug": "zotero-context-translator",
   "why": "every code check came out low"
- },
- "magicx09/zotero-mac-tray": {
-  "grade": "B",
-  "slug": "zotero-mac-tray",
-  "why": "it loads native code, and 2 more findings"
  },
  "np-atcw/zotero-open-archive": {
   "grade": "A",
@@ -6769,9 +6814,9 @@
   "slug": "zotero-quick-read-note",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "ToAmano/zotero-si-merge": {
+ "zhangxincode/zotero_web": {
   "grade": "A",
-  "slug": "zotero-si-merge",
+  "slug": "zotero-web",
   "why": "every code check came out low"
  },
  "Inkging/zotero-position-links": {
@@ -6794,15 +6839,10 @@
   "slug": "zotero-codex-reader",
   "why": "it launches programs on your computer"
  },
- "lostwildland/zotero-extra-columns": {
-  "grade": "A",
-  "slug": "zotero-extra-columns--lostwildland",
-  "why": "every code check came out low"
- },
- "kilianrouge/zotero-greylit": {
+ "virchow-zhang/zotero-doi-metadata-fill": {
   "grade": "B",
-  "slug": "zotero-greylit",
-  "why": "it contacts a server we couldn't identify: albert.api.etalab.gouv.fr"
+  "slug": "zotero-doi-metadata-fill",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "khakiakhaki/KeepZot": {
   "grade": "A",
@@ -6814,6 +6854,11 @@
   "slug": "zotero-llm-wiki",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
+ "jeremyliew7/Pageleaf-for-Zotero": {
+  "grade": "A",
+  "slug": "pageleaf-for-zotero",
+  "why": "every code check came out low"
+ },
  "kongyan66/zotero-paper-radar": {
   "grade": "A",
   "slug": "zotero-paper-radar--kongyan66",
@@ -6824,10 +6869,10 @@
   "slug": "zotero-research-workbench",
   "why": "every code check came out low"
  },
- "whiteMo0623/zotero-conference-pdf-metadata": {
-  "grade": "B",
-  "slug": "zotero-conference-pdf-metadata",
-  "why": "it contacts servers we couldn't identify: proceedings.mlr.press and sparql.dblp.org"
+ "Geezer565/zotero-paperdesk": {
+  "grade": "–",
+  "slug": "zotero-paperdesk",
+  "why": "we couldn't analyse its code yet"
  },
  "alphaply/PaperLens": {
   "grade": "A",
@@ -6839,11 +6884,6 @@
   "slug": "ask-for-gpt",
   "why": "it loads native code"
  },
- "virchow-zhang/zotero-doi-metadata-fill": {
-  "grade": "B",
-  "slug": "zotero-doi-metadata-fill",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
  "meekflyer/ZoteroKindleNotes": {
   "grade": "A",
   "slug": "zoterokindlenotes",
@@ -6852,11 +6892,6 @@
  "Kaergo/zotero_to_obsidian": {
   "grade": "A",
   "slug": "zotero-to-obsidian",
-  "why": "every code check came out low"
- },
- "jeremyliew7/Pageleaf-for-Zotero": {
-  "grade": "A",
-  "slug": "pageleaf-for-zotero",
   "why": "every code check came out low"
  },
  "GW19ddd/PaperFlow": {
@@ -6879,10 +6914,20 @@
   "slug": "wohoo",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
+ "Gty0709/ZoteroAGY": {
+  "grade": "C",
+  "slug": "zoteroagy",
+  "why": "it launches programs on your computer"
+ },
  "evanbrooks01/zotero-ai-reading-studio": {
   "grade": "B",
   "slug": "zotero-ai-reading-studio--evanbrooks01",
   "why": "it contacts a server we couldn't identify: www.alphaxiv.org, and 1 more finding"
+ },
+ "jiang-111/zotero-codex-chat": {
+  "grade": "C",
+  "slug": "zotero-codex-chat",
+  "why": "it writes to Zotero's database directly"
  },
  "pbilodeau94/zotero-figure-extract": {
   "grade": "A",
@@ -6894,9 +6939,24 @@
   "slug": "zotero-full-translate",
   "why": "it launches programs on your computer"
  },
+ "yuanjua/zotero-pair": {
+  "grade": "B",
+  "slug": "zotero-pair",
+  "why": "its release file was replaced after publication"
+ },
+ "ChangYM963/Zotero-PDF-Pair": {
+  "grade": "B",
+  "slug": "zotero-pdf-pair",
+  "why": "it loads native code, and 2 more findings"
+ },
  "Neroaway/zotero-research-copilot": {
   "grade": "A",
   "slug": "zotero-research-copilot--neroaway",
+  "why": "every code check came out low"
+ },
+ "zouyonghao/zotero-semantic-coloring": {
+  "grade": "A",
+  "slug": "zotero-semantic-coloring",
   "why": "every code check came out low"
  },
  "reycn/zotero-super-search": {
@@ -6924,9 +6984,19 @@
   "slug": "zotero-batch-open",
   "why": "every code check came out low"
  },
+ "shaowen-ye/zotero-collection-location-menu-plugin": {
+  "grade": "A",
+  "slug": "zotero-collection-location-menu-plugin",
+  "why": "every code check came out low"
+ },
  "Yechuan480/literature-daily-reading": {
   "grade": "A",
   "slug": "literature-daily-reading",
+  "why": "every code check came out low"
+ },
+ "ZHENHUIFU/zotero-markdown-paste": {
+  "grade": "A",
+  "slug": "zotero-markdown-paste",
   "why": "every code check came out low"
  },
  "ZhidongMiao/zotero-split-viewer": {
@@ -6937,6 +7007,11 @@
  "XiaoheMo9178/paper-classifier": {
   "grade": "A",
   "slug": "paper-classifier",
+  "why": "every code check came out low"
+ },
+ "grahmgaydos/Zotero-PDF-Summarizer": {
+  "grade": "A",
+  "slug": "zotero-pdf-summarizer",
   "why": "every code check came out low"
  },
  "raphaelstevens/zotero-pdf-to-md": {
@@ -6964,45 +7039,20 @@
   "slug": "translator-for-zotero",
   "why": "every code check came out low"
  },
- "Gty0709/ZoteroAGY": {
-  "grade": "C",
-  "slug": "zoteroagy",
-  "why": "it launches programs on your computer"
+ "nkbaim/zotero-wechat-importer": {
+  "grade": "A",
+  "slug": "zotero-wechat-importer",
+  "why": "every code check came out low"
  },
- "jiang-111/zotero-codex-chat": {
-  "grade": "C",
-  "slug": "zotero-codex-chat",
-  "why": "it writes to Zotero's database directly"
+ "juandodyk/zotero-codex-bridge": {
+  "grade": "–",
+  "slug": "zotero-codex-bridge--juandodyk",
+  "why": "we're still checking where its network code sends data"
  },
  "situkangsayur/zotero-llm-analysis-plugin": {
   "grade": "A",
   "slug": "zotero-llm-analysis-plugin",
   "why": "every code check came out low"
- },
- "yuanjua/zotero-pair": {
-  "grade": "B",
-  "slug": "zotero-pair",
-  "why": "its release file was replaced after publication"
- },
- "ChangYM963/Zotero-PDF-Pair": {
-  "grade": "B",
-  "slug": "zotero-pdf-pair",
-  "why": "it loads native code, and 2 more findings"
- },
- "zouyonghao/zotero-semantic-coloring": {
-  "grade": "A",
-  "slug": "zotero-semantic-coloring",
-  "why": "every code check came out low"
- },
- "zhangxincode/zotero_web": {
-  "grade": "A",
-  "slug": "zotero-web",
-  "why": "every code check came out low"
- },
- "Geezer565/zotero-paperdesk": {
-  "grade": "–",
-  "slug": "zotero-paperdesk",
-  "why": "we couldn't analyse its code yet"
  },
  "ailsammy03152-jpg/zotero-plugging": {
   "grade": "A",
@@ -7014,9 +7064,14 @@
   "slug": "zotero-yuewei",
   "why": "it launches programs on your computer"
  },
- "shaowen-ye/zotero-collection-location-menu-plugin": {
+ "lin-qingming/zotero-attachment-type-icons": {
   "grade": "A",
-  "slug": "zotero-collection-location-menu-plugin",
+  "slug": "zotero-attachment-type-icons",
+  "why": "every code check came out low"
+ },
+ "shaexys/zotero-auto-tag": {
+  "grade": "A",
+  "slug": "zotero-auto-tag",
   "why": "every code check came out low"
  },
  "QianrenLi/FastLinkInZotero": {
@@ -7029,9 +7084,9 @@
   "slug": "zotero-enterscholar-journal",
   "why": "it contacts the developer's server: enterscholar.com"
  },
- "ZHENHUIFU/zotero-markdown-paste": {
+ "core-hn/KOBO2Zotero": {
   "grade": "A",
-  "slug": "zotero-markdown-paste",
+  "slug": "kobo2zotero",
   "why": "every code check came out low"
  },
  "xin-yi6/zotero-paper-updater": {
@@ -7059,15 +7114,15 @@
   "slug": "the-cite-shop-client-sync",
   "why": "it contacts the developer's server: theciteshop.com"
  },
+ "Olekd21/Translate-Bridge-for-Zotero": {
+  "grade": "B",
+  "slug": "translate-bridge-for-zotero",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
  "sigmoid-bar/zotero-file": {
   "grade": "C",
   "slug": "zotero-file--sigmoid-bar",
   "why": "a button in its settings downloads and runs a PDF tool on Intel Macs; it comes over plain http, so anyone on your network could swap it"
- },
- "nkbaim/zotero-wechat-importer": {
-  "grade": "A",
-  "slug": "zotero-wechat-importer",
-  "why": "every code check came out low"
  },
  "capgarven/zotero-assistant": {
   "grade": "B",
@@ -7084,10 +7139,10 @@
   "slug": "zotero-easyread",
   "why": "it uses the network; we couldn't tell where, and 1 more finding"
  },
- "Seraphina523/zotero-ai-assistant": {
+ "Raymondxu-CivilTechLabs/zotero-item-type-converter": {
   "grade": "B",
-  "slug": "zotero-ai-assistant--seraphina523",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+  "slug": "zotero-item-type-converter",
+  "why": "updates are set to come from an address someone else could control"
  },
  "hanbinhsh/zotero-pdf2zh-bilingual": {
   "grade": "B",
@@ -7099,6 +7154,11 @@
   "slug": "zotero-progress",
   "why": "updates are set to come from an address someone else could control, and 2 more findings"
  },
+ "seifer08ms/zotero-review-studio": {
+  "grade": "A",
+  "slug": "zotero-review-studio",
+  "why": "every code check came out low"
+ },
  "liuuang/zotero-split": {
   "grade": "A",
   "slug": "zotero-split",
@@ -7109,16 +7169,6 @@
   "slug": "zotero-utils",
   "why": "it launches programs on your computer"
  },
- "vezzes/Zotero_Wordbook": {
-  "grade": "A",
-  "slug": "zotero-wordbook--vezzes",
-  "why": "every code check came out low"
- },
- "ckern-cn/zotero-wps-bridge": {
-  "grade": "B",
-  "slug": "zotero-wps-bridge",
-  "why": "it uses the network; we couldn't tell where, and 1 more finding"
- },
  "SuooL/zotweave": {
   "grade": "A",
   "slug": "zotweave",
@@ -7127,16 +7177,6 @@
  "Purushka/zotero-concept-explorer": {
   "grade": "A",
   "slug": "zotero-concept-explorer",
-  "why": "every code check came out low"
- },
- "lin-qingming/zotero-attachment-type-icons": {
-  "grade": "A",
-  "slug": "zotero-attachment-type-icons",
-  "why": "every code check came out low"
- },
- "shaexys/zotero-auto-tag": {
-  "grade": "A",
-  "slug": "zotero-auto-tag",
   "why": "every code check came out low"
  },
  "GW19ddd/zotero-better-viewer": {
@@ -7154,19 +7194,29 @@
   "slug": "cupertino-for-zotero",
   "why": "every code check came out low"
  },
+ "NANASSKY/deepseek-in-zotero": {
+  "grade": "A",
+  "slug": "deepseek-in-zotero",
+  "why": "every code check came out low"
+ },
  "ccwss-maker/zotero-edge-tts": {
   "grade": "B",
   "slug": "zotero-edge-tts",
   "why": "updates are set to come from an address someone else could control, and 3 more findings"
+ },
+ "utsmok/endnote-date-fixer": {
+  "grade": "A",
+  "slug": "endnote-date-fixer",
+  "why": "every code check came out low"
  },
  "digitalartificialint-cmd/zotero-guideline-tracker": {
   "grade": "B",
   "slug": "zotero-guideline-tracker",
   "why": "it contacts a server we couldn't identify: pmc-oa-opendata.s3.amazonaws.com"
  },
- "core-hn/KOBO2Zotero": {
+ "hen1ey/zotero-md-digest": {
   "grade": "A",
-  "slug": "kobo2zotero",
+  "slug": "zotero-md-digest",
   "why": "every code check came out low"
  },
  "CCsouljump/zotero-pdf-deduplicator": {
@@ -7184,10 +7234,10 @@
   "slug": "zotero-replace-pdf",
   "why": "it loads native code"
  },
- "Olekd21/Translate-Bridge-for-Zotero": {
-  "grade": "B",
-  "slug": "translate-bridge-for-zotero",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ "421zuoduan/zotero-verso-fulltext": {
+  "grade": "C",
+  "slug": "zotero-verso-fulltext",
+  "why": "it downloads and runs a program we haven't reviewed yet, and 1 more finding"
  },
  "cantikapf/zotero-ai-agent": {
   "grade": "B",
@@ -7209,15 +7259,15 @@
   "slug": "zotero-integration-agent",
   "why": "every code check came out low"
  },
- "Raymondxu-CivilTechLabs/zotero-item-type-converter": {
-  "grade": "B",
-  "slug": "zotero-item-type-converter",
-  "why": "updates are set to come from an address someone else could control"
- },
  "iuliaturc/zotero-notebooklm": {
   "grade": "A",
   "slug": "zotero-notebooklm--iuliaturc",
   "why": "every code check came out low"
+ },
+ "haitaibaobaobao-sketch/zotero-checkup": {
+  "grade": "B",
+  "slug": "zotero-checkup",
+  "why": "it changes settings in other programs or on your computer"
  },
  "wadaxiyang/zotero-collection-sorter": {
   "grade": "A",
@@ -7234,9 +7284,9 @@
   "slug": "zoteroquicklook-7-10",
   "why": "it launches programs on your computer"
  },
- "NANASSKY/deepseek-in-zotero": {
+ "nerdneilsfield/ZotPass": {
   "grade": "A",
-  "slug": "deepseek-in-zotero",
+  "slug": "zotpass",
   "why": "every code check came out low"
  },
  "huanongfish/zotero-doc2x-tag": {
@@ -7244,14 +7294,14 @@
   "slug": "zotero-doc2x-tag",
   "why": "every code check came out low"
  },
+ "ipconfig2023/zotero-elsevier-pdf-helper": {
+  "grade": "A",
+  "slug": "zotero-elsevier-pdf-helper",
+  "why": "every code check came out low"
+ },
  "A1exHorst/llm-for-zotero-themes-companion": {
   "grade": "A",
   "slug": "llm-for-zotero-themes-companion",
-  "why": "every code check came out low"
- },
- "hen1ey/zotero-md-digest": {
-  "grade": "A",
-  "slug": "zotero-md-digest",
   "why": "every code check came out low"
  },
  "leike0813/mineru-cli-zotero": {
@@ -7259,9 +7309,9 @@
   "slug": "mineru-cli-zotero",
   "why": "it launches programs on your computer"
  },
- "grahmgaydos/Zotero-PDF-Summarizer": {
+ "Molaison/zotero-onekey-annotations": {
   "grade": "A",
-  "slug": "zotero-pdf-summarizer",
+  "slug": "zotero-onekey-annotations",
   "why": "every code check came out low"
  },
  "jxpeng98/qiongli": {
@@ -7273,11 +7323,6 @@
   "grade": "A",
   "slug": "seekchat-zotero",
   "why": "every code check came out low"
- },
- "421zuoduan/zotero-verso-fulltext": {
-  "grade": "C",
-  "slug": "zotero-verso-fulltext",
-  "why": "it downloads and runs a program we haven't reviewed yet, and 1 more finding"
  },
  "Wfssll/zotero-browser": {
   "grade": "C",
@@ -7314,11 +7359,6 @@
   "slug": "zotero-research-database",
   "why": "it changes settings in other programs or on your computer, and 4 more findings"
  },
- "seifer08ms/zotero-review-studio": {
-  "grade": "A",
-  "slug": "zotero-review-studio",
-  "why": "every code check came out low"
- },
  "MrBear9/zotero-smart-import": {
   "grade": "B",
   "slug": "zotero-smart-import--mrbear9",
@@ -7329,11 +7369,6 @@
   "slug": "zotero-text-defaults",
   "why": "every code check came out low"
  },
- "nerdneilsfield/ZotPass": {
-  "grade": "A",
-  "slug": "zotpass",
-  "why": "every code check came out low"
- },
  "FLuM3n/aidea-zotero-personal": {
   "grade": "C",
   "slug": "aidea-zotero-personal",
@@ -7342,11 +7377,6 @@
  "MiguelDLM/zotero-filters": {
   "grade": "A",
   "slug": "zotero-filters",
-  "why": "every code check came out low"
- },
- "ipconfig2023/zotero-elsevier-pdf-helper": {
-  "grade": "A",
-  "slug": "zotero-elsevier-pdf-helper",
   "why": "every code check came out low"
  },
  "Santuzius/zotero-export-field-filter": {
@@ -7384,9 +7414,14 @@
   "slug": "journal-ranking-zotero-plugin",
   "why": "every code check came out low"
  },
- "Molaison/zotero-onekey-annotations": {
+ "charliegarfield/Zotero-LLM-Extraction": {
+  "grade": "B",
+  "slug": "zotero-llm-extraction",
+  "why": "updates are set to come from an address someone else could control"
+ },
+ "GISERlp/zotero-local-llm-qa": {
   "grade": "A",
-  "slug": "zotero-onekey-annotations",
+  "slug": "zotero-local-llm-qa",
   "why": "every code check came out low"
  },
  "kouichi-c-nakamura/zotero-relate-selected-items": {
@@ -7409,15 +7444,15 @@
   "slug": "zotero-bilingual-outline",
   "why": "every code check came out low"
  },
+ "sorinhostiuc/zotero-instant-cite-wordcraft": {
+  "grade": "B",
+  "slug": "zotero-instant-cite-wordcraft",
+  "why": "it contacts servers we couldn't identify: catalog.bcub.ro and legis.medleg.ro, and 3 more findings"
+ },
  "Tulingli/zotero-literature-review": {
   "grade": "B",
   "slug": "zotero-literature-review",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "HappyAny/zotero-mupdf-engine": {
-  "grade": "–",
-  "slug": "zotero-mupdf-engine",
-  "why": "zotero-mupdf-engine-0.8.0.xpi is 90 MB, over our 60 MB analysis limit"
  },
  "Jinshijiming/zotero-pdf-translate-z6": {
   "grade": "C",
@@ -7484,15 +7519,15 @@
   "slug": "zotero-hover-translate",
   "why": "every code check came out low"
  },
- "GISERlp/zotero-local-llm-qa": {
-  "grade": "A",
-  "slug": "zotero-local-llm-qa",
-  "why": "every code check came out low"
- },
  "FilippoAiraldi/zotero-open-with": {
   "grade": "B",
   "slug": "zotero-open-with--filippoairaldi",
   "why": "it launches programs on your computer"
+ },
+ "lemingshen/Prism-Notes": {
+  "grade": "B",
+  "slug": "prism-notes",
+  "why": "it uses the network; we couldn't tell where"
  },
  "mizumoto-cn/zotero-rainbow": {
   "grade": "A",
@@ -7523,11 +7558,6 @@
   "grade": "A",
   "slug": "zotero-paper-summary",
   "why": "every code check came out low"
- },
- "juandodyk/zotero-codex-bridge": {
-  "grade": "–",
-  "slug": "zotero-codex-bridge--juandodyk",
-  "why": "we're still checking where its network code sends data"
  },
  "leobba/litflow": {
   "grade": "B",
@@ -7574,6 +7604,16 @@
   "slug": "zotero-doi-dedup-import-plugin",
   "why": "every code check came out low"
  },
+ "haitaibaobaobao-sketch/zotero-doi-batch": {
+  "grade": "C",
+  "slug": "zotero-doi-batch",
+  "why": "any website you visit can change your library through it"
+ },
+ "richarddavis/zotero-highlight-copy": {
+  "grade": "A",
+  "slug": "zotero-highlight-copy",
+  "why": "every code check came out low"
+ },
  "shaowen-ye/zotero-item-column-layout-plugin": {
   "grade": "A",
   "slug": "zotero-item-column-layout-plugin",
@@ -7584,10 +7624,10 @@
   "slug": "zotero-lescribeaudio-srt-fr",
   "why": "every code check came out low"
  },
- "charliegarfield/Zotero-LLM-Extraction": {
-  "grade": "B",
-  "slug": "zotero-llm-extraction",
-  "why": "updates are set to come from an address someone else could control"
+ "e1025/zotero_mistral_ocr": {
+  "grade": "A",
+  "slug": "zotero-mistral-ocr",
+  "why": "every code check came out low"
  },
  "mmmaurer/obsidian-zot": {
   "grade": "A",
@@ -7604,15 +7644,15 @@
   "slug": "zotero-pdf-auto-bookmarks",
   "why": "every code check came out low"
  },
- "lemingshen/Prism-Notes": {
-  "grade": "B",
-  "slug": "prism-notes",
-  "why": "it uses the network; we couldn't tell where"
- },
  "saimlau/rhapsode": {
   "grade": "B",
   "slug": "rhapsode",
   "why": "it changes other plugins, and 1 more finding"
+ },
+ "ste-tuf/zotero_tag_declutter": {
+  "grade": "A",
+  "slug": "zotero-tag-declutter",
+  "why": "every code check came out low"
  },
  "15674852801/twinlens-zotero": {
   "grade": "B",
@@ -7634,11 +7674,6 @@
   "slug": "zotero-github-stars",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
- "sorinhostiuc/zotero-instant-cite-wordcraft": {
-  "grade": "B",
-  "slug": "zotero-instant-cite-wordcraft",
-  "why": "it contacts servers we couldn't identify: catalog.bcub.ro and legis.medleg.ro, and 3 more findings"
- },
  "pl0ver/zotero-pdf-exporter": {
   "grade": "B",
   "slug": "zotero-pdf-exporter",
@@ -7657,6 +7692,11 @@
  "cocmin/zotero-anki-bridge": {
   "grade": "A",
   "slug": "zotero-anki-bridge",
+  "why": "every code check came out low"
+ },
+ "haitaibaobaobao-sketch/zotero-migrate-helper": {
+  "grade": "A",
+  "slug": "zotero-migrate-helper",
   "why": "every code check came out low"
  },
  "alh63/zotero-bibfix": {
@@ -7699,16 +7739,6 @@
   "slug": "zotero-venue-tagger",
   "why": "every code check came out low"
  },
- "richarddavis/zotero-highlight-copy": {
-  "grade": "A",
-  "slug": "zotero-highlight-copy",
-  "why": "every code check came out low"
- },
- "e1025/zotero_mistral_ocr": {
-  "grade": "A",
-  "slug": "zotero-mistral-ocr",
-  "why": "every code check came out low"
- },
  "yj-xie/PaperPet": {
   "grade": "A",
   "slug": "paperpet--yj-xie",
@@ -7728,11 +7758,6 @@
   "grade": "B",
   "slug": "showmarkdown",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
- },
- "ste-tuf/zotero_tag_declutter": {
-  "grade": "A",
-  "slug": "zotero-tag-declutter",
-  "why": "every code check came out low"
  },
  "Daniel-Addae/zotero-vertical-tab-groups": {
   "grade": "A",
@@ -7799,6 +7824,11 @@
   "slug": "mineru-zotero-reader",
   "why": "it launches programs on your computer"
  },
+ "devlinxu/zotero-doi-literature-enhancer": {
+  "grade": "B",
+  "slug": "zotero-doi-literature-enhancer",
+  "why": "it launches programs on your computer"
+ },
  "sahanarajan18/zotero-focus-reader": {
   "grade": "B",
   "slug": "zotero-focus-reader",
@@ -7819,9 +7849,24 @@
   "slug": "mktero-community-3-16",
   "why": "every code check came out low"
  },
+ "Benature/zotero-plugin-generate-parent-item-by-ai": {
+  "grade": "A",
+  "slug": "zotero-plugin-generate-parent-item-by-ai",
+  "why": "every code check came out low"
+ },
+ "holamochi/ReaderKit": {
+  "grade": "B",
+  "slug": "readerkit",
+  "why": "it launches programs on your computer, and 1 more finding"
+ },
  "scaddleloong/Zotero_Reading_Record-per-year": {
   "grade": "A",
   "slug": "zotero-reading-record-per-year",
+  "why": "every code check came out low"
+ },
+ "huawei-lin/zotero-readmark": {
+  "grade": "A",
+  "slug": "zotero-readmark",
   "why": "every code check came out low"
  },
  "l41036406-del/RetainPDF-Zotero": {
@@ -7837,6 +7882,11 @@
  "yuCoryx/zotero-venue-year-prefix": {
   "grade": "A",
   "slug": "zotero-venue-year-prefix",
+  "why": "every code check came out low"
+ },
+ "ElZaWarudo/ZFiler": {
+  "grade": "A",
+  "slug": "zfiler",
   "why": "every code check came out low"
  },
  "Callioper/zotero-aireader": {
@@ -7884,6 +7934,11 @@
   "slug": "zotero-semantic-scholar-assistant",
   "why": "every code check came out low"
  },
+ "solivayne/ZoteroDict": {
+  "grade": "A",
+  "slug": "zoterodict",
+  "why": "every code check came out low"
+ },
  "chaohuawang-phd/zotero-citation-collector": {
   "grade": "A",
   "slug": "zotero-citation-collector",
@@ -7904,11 +7959,6 @@
   "slug": "zotero-si-docx-to-pdf",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 2 more findings"
  },
- "devlinxu/zotero-doi-literature-enhancer": {
-  "grade": "B",
-  "slug": "zotero-doi-literature-enhancer",
-  "why": "it launches programs on your computer"
- },
  "Futuresxy/Zotero-MinerU-Translator": {
   "grade": "B",
   "slug": "zotero-mineru-translator",
@@ -7924,11 +7974,6 @@
   "slug": "nihongo-zotero",
   "why": "updates are set to come from an address someone else could control"
  },
- "Benature/zotero-plugin-generate-parent-item-by-ai": {
-  "grade": "A",
-  "slug": "zotero-plugin-generate-parent-item-by-ai",
-  "why": "every code check came out low"
- },
  "L-Molish/zotero-pdf2zh-codex": {
   "grade": "C",
   "slug": "zotero-pdf2zh-codex--l-molish",
@@ -7937,11 +7982,6 @@
  "y1-fan/Re-Kubikatia": {
   "grade": "A",
   "slug": "re-kubikatia",
-  "why": "every code check came out low"
- },
- "huawei-lin/zotero-readmark": {
-  "grade": "A",
-  "slug": "zotero-readmark",
   "why": "every code check came out low"
  },
  "hyfaust/zotero-roam": {
@@ -7969,6 +8009,11 @@
   "slug": "zot-link",
   "why": "it writes to Zotero's database directly"
  },
+ "gulubao/zotero-audiocpp-reader": {
+  "grade": "B",
+  "slug": "zotero-audiocpp-reader",
+  "why": "it hands your data to a program on this computer; we can't check where it goes from there"
+ },
  "MagicDakeAI/zotero-ai-reader": {
   "grade": "A",
   "slug": "zotero-ai-reader",
@@ -7978,6 +8023,11 @@
   "grade": "A",
   "slug": "zotero-annot-copy",
   "why": "every code check came out low"
+ },
+ "waingram/Zotero-Metadata-Scraper": {
+  "grade": "B",
+  "slug": "zotero-metadata-scraper--waingram",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "ubombar/zotero-obsidian-plugin": {
   "grade": "B",
@@ -8003,6 +8053,11 @@
   "grade": "A",
   "slug": "zoteroread1-3",
   "why": "every code check came out low"
+ },
+ "Inscripti0n/zotero-doubao-reader": {
+  "grade": "B",
+  "slug": "zotero-doubao-reader",
+  "why": "it launches programs on your computer"
  },
  "relativity143/paperbridge-zotero": {
   "grade": "A",
@@ -8054,6 +8109,11 @@
   "slug": "dsh-bridge",
   "why": "it launches programs on your computer"
  },
+ "limbo1996/zotero-figure-pin": {
+  "grade": "A",
+  "slug": "zotero-figure-pin",
+  "why": "every code check came out low"
+ },
  "Cedar-wood/formula-forge": {
   "grade": "B",
   "slug": "formula-forge",
@@ -8078,6 +8138,11 @@
   "grade": "B",
   "slug": "zotero-map-papers",
   "why": "updates are set to come from an address someone else could control"
+ },
+ "yaojie-shen/zotero-obsidian-live-note": {
+  "grade": "–",
+  "slug": "zotero-obsidian-live-note",
+  "why": "we're still checking where its network code sends data"
  },
  "guoduan3727-alt/zotero-obsidian-scholar-bridge": {
   "grade": "A",
@@ -8109,6 +8174,11 @@
   "slug": "paperbridge-zotero--sswaccount",
   "why": "every code check came out low"
  },
+ "FlaxXTT/PDF-Translator-macOS": {
+  "grade": "–",
+  "slug": "pdf-translator-macos",
+  "why": "we're still checking where its network code sends data"
+ },
  "fxz729/zotero-pdf2zh-easy": {
   "grade": "C",
   "slug": "zotero-pdf2zh-easy",
@@ -8117,6 +8187,11 @@
  "BjarniFreyr/zotero-qda-codes": {
   "grade": "A",
   "slug": "zotero-qda-codes",
+  "why": "every code check came out low"
+ },
+ "NatumeMituan/zotero-reader-forward": {
+  "grade": "A",
+  "slug": "zotero-reader-forward",
   "why": "every code check came out low"
  },
  "jieyi9538-dot/zotero-snapshot2pdf": {
@@ -8139,16 +8214,6 @@
   "slug": "zotero-yorklib-exporter",
   "why": "every code check came out low"
  },
- "ElZaWarudo/ZFiler": {
-  "grade": "A",
-  "slug": "zfiler",
-  "why": "every code check came out low"
- },
- "gulubao/zotero-audiocpp-reader": {
-  "grade": "B",
-  "slug": "zotero-audiocpp-reader",
-  "why": "it hands your data to a program on this computer; we can't check where it goes from there"
- },
  "Hlx0509/zotero-bilingual-translator": {
   "grade": "A",
   "slug": "zotero-bilingual-translator",
@@ -8168,11 +8233,6 @@
   "grade": "A",
   "slug": "zotero-md-annotations",
   "why": "every code check came out low"
- },
- "waingram/Zotero-Metadata-Scraper": {
-  "grade": "B",
-  "slug": "zotero-metadata-scraper--waingram",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "K-An23/zotero-paper-reader": {
   "grade": "B",
@@ -8194,10 +8254,10 @@
   "slug": "zotero-to-notebooklm",
   "why": "it launches programs on your computer"
  },
- "solivayne/ZoteroDict": {
-  "grade": "A",
-  "slug": "zoterodict",
-  "why": "every code check came out low"
+ "HocfaiSun/Local-Translation-For-Zotero": {
+  "grade": "B",
+  "slug": "local-translation-for-zotero",
+  "why": "it launches programs on your computer, and 1 more finding"
  },
  "LoyWeiWin/Plugin_Zotero_Zotfile": {
   "grade": "C",
@@ -8208,11 +8268,6 @@
   "grade": "A",
   "slug": "zotodo--kiastien",
   "why": "every code check came out low"
- },
- "Inscripti0n/zotero-doubao-reader": {
-  "grade": "B",
-  "slug": "zotero-doubao-reader",
-  "why": "it launches programs on your computer"
  },
  "N1116839/scu-apa7": {
   "grade": "A",
@@ -8264,11 +8319,6 @@
   "slug": "zotero-deepseek-web-translate",
   "why": "every code check came out low"
  },
- "utsmok/endnote-date-fixer": {
-  "grade": "A",
-  "slug": "endnote-date-fixer",
-  "why": "every code check came out low"
- },
  "mspet1995/EvidenceGuide": {
   "grade": "A",
   "slug": "evidenceguide",
@@ -8279,14 +8329,14 @@
   "slug": "zotero-fields-search-replace",
   "why": "every code check came out low"
  },
- "limbo1996/zotero-figure-pin": {
-  "grade": "A",
-  "slug": "zotero-figure-pin",
-  "why": "every code check came out low"
- },
  "pcbraemer/zotero-github-pdfs": {
   "grade": "A",
   "slug": "zotero-github-pdfs",
+  "why": "every code check came out low"
+ },
+ "EliorFoy/hide-annotations": {
+  "grade": "A",
+  "slug": "hide-annotations",
   "why": "every code check came out low"
  },
  "dragonlau0924/zotero-hover-bars": {
@@ -8308,16 +8358,6 @@
   "grade": "A",
   "slug": "zotero-metadados-do-texto",
   "why": "every code check came out low"
- },
- "yaojie-shen/zotero-obsidian-live-note": {
-  "grade": "–",
-  "slug": "zotero-obsidian-live-note",
-  "why": "we're still checking where its network code sends data"
- },
- "FlaxXTT/PDF-Translator-macOS": {
-  "grade": "–",
-  "slug": "pdf-translator-macos",
-  "why": "we're still checking where its network code sends data"
  },
  "XIA-YH/zotero-reference-additions-stats": {
   "grade": "A",
@@ -8434,6 +8474,11 @@
   "slug": "zotero-reading-progress",
   "why": "every code check came out low"
  },
+ "SakuraLoveForever/zotero-immersive-pdf": {
+  "grade": "A",
+  "slug": "zotero-immersive-pdf",
+  "why": "every code check came out low"
+ },
  "hudiaoche/zotero-page-organizer": {
   "grade": "B",
   "slug": "zotero-page-organizer",
@@ -8479,11 +8524,6 @@
   "slug": "feedrank-for-zotero",
   "why": "every code check came out low"
  },
- "EliorFoy/hide-annotations": {
-  "grade": "A",
-  "slug": "hide-annotations",
-  "why": "every code check came out low"
- },
  "Ta-Gu/zotero-plugin-hover-translation": {
   "grade": "B",
   "slug": "zotero-plugin-hover-translation",
@@ -8522,11 +8562,6 @@
  "YangJay2004/zotero-paper-markdown": {
   "grade": "A",
   "slug": "zotero-paper-markdown",
-  "why": "every code check came out low"
- },
- "NatumeMituan/zotero-reader-forward": {
-  "grade": "A",
-  "slug": "zotero-reader-forward",
   "why": "every code check came out low"
  },
  "gaute-dot/zotero_readingtime": {
@@ -8624,10 +8659,10 @@
   "slug": "zotero-translate--jerrysun-yong",
   "why": "it hands your data to a program on this computer; we can't check where it goes from there"
  },
- "HocfaiSun/Local-Translation-For-Zotero": {
-  "grade": "B",
-  "slug": "local-translation-for-zotero",
-  "why": "it launches programs on your computer, and 1 more finding"
+ "yanfeifan723/zotero-zotskim": {
+  "grade": "A",
+  "slug": "zotero-zotskim",
+  "why": "every code check came out low"
  },
  "LoyWeiWin/Plugin_Zotero_ZotTagClear": {
   "grade": "A",
@@ -8643,11 +8678,6 @@
   "grade": "B",
   "slug": "zotero-literature-bridge",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
- },
- "SakuraLoveForever/zotero-immersive-pdf": {
-  "grade": "A",
-  "slug": "zotero-immersive-pdf",
-  "why": "every code check came out low"
  },
  "jackdhch/zotero-research-companion": {
   "grade": "A",
@@ -8698,11 +8728,6 @@
   "grade": "A",
   "slug": "collectioncitationtracker",
   "why": "every code check came out low"
- },
- "haitaibaobaobao-sketch/zotero-doi-batch": {
-  "grade": "C",
-  "slug": "zotero-doi-batch",
-  "why": "any website you visit can change your library through it"
  },
  "lineex/zotero-fmrs": {
   "grade": "B",
@@ -8809,10 +8834,10 @@
   "slug": "zotero-terminal",
   "why": "it launches programs on your computer"
  },
- "haitaibaobaobao-sketch/zotero-checkup": {
-  "grade": "B",
-  "slug": "zotero-checkup",
-  "why": "it changes settings in other programs or on your computer"
+ "hyper4saken/zotero-to-joplin": {
+  "grade": "A",
+  "slug": "zotero-to-joplin",
+  "why": "every code check came out low"
  },
  "crtwmv2f9v-spec/zotero-si-downloader": {
   "grade": "B",
@@ -8824,11 +8849,6 @@
   "slug": "zotero2readwise",
   "why": "every code check came out low"
  },
- "yanfeifan723/zotero-zotskim": {
-  "grade": "A",
-  "slug": "zotero-zotskim",
-  "why": "every code check came out low"
- },
  "justaLoli/zotero-collection-cleaner": {
   "grade": "A",
   "slug": "zotero-collection-cleaner",
@@ -8837,11 +8857,6 @@
  "zqh666666666/paper-lens-zotero": {
   "grade": "A",
   "slug": "paper-lens-zotero",
-  "why": "every code check came out low"
- },
- "haitaibaobaobao-sketch/zotero-migrate-helper": {
-  "grade": "A",
-  "slug": "zotero-migrate-helper",
   "why": "every code check came out low"
  },
  "giaogiaogiaoluan/zhiyi-pdf": {
@@ -8889,6 +8904,11 @@
   "slug": "zotero-hanja-readings",
   "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
+ "HooBea/HBTrans": {
+  "grade": "B",
+  "slug": "hbtrans",
+  "why": "updates are set to come from an address someone else could control, and 1 more finding"
+ },
  "Reynelgoogle/zotero-refimport": {
   "grade": "A",
   "slug": "zotero-refimport",
@@ -8932,6 +8952,11 @@
  "adamsghaier/zotero-open-in-obsidian": {
   "grade": "A",
   "slug": "zotero-open-in-obsidian",
+  "why": "every code check came out low"
+ },
+ "Sycml/zotero-ccf": {
+  "grade": "A",
+  "slug": "zotero-ccf",
   "why": "every code check came out low"
  },
  "AstralScarsMoonshadow/zotero-paper-mind": {
@@ -8999,11 +9024,6 @@
   "slug": "zotero-biblio-html",
   "why": "every code check came out low"
  },
- "sorinhostiuc/zotero-instant-cite": {
-  "grade": "B",
-  "slug": "zotero-instant-cite",
-  "why": "it contacts servers we couldn't identify: catalog.bcub.ro and legis.medleg.ro, and 2 more findings"
- },
  "Raymonsc/zotero-local-backup": {
   "grade": "B",
   "slug": "zotero-local-backup",
@@ -9019,6 +9039,11 @@
   "slug": "zotero-podcast",
   "why": "every code check came out low"
  },
+ "loveychen/zotero-smart-collections": {
+  "grade": "A",
+  "slug": "zotero-smart-collections",
+  "why": "every code check came out low"
+ },
  "MatteoLiu-code/zotero-title-wrap": {
   "grade": "A",
   "slug": "zotero-title-wrap",
@@ -9032,6 +9057,11 @@
  "18126295767-cell/zotero-review-reminder": {
   "grade": "A",
   "slug": "zotero-review-reminder",
+  "why": "every code check came out low"
+ },
+ "fisheryounggod/Zotero-Note-Plus": {
+  "grade": "A",
+  "slug": "zotero-note-plus",
   "why": "every code check came out low"
  },
  "LoyWeiWin/Plugin_Zotero_Zotfield": {
@@ -9094,10 +9124,10 @@
   "slug": "douban-to-zotero",
   "why": "updates are set to come from an address someone else could control"
  },
- "1583477320/dsh-zotero": {
+ "rayzyl/dsh-zotero": {
   "grade": "B",
-  "slug": "dsh-zotero",
-  "why": "its release file was replaced after publication, and 1 more finding"
+  "slug": "dsh-zotero--rayzyl",
+  "why": "updates are set to come from an address someone else could control, and 1 more finding"
  },
  "williamjasmine211-netizen/zotero-figure-peek": {
   "grade": "A",
@@ -9107,6 +9137,11 @@
  "SherlocKong/zotero-folder-sync": {
   "grade": "A",
   "slug": "zotero-folder-sync",
+  "why": "every code check came out low"
+ },
+ "Michael-Jinrong-Luo/ZoteroGroupTab": {
+  "grade": "A",
+  "slug": "zoterogrouptab",
   "why": "every code check came out low"
  },
  "myshevchuk/zotero-jcode": {
@@ -9209,6 +9244,11 @@
   "slug": "zotero-attachment-hub",
   "why": "every code check came out low"
  },
+ "niukai10/zotero-bibliolens": {
+  "grade": "B",
+  "slug": "zotero-bibliolens",
+  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
+ },
  "OK-Feng-hash/zotero-card-view": {
   "grade": "A",
   "slug": "zotero-card-view",
@@ -9242,11 +9282,6 @@
  "shenghuang-123/zotero-table-reader": {
   "grade": "A",
   "slug": "zotero-table-reader",
-  "why": "every code check came out low"
- },
- "hyper4saken/zotero-to-joplin": {
-  "grade": "A",
-  "slug": "zotero-to-joplin",
   "why": "every code check came out low"
  },
  "mrcsvg/zotero-triage": {
@@ -9398,11 +9433,6 @@
   "grade": "A",
   "slug": "zotero-autonote",
   "why": "every code check came out low"
- },
- "niukai10/zotero-bibliolens": {
-  "grade": "B",
-  "slug": "zotero-bibliolens",
-  "why": "a zotero:// link (a web page can open one) can make it install add-ons without asking you (from zotero-plugin-toolkit), and 1 more finding"
  },
  "ahzs645/zotero-cite-gen": {
   "grade": "B",
@@ -9579,11 +9609,6 @@
   "slug": "zotero-sjr-rankings--mrsaneapps",
   "why": "every code check came out low"
  },
- "fisheryounggod/Zotero-Note-Plus": {
-  "grade": "A",
-  "slug": "zotero-note-plus",
-  "why": "every code check came out low"
- },
  "owen-min/zotero-zotmirror": {
   "grade": "A",
   "slug": "zotero-zotmirror",
@@ -9644,11 +9669,6 @@
   "slug": "zotero-pdf-shortcut",
   "why": "it launches programs on your computer"
  },
- "HooBea/HBTrans": {
-  "grade": "B",
-  "slug": "hbtrans",
-  "why": "updates are set to come from an address someone else could control, and 1 more finding"
- },
  "hugogene/intra-collection-invert-selection": {
   "grade": "A",
   "slug": "intra-collection-invert-selection",
@@ -9663,6 +9683,11 @@
   "grade": "A",
   "slug": "zotero-margine-notes",
   "why": "every code check came out low"
+ },
+ "alexanderjfink/zotero-voice-annotator": {
+  "grade": "B",
+  "slug": "zotero-voice-annotator",
+  "why": "it uses the network; we couldn't tell where, and 1 more finding"
  },
  "PanamaHitek/Zotero-Metadata-Reload": {
   "grade": "A",
@@ -9682,6 +9707,11 @@
  "songzc21-max/zotero-saved-search-tree": {
   "grade": "A",
   "slug": "zotero-saved-search-tree",
+  "why": "every code check came out low"
+ },
+ "AiMl-hub/smart-skim-zotero-plugin": {
+  "grade": "A",
+  "slug": "smart-skim-zotero-plugin",
   "why": "every code check came out low"
  },
  "D2Simon/SortZotero": {
@@ -9764,10 +9794,10 @@
   "slug": "latest-pdf-first",
   "why": "every code check came out low"
  },
- "alexanderjfink/zotero-voice-annotator": {
-  "grade": "B",
-  "slug": "zotero-voice-annotator",
-  "why": "it uses the network; we couldn't tell where, and 1 more finding"
+ "afterfinitude/zotero-parentify": {
+  "grade": "A",
+  "slug": "zotero-parentify",
+  "why": "every code check came out low"
  },
  "Santuzius/zotero-reload-button": {
   "grade": "A",
@@ -9824,16 +9854,6 @@
   "slug": "notebooklm-zotero-deeplink",
   "why": "every code check came out low"
  },
- "Sycml/zotero-ccf": {
-  "grade": "A",
-  "slug": "zotero-ccf",
-  "why": "every code check came out low"
- },
- "afterfinitude/zotero-parentify": {
-  "grade": "A",
-  "slug": "zotero-parentify",
-  "why": "every code check came out low"
- },
  "Chaibot97/zhoutero": {
   "grade": "B",
   "slug": "zhoutero",
@@ -9867,11 +9887,6 @@
  "rschiewer/zotero-margin-notes": {
   "grade": "A",
   "slug": "zotero-margin-notes--rschiewer",
-  "why": "every code check came out low"
- },
- "AiMl-hub/smart-skim-zotero-plugin": {
-  "grade": "A",
-  "slug": "smart-skim-zotero-plugin",
   "why": "every code check came out low"
  },
  "Royi6/zotero-obsidian-to-sci": {
