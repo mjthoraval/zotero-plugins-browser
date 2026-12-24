@@ -59,10 +59,6 @@
   "open": 1,
   "closed": 0
  },
- "1583477320/dsh-zotero": {
-  "open": 0,
-  "closed": 0
- },
  "1654842532/zotero-ai-assistant": {
   "open": 1,
   "closed": 0
@@ -865,7 +861,7 @@
   "closed": 0
  },
  "FluentRead/FluentRead": {
-  "open": 18,
+  "open": 19,
   "closed": 378
  },
  "Foolish-Han/ContextReader": {
@@ -1706,6 +1702,10 @@
   "closed": 2
  },
  "Mengzeovo/zotero-agent-bridge": {
+  "open": 0,
+  "closed": 0
+ },
+ "Michael-Jinrong-Luo/ZoteroGroupTab": {
   "open": 0,
   "closed": 0
  },
@@ -4511,6 +4511,10 @@
   "open": 0,
   "closed": 0
  },
+ "holamochi/ReaderKit": {
+  "open": 0,
+  "closed": 0
+ },
  "holly1226/zotero-venue-tagger": {
   "open": 0,
   "closed": 0
@@ -4732,8 +4736,8 @@
   "closed": 52
  },
  "introfini/mcp-server-zotero-dev": {
-  "open": 9,
-  "closed": 13
+  "open": 6,
+  "closed": 16
  },
  "ipconfig2023/zotero-elsevier-pdf-helper": {
   "open": 0,
@@ -4819,8 +4823,8 @@
   "closed": 0
  },
  "janbaykara/zotero-syllabus": {
-  "open": 5,
-  "closed": 30
+  "open": 2,
+  "closed": 33
  },
  "janbaykara/zotero-youtube-transcripts": {
   "open": 2,
@@ -5067,8 +5071,8 @@
   "closed": 4
  },
  "justinribeiro/zotero-google-scholar-citation-count": {
-  "open": 18,
-  "closed": 36
+  "open": 16,
+  "closed": 38
  },
  "jwd12138/paper-connect-updates": {
   "disabled": true
@@ -5594,6 +5598,10 @@
   "open": 0,
   "closed": 0
  },
+ "loveychen/zotero-smart-collections": {
+  "open": 0,
+  "closed": 0
+ },
  "lricher7329/zotero-mcp-claude-code": {
   "open": 1,
   "closed": 1
@@ -6079,7 +6087,7 @@
   "closed": 0
  },
  "pasiooooo/zotero-quickSwitcher": {
-  "open": 0,
+  "open": 1,
   "closed": 0
  },
  "pasiooooo/zotero-suppl": {
@@ -6298,6 +6306,10 @@
  },
  "raykr/better-sync": {
   "open": 1,
+  "closed": 0
+ },
+ "rayzyl/dsh-zotero": {
+  "open": 0,
   "closed": 0
  },
  "rbialoz/ZotReKey": {
@@ -7221,7 +7233,7 @@
   "closed": 0
  },
  "wdcpclover/ai4paper": {
-  "open": 3,
+  "open": 4,
   "closed": 26
  },
  "weilr/zotero-scholium": {
