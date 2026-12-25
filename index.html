@@ -1040,15 +1040,21 @@ function escapeHtml(s) {
 // `windingwind` when the two coincide. The name is the one the plugin declares,
 // else the GitHub display name, so a repo with no readable author keeps a real
 // name (ZotFile, whose only record is a legacy install.rdf). The username stays
-// in sight because a declared name can be wrong (a template's author left in).
-// The tooltip is the display name, when not on the line.
+// in sight because a declared name can be wrong. The author of the template most
+// plugins start from, declared in someone else's repo, is the template's line left
+// in: it goes to the tooltip, and the line is the one of a repo that declares none.
+// The tooltip is otherwise the display name, when not on the line.
+const TEMPLATE_AUTHOR = "windingwind";
 function authorLine(p) {
   const owner = (p.repo || "").split("/")[0];
   const display = p.author?.name || "";
-  const name = state.authors[p.repo] || display;
   const same = (a, b) => a.toLowerCase() === b.toLowerCase();
+  const declared = state.authors[p.repo] || "";
+  const left = !!owner && same(declared, TEMPLATE_AUTHOR) && !same(owner, TEMPLATE_AUTHOR);
+  const shown = left && same(display, TEMPLATE_AUTHOR) ? "" : display;
+  const name = left ? shown : declared || display;
   const author = !name || !owner || same(name, owner) ? name || owner : `${name} [${owner}]`;
-  const authorTip = display && !same(display, name) && !same(display, owner)
+  const authorTip = left ? `Its files name ${declared} as the author` : display && !same(display, name) && !same(display, owner)
     ? `GitHub profile: ${display}` : "";
   return { author, authorTip };
 }

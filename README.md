@@ -12,7 +12,7 @@ A few plugins too new for either list are added by hand (`own_list.json`); such 
 
 Mirrors the Zotero Addons list view (minus the local-install columns):
 
-- Name and author, as `Name [username]`: the name the plugin declares in its `manifest.json` or `package.json` (from `authors.json`, refreshed by a scheduled job, without downloading any XPI) or else the GitHub display name, then the GitHub username when the two differ
+- Name and author, as `Name [username]`: the name the plugin declares in its `manifest.json` or `package.json` (from `authors.json`, refreshed by a scheduled job, without downloading any XPI) or else the GitHub display name, then the GitHub username when the two differ. When someone else's repo still declares windingwind, the author of the plugin template most plugins start from, that name is in the tooltip only
 - Description
 - ★ stars
 - Issues (open / closed, pull requests excluded) and the date of the first GitHub release (from `issues.json` and `first_release.json`, refreshed by scheduled jobs, which also run one after the other right after the Atlas job, so a plugin it newly lists gets them at once); a plugin listed since their last run is looked up by the page from GitHub's API, a few per visit, and its tooltip says it was fetched live
