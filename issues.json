@@ -426,10 +426,6 @@
   "open": 0,
   "closed": 0
  },
- "BjarniFreyr/zotero-qda-codes": {
-  "open": 0,
-  "closed": 0
- },
  "BlueBlueKitty/zotero-ainote": {
   "open": 1,
   "closed": 3
@@ -709,7 +705,7 @@
   "closed": 11
  },
  "Dominic-DallOsto/zotero-custom-item-fields": {
-  "open": 1,
+  "open": 2,
   "closed": 6
  },
  "Dominic-DallOsto/zotero-pin-items": {
@@ -2846,7 +2842,19 @@
   "open": 0,
   "closed": 0
  },
+ "Yann10369/zotero-dual-reader": {
+  "open": 0,
+  "closed": 0
+ },
+ "Yann10369/zotero-pdf-focus": {
+  "open": 0,
+  "closed": 0
+ },
  "Yann10369/zotero-toc-preview": {
+  "open": 0,
+  "closed": 0
+ },
+ "Yann10369/zotero-watch-folder-selective": {
   "open": 0,
   "closed": 0
  },
@@ -2966,10 +2974,6 @@
   "open": 2,
   "closed": 0
  },
- "ZhangHangjia/zotero-note-preview-column": {
-  "open": 0,
-  "closed": 0
- },
  "ZhangLinqi-07/zotero-pdf2zh-body-only": {
   "open": 0,
   "closed": 0
@@ -2995,6 +2999,10 @@
   "closed": 0
  },
  "ZhidongMiao/zotero-split-viewer": {
+  "open": 0,
+  "closed": 0
+ },
+ "ZhjjZZ/zotero-note-preview-column": {
   "open": 0,
   "closed": 0
  },
@@ -4359,10 +4367,6 @@
   "open": 1,
   "closed": 0
  },
- "groele/Zotero-MindFlow": {
-  "open": 1,
-  "closed": 0
- },
  "groele/Zotero-PaperFlow": {
   "open": 0,
   "closed": 0
@@ -4384,6 +4388,10 @@
   "closed": 0
  },
  "gshaikovski/zotero-quick-switcher": {
+  "open": 0,
+  "closed": 0
+ },
+ "gsteiners/zotero-qda-codes": {
   "open": 0,
   "closed": 0
  },
@@ -4764,7 +4772,7 @@
   "closed": 52
  },
  "introfini/mcp-server-zotero-dev": {
-  "open": 6,
+  "open": 7,
   "closed": 16
  },
  "ipconfig2023/zotero-elsevier-pdf-helper": {
@@ -6118,6 +6126,10 @@
   "open": 0,
   "closed": 0
  },
+ "pasiooooo/zotero-echoRead": {
+  "open": 0,
+  "closed": 0
+ },
  "pasiooooo/zotero-quickSwitcher": {
   "open": 0,
   "closed": 1
@@ -6373,7 +6385,7 @@
   "closed": 0
  },
  "reginalluna/zotero-doi-manager": {
-  "open": 1,
+  "open": 2,
   "closed": 1
  },
  "reginalluna/zotero-pdf-translate": {
@@ -7269,8 +7281,8 @@
   "closed": 0
  },
  "wdcpclover/ai4paper": {
-  "open": 12,
-  "closed": 26
+  "open": 8,
+  "closed": 30
  },
  "weilr/zotero-scholium": {
   "open": 0,
@@ -7345,7 +7357,7 @@
   "closed": 243
  },
  "windingwind/zotero-better-notes": {
-  "open": 1,
+  "open": 2,
   "closed": 963
  },
  "windingwind/zotero-pdf-preview": {
@@ -7353,8 +7365,8 @@
   "closed": 88
  },
  "windingwind/zotero-pdf-translate": {
-  "open": 11,
-  "closed": 1087
+  "open": 10,
+  "closed": 1088
  },
  "windingwind/zotero-plugin-template": {
   "open": 4,
