@@ -72,8 +72,8 @@
   "closed": 0
  },
  "1ywan/zotero-odh": {
-  "open": 2,
-  "closed": 9
+  "open": 1,
+  "closed": 10
  },
  "224-name/zotero-deepseek-web-translate": {
   "open": 0,
@@ -267,8 +267,8 @@
   "closed": 0
  },
  "Alphainfix/AlphainZ": {
-  "open": 2,
-  "closed": 1
+  "open": 0,
+  "closed": 3
  },
  "Amogh-Joshi/zotero-rsvp": {
   "open": 2,
@@ -857,8 +857,8 @@
   "closed": 0
  },
  "FluentRead/FluentRead": {
-  "open": 22,
-  "closed": 378
+  "open": 19,
+  "closed": 382
  },
  "Foolish-Han/ContextReader": {
   "open": 0,
@@ -1484,7 +1484,7 @@
   "closed": 0
  },
  "LightWindW/zotero-better-vertical-tabs": {
-  "open": 0,
+  "open": 1,
   "closed": 6
  },
  "LilyKun064/Autotag_zotero_plugin": {
@@ -1614,8 +1614,8 @@
   "closed": 0
  },
  "Lyz-623/ZotAssets": {
-  "open": 2,
-  "closed": 0
+  "open": 1,
+  "closed": 1
  },
  "MARS-ROBOTICS-star/Local-Immersive-Translate": {
   "open": 0,
@@ -1793,8 +1793,8 @@
   "closed": 0
  },
  "MuiseDestiny/zotero-attanger": {
-  "open": 1,
-  "closed": 256
+  "open": 0,
+  "closed": 257
  },
  "MuiseDestiny/zotero-citation": {
   "open": 63,
@@ -1817,8 +1817,8 @@
   "closed": 155
  },
  "MuiseDestiny/zotero-style": {
-  "open": 2,
-  "closed": 1307
+  "open": 1,
+  "closed": 1309
  },
  "MuxiZhaoyang/zotero-colorful-tags": {
   "open": 0,
@@ -1865,7 +1865,7 @@
   "closed": 0
  },
  "NebulaRaven/zotero-refolio": {
-  "open": 0,
+  "open": 1,
   "closed": 1
  },
  "Nemo4110/zotwiki-releases": {
@@ -2529,8 +2529,8 @@
   "closed": 0
  },
  "TomYU2023/Zone": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "Tsai-ky/zoterochat": {
   "open": 0,
@@ -2552,8 +2552,8 @@
   "disabled": true
  },
  "Ueky2000/zotero-tab-manager": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "UniTian/zotero-feed-management": {
   "open": 0,
@@ -3027,11 +3027,11 @@
   "closed": 0
  },
  "Zonezzc/zotero-xmnote": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "ZorroStardust/zotero-vim-plus": {
-  "open": 1,
+  "open": 3,
   "closed": 11
  },
  "Zotero-Cat/Zotero-Cat": {
@@ -3183,8 +3183,8 @@
   "closed": 0
  },
  "alexanderjfink/zotero-vim": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "alexanderjfink/zotero-voice-annotator": {
   "open": 0,
@@ -3694,7 +3694,7 @@
  },
  "cnzotero/zotero-community": {
   "open": 0,
-  "closed": 7
+  "closed": 8
  },
  "cnzotero/zotero-plugin-market": {
   "open": 0,
@@ -4072,8 +4072,8 @@
   "closed": 5
  },
  "etShaw-zh/zotracer": {
-  "open": 6,
-  "closed": 19
+  "open": 1,
+  "closed": 24
  },
  "ethanwillis/zotero-scihub": {
   "open": 23,
@@ -4272,7 +4272,7 @@
   "closed": 0
  },
  "gaviiiinnnn/zotero-settings-sync": {
-  "open": 4,
+  "open": 5,
   "closed": 3
  },
  "gchapron/ZoteroMultipleLibraries": {
@@ -6016,7 +6016,7 @@
   "closed": 0
  },
  "nutstore/zotero-plugin-nutstore": {
-  "open": 4,
+  "open": 5,
   "closed": 4
  },
  "nyaru177/ccf-for-zotero": {
@@ -6404,7 +6404,7 @@
   "closed": 3
  },
  "retorquere/zotero-better-bibtex": {
-  "open": 46,
+  "open": 47,
   "closed": 2564
  },
  "retorquere/zotero-date-from-last-modified": {
@@ -6774,8 +6774,8 @@
   "closed": 0
  },
  "soheilsa-dev/byline-finder": {
-  "open": 2,
-  "closed": 0
+  "open": 1,
+  "closed": 1
  },
  "solitern/zotero-inbox-organizer": {
   "open": 0,
@@ -6945,7 +6945,7 @@
   "closed": 51
  },
  "syt2/zotero-scipdf": {
-  "open": 19,
+  "open": 20,
   "closed": 13
  },
  "tabris-trees/zotero-plugin-dropdown": {
@@ -7281,8 +7281,8 @@
   "closed": 0
  },
  "wdcpclover/ai4paper": {
-  "open": 8,
-  "closed": 30
+  "open": 4,
+  "closed": 35
  },
  "weilr/zotero-scholium": {
   "open": 0,
@@ -7357,7 +7357,7 @@
   "closed": 243
  },
  "windingwind/zotero-better-notes": {
-  "open": 2,
+  "open": 3,
   "closed": 963
  },
  "windingwind/zotero-pdf-preview": {
@@ -7370,7 +7370,7 @@
  },
  "windingwind/zotero-plugin-template": {
   "open": 4,
-  "closed": 58
+  "closed": 59
  },
  "windingwind/zotero-spotlight-search": {
   "open": 1,
@@ -7567,8 +7567,8 @@
   "closed": 19
  },
  "xujialiu/Zotero-OpenReader": {
-  "open": 23,
-  "closed": 480
+  "open": 0,
+  "closed": 508
  },
  "xutaoya/paper-mind": {
   "open": 0,
