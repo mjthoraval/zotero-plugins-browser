@@ -582,10 +582,6 @@
   "open": 59,
   "closed": 43
  },
- "Chengyue-Lu/literature-mind": {
-  "open": 0,
-  "closed": 0
- },
  "Chennono/focus-reader": {
   "open": 0,
   "closed": 0
@@ -2701,8 +2697,8 @@
   "closed": 0
  },
  "Twchiw/zotero-aiuto": {
-  "open": 1,
-  "closed": 4
+  "open": 0,
+  "closed": 5
  },
  "UB-Mannheim/zotero-ocr": {
   "open": 7,
@@ -3618,7 +3614,7 @@
   "closed": 0
  },
  "berlinstold/euro-office-zotero-plugin": {
-  "open": 3,
+  "open": 4,
   "closed": 2
  },
  "binbinsh/zotero-easytrans": {
@@ -3830,6 +3826,10 @@
   "closed": 0
  },
  "chengcheng-cx/obsidian-zotero-vault-bridge": {
+  "open": 0,
+  "closed": 0
+ },
+ "chengcli/fridica-scholar": {
   "open": 0,
   "closed": 0
  },
@@ -6465,8 +6465,8 @@
   "closed": 0
  },
  "phdemotions/zotero-citegeist": {
-  "open": 13,
-  "closed": 6
+  "open": 12,
+  "closed": 7
  },
  "phobrla/wikipedia-to-zotero": {
   "open": 0,
@@ -7311,15 +7311,15 @@
   "open": 0,
   "closed": 0
  },
- "theochass/ZotEpub": {
+ "theogonie/ZotEpub": {
   "open": 0,
   "closed": 0
  },
- "theochass/ZotNV": {
+ "theogonie/ZotNV": {
   "open": 0,
   "closed": 0
  },
- "theochass/ZotVocab": {
+ "theogonie/ZotVocab": {
   "open": 0,
   "closed": 0
  },
@@ -7559,7 +7559,7 @@
   "open": 8,
   "closed": 18
  },
- "wangshang-one/zotero-citation-tracker": {
+ "wangshang-one/zotero-craft": {
   "disabled": true
  },
  "wangzikai01/zotero-row-colors": {
@@ -7989,8 +7989,8 @@
   "closed": 0
  },
  "yilewang/llm-for-zotero": {
-  "open": 191,
-  "closed": 243
+  "open": 190,
+  "closed": 244
  },
  "yimmy23/zotero-refs": {
   "open": 0,
