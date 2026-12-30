@@ -996,10 +996,6 @@
   "open": 0,
   "closed": 0
  },
- "Geezer565/zotero-paperdesk": {
-  "open": 0,
-  "closed": 0
- },
  "GenePad/wps-citation": {
   "open": 0,
   "closed": 0
@@ -2531,6 +2527,10 @@
   "open": 0,
   "closed": 0
  },
+ "StarryMilkyway/zotero-duidu": {
+  "open": 0,
+  "closed": 0
+ },
  "Steven04hub/zotero-explain": {
   "open": 0,
   "closed": 0
@@ -2645,10 +2645,6 @@
   "closed": 0
  },
  "TheCiteShop/the-cite-shop-client-sync": {
-  "open": 0,
-  "closed": 0
- },
- "TheGadflyAndMontalleni/Zotero_download_from_scihub": {
   "open": 0,
   "closed": 0
  },
@@ -3896,6 +3892,10 @@
   "open": 1,
   "closed": 1
  },
+ "cognomicslab/CereLocus": {
+  "open": 0,
+  "closed": 0
+ },
  "colin4k/renota-zotero": {
   "open": 0,
   "closed": 0
@@ -4678,6 +4678,10 @@
   "open": 1,
   "closed": 0
  },
+ "harper-zh/semantic-reading": {
+  "open": 0,
+  "closed": 0
+ },
  "harrywang/zotero-attachments-markdown": {
   "open": 0,
   "closed": 0
@@ -5314,8 +5318,8 @@
   "closed": 0
  },
  "julianschelb/zotero-citation-graph": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "julyseaweed/adhd-reader-zotero": {
   "open": 1,
@@ -5671,8 +5675,8 @@
   "closed": 0
  },
  "lemos1235/zotero-putongdoc": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "lenbour1/zotero-gpt-pro": {
   "open": 1,
@@ -5706,7 +5710,7 @@
   "open": 1,
   "closed": 0
  },
- "lgxyc/zotero-citation-graph": {
+ "lgxyc/zotero-research-workspace": {
   "open": 0,
   "closed": 0
  },
@@ -6658,10 +6662,6 @@
  "reginalluna/zotero-pdf-translate": {
   "disabled": true
  },
- "reginalluna/zotero-reading-tracker": {
-  "open": 1,
-  "closed": 0
- },
  "relativity143/paperbridge-zotero": {
   "open": 0,
   "closed": 0
@@ -6712,6 +6712,10 @@
  },
  "rikochyou/zotero-smart-clipboard-import": {
   "open": 2,
+  "closed": 0
+ },
+ "rimeiro/Zotero_download_from_scihub": {
+  "open": 0,
   "closed": 0
  },
  "rischconsulting/citation-phoenix": {
@@ -7077,10 +7081,6 @@
   "closed": 0
  },
  "songzc21-max/zotero-saved-search-tree": {
-  "open": 0,
-  "closed": 0
- },
- "sonia1maslova/3D-brain": {
   "open": 0,
   "closed": 0
  },
@@ -7885,7 +7885,7 @@
   "closed": 20
  },
  "xujialiu/Zotero-OpenReader": {
-  "open": 0,
+  "open": 1,
   "closed": 641
  },
  "xutaoya/paper-mind": {
