@@ -1132,6 +1132,10 @@
   "open": 0,
   "closed": 0
  },
+ "HaoshuaiXu/zotero-tag-manager": {
+  "open": 0,
+  "closed": 0
+ },
  "HappyAny/zotero-mupdf-engine": {
   "open": 0,
   "closed": 0
@@ -2579,6 +2583,10 @@
   "open": 0,
   "closed": 0
  },
+ "T2ccc/zotero-everything-pdf": {
+  "open": 0,
+  "closed": 0
+ },
  "TCXM/llm-for-zotero-ui": {
   "disabled": true
  },
@@ -2689,8 +2697,8 @@
   "closed": 0
  },
  "Twchiw/zotero-aiuto": {
-  "open": 22,
-  "closed": 17
+  "open": 21,
+  "closed": 18
  },
  "UB-Mannheim/zotero-ocr": {
   "open": 7,
@@ -3610,7 +3618,7 @@
   "closed": 0
  },
  "berlinstold/euro-office-zotero-plugin": {
-  "open": 6,
+  "open": 8,
   "closed": 2
  },
  "binbinsh/zotero-easytrans": {
@@ -4161,7 +4169,7 @@
  },
  "dzackgarza/zotero-local-write-api": {
   "open": 4,
-  "closed": 44
+  "closed": 45
  },
  "e1025/zotero_mistral_ocr": {
   "open": 0,
@@ -4430,6 +4438,10 @@
  "frostime/sy-f-misc": {
   "open": 6,
   "closed": 45
+ },
+ "fsi17/zotero-paper-ielts-reader": {
+  "open": 0,
+  "closed": 0
  },
  "fuchsi3010/zotero-selection-popup-on-alt": {
   "open": 0,
@@ -5402,10 +5414,6 @@
  },
  "kaifeng0922/zotero-linksync": {
   "open": 0,
-  "closed": 0
- },
- "kaiwen-wang/zotero-open-items-plugin": {
-  "open": 1,
   "closed": 0
  },
  "kali971/zotero-ai-bar-custom": {
@@ -6683,8 +6691,8 @@
   "closed": 3
  },
  "retorquere/zotero-better-bibtex": {
-  "open": 47,
-  "closed": 2564
+  "open": 46,
+  "closed": 2566
  },
  "retorquere/zotero-date-from-last-modified": {
   "open": 1,
@@ -6919,6 +6927,10 @@
   "closed": 0
  },
  "shamus-li/zotero-citation-cards": {
+  "open": 0,
+  "closed": 0
+ },
+ "shanbay/shanbay-translate": {
   "open": 0,
   "closed": 0
  },
@@ -7200,6 +7212,10 @@
   "closed": 0
  },
  "sumno-app/sumno-zotero": {
+  "open": 0,
+  "closed": 0
+ },
+ "superjackche/paper-autotranslate": {
   "open": 0,
   "closed": 0
  },
@@ -7898,7 +7914,7 @@
  },
  "xujialiu/Zotero-OpenReader": {
   "open": 0,
-  "closed": 652
+  "closed": 667
  },
  "xutaoya/paper-mind": {
   "open": 0,
