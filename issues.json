@@ -299,7 +299,7 @@
   "closed": 0
  },
  "AmirHPartovi/zotero-flow": {
-  "open": 8,
+  "open": 15,
   "closed": 35
  },
  "Amogh-Joshi/zotero-rsvp": {
@@ -1012,6 +1012,10 @@
   "open": 0,
   "closed": 0
  },
+ "GiorgiZanqaidze/zotero-text-box-helper": {
+  "open": 0,
+  "closed": 0
+ },
  "Golden-Pigeon/zotero-pdf-translate-plus-plus": {
   "open": 0,
   "closed": 0
@@ -1184,8 +1188,8 @@
   "closed": 0
  },
  "HocfaiSun/PaperDuet-Bridge-For-Zotero": {
-  "open": 1,
-  "closed": 0
+  "open": 0,
+  "closed": 1
  },
  "HooBea/HBTrans": {
   "open": 0,
@@ -3618,8 +3622,8 @@
   "closed": 0
  },
  "berlinstold/euro-office-zotero-plugin": {
-  "open": 8,
-  "closed": 3
+  "open": 7,
+  "closed": 4
  },
  "binbinsh/zotero-easytrans": {
   "open": 2,
@@ -5818,18 +5822,18 @@
   "open": 1,
   "closed": 0
  },
- "liuuang/citethefolder": {
+ "liuuang/Zotero_EnterToFinishComment": {
   "open": 0,
   "closed": 0
  },
- "liuuang/researchgraph-releases": {
+ "liuuang/Zotero_EvidenceGraph": {
   "disabled": true
  },
- "liuuang/zotero-enter-to-finish": {
+ "liuuang/Zotero_TabSplit": {
   "open": 0,
   "closed": 0
  },
- "liuuang/zotero-split": {
+ "liuuang/Zotero_Treemap": {
   "open": 0,
   "closed": 0
  },
@@ -6711,7 +6715,7 @@
   "closed": 22
  },
  "retorquere/zotero-pmcid-fetcher": {
-  "open": 1,
+  "open": 2,
   "closed": 17
  },
  "retorquere/zotero-storage-scanner": {
@@ -7347,6 +7351,10 @@
   "open": 0,
   "closed": 0
  },
+ "theogonie/ZotMots": {
+  "open": 0,
+  "closed": 0
+ },
  "theogonie/ZotNV": {
   "open": 0,
   "closed": 0
@@ -7472,6 +7480,10 @@
  },
  "utf8-coding/zotero-theme-switcher": {
   "open": 1,
+  "closed": 0
+ },
+ "utkucm/zotsort": {
+  "open": 0,
   "closed": 0
  },
  "utsmok/endnote-date-fixer": {
@@ -7914,15 +7926,15 @@
  },
  "xujialiu/Zotero-OpenReader": {
   "open": 0,
-  "closed": 671
+  "closed": 673
  },
  "xutaoya/paper-mind": {
   "open": 0,
   "closed": 0
  },
  "xzhang001/modern-zotero-themes": {
-  "open": 2,
-  "closed": 2
+  "open": 1,
+  "closed": 3
  },
  "y-0768/zotero-manuscript-grid": {
   "open": 0,
@@ -8021,7 +8033,7 @@
   "closed": 0
  },
  "yilewang/llm-for-zotero": {
-  "open": 193,
+  "open": 194,
   "closed": 244
  },
  "yimmy23/zotero-refs": {
