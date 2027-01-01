@@ -123,7 +123,7 @@
   "closed": 0
  },
  "54yyyu/zotero-mcp": {
-  "open": 56,
+  "open": 57,
   "closed": 342
  },
  "577glq/scholarlens": {
@@ -921,7 +921,7 @@
   "closed": 0
  },
  "FluentRead/FluentRead": {
-  "open": 17,
+  "open": 20,
   "closed": 393
  },
  "Foolish-Han/ContextReader": {
@@ -2280,7 +2280,7 @@
   "closed": 0
  },
  "RoadToDream/ZotMeta": {
-  "open": 6,
+  "open": 8,
   "closed": 15
  },
  "Robert-Stackflow/better-rss-for-zotero": {
@@ -2396,7 +2396,7 @@
   "closed": 0
  },
  "SciImage/zotero-attachment-scanner": {
-  "open": 0,
+  "open": 3,
   "closed": 27
  },
  "ScienceLiveHub/science-live-platform": {
@@ -2697,11 +2697,11 @@
   "closed": 0
  },
  "Twchiw/zotero-aiuto": {
-  "open": 21,
-  "closed": 18
+  "open": 20,
+  "closed": 19
  },
  "UB-Mannheim/zotero-ocr": {
-  "open": 7,
+  "open": 8,
   "closed": 89
  },
  "USEPA/epa-zotero-plugin": {
@@ -3619,7 +3619,7 @@
  },
  "berlinstold/euro-office-zotero-plugin": {
   "open": 8,
-  "closed": 2
+  "closed": 3
  },
  "binbinsh/zotero-easytrans": {
   "open": 2,
@@ -5274,7 +5274,7 @@
   "closed": 33
  },
  "jorgepb96/nodus-research": {
-  "open": 1,
+  "open": 2,
   "closed": 592
  },
  "josesiqueira/zotero-bibliometero": {
@@ -6271,8 +6271,8 @@
   "closed": 0
  },
  "northword/zotero-format-metadata": {
-  "open": 23,
-  "closed": 242
+  "open": 24,
+  "closed": 244
  },
  "northword/zotero-mica": {
   "open": 0,
@@ -6660,8 +6660,8 @@
   "closed": 0
  },
  "redleafnew/delitemwithatt": {
-  "open": 4,
-  "closed": 43
+  "open": 2,
+  "closed": 45
  },
  "redleafnew/zotero-updateifs": {
   "open": 6,
@@ -6676,7 +6676,7 @@
   "closed": 0
  },
  "reginalluna/zotero-doi-manager": {
-  "open": 2,
+  "open": 3,
   "closed": 1
  },
  "reginalluna/zotero-pdf-translate": {
@@ -6691,8 +6691,8 @@
   "closed": 3
  },
  "retorquere/zotero-better-bibtex": {
-  "open": 46,
-  "closed": 2566
+  "open": 41,
+  "closed": 2571
  },
  "retorquere/zotero-date-from-last-modified": {
   "open": 1,
@@ -6711,7 +6711,7 @@
   "closed": 22
  },
  "retorquere/zotero-pmcid-fetcher": {
-  "open": 0,
+  "open": 1,
   "closed": 17
  },
  "retorquere/zotero-storage-scanner": {
@@ -7316,8 +7316,8 @@
   "closed": 66
  },
  "tenglvjun/mktero": {
-  "open": 1,
-  "closed": 29
+  "open": 0,
+  "closed": 30
  },
  "text70/zotero_ai": {
   "open": 0,
@@ -7914,7 +7914,7 @@
  },
  "xujialiu/Zotero-OpenReader": {
   "open": 0,
-  "closed": 667
+  "closed": 671
  },
  "xutaoya/paper-mind": {
   "open": 0,
@@ -8021,7 +8021,7 @@
   "closed": 0
  },
  "yilewang/llm-for-zotero": {
-  "open": 192,
+  "open": 193,
   "closed": 244
  },
  "yimmy23/zotero-refs": {
